@@ -454,5 +454,17 @@
     ],
     "scene": "Chatting with Your Neighbor About Local Events",
     "reading": "A Letter to My Neighbor About the Community Garden"
+  },
+  {
+    "date": "2026-11-29",
+    "concept_key": "polite_rescheduling_requests",
+    "concept_name": "Polite Rescheduling Requests",
+    "terms": [
+      "shift",
+      "availability",
+      "flexibility"
+    ],
+    "scene": "Requesting to Reschedule a Meeting by Phone",
+    "reading": "Why Rescheduling Meetings Politely Matters"
   }
 ]

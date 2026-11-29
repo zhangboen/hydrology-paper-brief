@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-29",
+  "number": 39,
+  "status": "prepared",
+  "lesson": {
+    "title": "Polite Ways to Reschedule a Work Meeting",
+    "concept": {
+      "key": "polite_rescheduling_requests",
+      "name_en": "Polite Rescheduling Requests",
+      "name_zh": "礼貌的重新安排请求",
+      "explanation_zh": "在工作环境中，因各种原因需要更改会议时间时，使用礼貌的表达方式请求重新安排时间非常重要。这样既显示尊重对方，也增加成功调整时间的可能性。常用表达有‘Would you mind if we reschedule the meeting?’, ‘Could we possibly move our meeting to another day?’等。",
+      "examples": [
+        "Would you mind if we rescheduled our meeting to next Monday?",
+        "Could we possibly move our meeting to 3 PM instead of 2 PM?",
+        "I’m sorry, but I need to postpone our meeting to a later date."
+      ],
+      "common_mistake_zh": "错误：直接说‘I want to change the meeting time.’\n正确：使用更礼貌的表达，如‘Would you mind if we reschedule the meeting?’。"
+    },
+    "vocabulary": [
+      {
+        "term": "shift",
+        "ipa_us": "/ʃɪft/",
+        "pronunciation_tip_zh": "单音节，清晰发出'sh'音，重音在唯一音节",
+        "meaning_zh": "调整时间或安排（尤指工作或会议）",
+        "explain_in_english": "To change the time of something to a different time.",
+        "usage_note_zh": "可用于工作和日常生活中的时间调整，比'reschedule'稍微口语化。",
+        "examples": [
+          "Can we shift our meeting to next Wednesday?",
+          "I need to shift my appointment because of a conflict."
+        ]
+      },
+      {
+        "term": "availability",
+        "ipa_us": "/əˌveɪ.ləˈbɪl.ə.ti/",
+        "pronunciation_tip_zh": "重音在第三个音节，注意连读，'a-vail-a-bil-i-ty'",
+        "meaning_zh": "可用时间，空闲时间",
+        "explain_in_english": "The times when someone is free or able to do something.",
+        "usage_note_zh": "常用于询问对方时间安排，正式和非正式场合均适用。",
+        "examples": [
+          "What’s your availability for a meeting next week?",
+          "Please let me know your availability."
+        ]
+      },
+      {
+        "term": "flexibility",
+        "ipa_us": "/ˌflɛk.səˈbɪl.ə.ti/",
+        "pronunciation_tip_zh": "重音在第三个音节，连读自然，注意's'发/s/音",
+        "meaning_zh": "灵活性，弹性（时间、计划等）",
+        "explain_in_english": "The willingness or ability to change or adapt plans or schedules.",
+        "usage_note_zh": "用于表示愿意调整时间，常见于商务和日常对话。",
+        "examples": [
+          "Thank you for your flexibility with the schedule.",
+          "Flexibility is important when working on a team."
+        ]
+      }
+    ],
+    "scene": {
+      "title": "Requesting to Reschedule a Meeting by Phone",
+      "context_zh": "你需要通过电话礼貌地请求同事将原定的工作会议时间改期。",
+      "script_en": "You: Hi [Colleague's Name], this is [Your Name]. I hope I’m not disturbing you.\nColleague: Hi! No disturbance at all. How can I help?\nYou: I wanted to talk about our meeting scheduled for Thursday at 2 PM. Something urgent came up, and I was wondering if we could shift it to Friday afternoon?\nColleague: Let me check my calendar. Friday afternoon looks open. What time were you thinking?\nYou: Would you mind if we moved it to 3 PM? Does that work for you?\nColleague: That works perfectly for me.\nYou: Great! I really appreciate your flexibility.\nColleague: Of course, no problem at all. Thanks for letting me know early.\nYou: I’ll send a calendar invite for the new time.\nColleague: Sounds good. Looking forward to it.\nYou: Thanks again. Have a great day!",
+      "translation_zh": "你：你好，[同事姓名]，我是[你的名字]。希望没有打扰到你。\n同事：你好！一点也不打扰。有什么事吗？\n你：我想谈谈我们定在星期四下午2点的会议。突然有急事，我想问能不能改到星期五下午？\n同事：让我看看日程。星期五下午好像有空。你打算几点？\n你：我们可以改到下午3点吗？这时间对你合适吗？\n同事：这时间对我很合适。\n你：太好了！非常感谢你的灵活安排。\n同事：当然，完全没问题。谢谢你提前告诉我。\n你：我会发新的会议邀请。\n同事：好的，期待会议。\n你：再次感谢，祝你今天愉快！",
+      "practice_tip_zh": "练习用‘shift’和‘flexibility’等词表达改期请求，保持语气礼貌自然，还可以提前准备几个备选时间。"
+    },
+    "reading": {
+      "title": "Why Rescheduling Meetings Politely Matters",
+      "genre": "popular-science vignette",
+      "text_en": "In the busy workplace, meetings are essential for sharing ideas and making decisions. However, conflicts in schedules happen, and sometimes meetings need to be rescheduled. How we ask to change a meeting can affect the response we get. Polite language shows respect for others’ time and encourages cooperation. Phrases like 'Would you mind if we shift the meeting?' or 'Could we possibly move it to another day?' help maintain good relationships.\n\nStudies in communication show that polite requests reduce tension and increase willingness to be flexible. When people feel their time is valued, they are more likely to adjust their plans. Direct or abrupt demands, however, may cause frustration or misunderstandings. Offering clear alternative times also makes the process smoother and shows consideration.\n\nTiming is also important. Informing someone as soon as you know a change is needed, and using a friendly tone, help keep interactions positive. Last-minute changes without notice can cause stress and disrupt other plans. Communication is not just about what you say, but also about how and when you say it.\n\nOverall, being polite and flexible when rescheduling meetings creates a healthier work environment. It helps everyone manage their time better and reduces conflicts. Small efforts in language and timing can improve teamwork and productivity, making busy schedules easier to handle for all involved.",
+      "summary_zh": "会议很重要，但有时需要改期。礼貌请求改期能减少紧张，增加合作。提前通知，提供备选时间，保持友好语气，有助于建立良好的工作氛围。",
+      "questions": [
+        {
+          "question": "How does polite language affect responses when rescheduling meetings?",
+          "answer": "It shows respect and encourages others to be willing and cooperative."
+        },
+        {
+          "question": "Why is it important to inform others early when rescheduling?",
+          "answer": "Early notice and a friendly tone help avoid stress and make communication smoother."
+        }
+      ]
+    }
+  },
+  "usage": {
+    "model": "gpt-4.1-mini",
+    "prompt_tokens": 13437,
+    "completion_tokens": 4524,
+    "total_tokens": 17961,
+    "reasoning_tokens": 0,
+    "attempts": 3
+  }
+}
