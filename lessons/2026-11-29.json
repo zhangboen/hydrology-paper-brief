@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "number": 39,
-  "status": "sending",
+  "status": "sent",
   "lesson": {
     "title": "Polite Ways to Reschedule a Work Meeting",
     "concept": {
@@ -85,5 +85,6 @@
     "total_tokens": 17961,
     "reasoning_tokens": 0,
     "attempts": 3
-  }
+  },
+  "accepted_at": "2026-11-29T10:47:08.180562+08:00"
 }
