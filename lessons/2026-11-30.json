@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "number": 40,
-  "status": "sending",
+  "status": "sent",
   "lesson": {
     "title": "Getting Around: Asking for Directions and Using Public Transport",
     "concept": {
@@ -85,5 +85,6 @@
     "total_tokens": 11694,
     "reasoning_tokens": 0,
     "attempts": 2
-  }
+  },
+  "accepted_at": "2026-11-30T11:05:30.807991+08:00"
 }
