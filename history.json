@@ -466,5 +466,17 @@
     ],
     "scene": "Requesting to Reschedule a Meeting by Phone",
     "reading": "Why Rescheduling Meetings Politely Matters"
+  },
+  {
+    "date": "2026-11-30",
+    "concept_key": "direction_giving_phrases",
+    "concept_name": "Direction Giving Phrases",
+    "terms": [
+      "sidewalk",
+      "landmark",
+      "bus stop"
+    ],
+    "scene": "Asking for Directions to the Bus Stop",
+    "reading": "Exploring the City by Bus for the First Time"
   }
 ]

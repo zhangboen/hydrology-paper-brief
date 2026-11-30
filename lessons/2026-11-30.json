@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-30",
+  "number": 40,
+  "status": "prepared",
+  "lesson": {
+    "title": "Getting Around: Asking for Directions and Using Public Transport",
+    "concept": {
+      "key": "direction_giving_phrases",
+      "name_en": "Direction Giving Phrases",
+      "name_zh": "给路指示的常用表达",
+      "explanation_zh": "在日常生活中，问路和指路时，我们经常使用一些固定短语和表达方式。这些表达帮助我们更清晰、礼貌地询问或说明方向，使对话更自然。例如，使用“turn left/right”，“go straight”，“it's next to”等短语可以让对方更容易理解路线。",
+      "examples": [
+        "Excuse me, could you tell me how to get to the nearest subway station?",
+        "Go straight for two blocks, then turn left at the traffic light.",
+        "The bus stop is next to the grocery store on Main Street."
+      ],
+      "common_mistake_zh": "很多人会说“turn on left”或“turn at left”，这是错误的。正确用法是“turn left”或“turn right”表示转弯方向。"
+    },
+    "vocabulary": [
+      {
+        "term": "sidewalk",
+        "ipa_us": "/ˈsaɪdwɔk/",
+        "pronunciation_tip_zh": "重音在第一个音节，‘side’发/sɑɪd/，‘walk’发/wɔk/，注意连读。",
+        "meaning_zh": "人行道",
+        "explain_in_english": "A path next to a street where people walk.",
+        "usage_note_zh": "常用于城市环境，日常对话中使用频繁。",
+        "examples": [
+          "Please walk on the sidewalk for safety.",
+          "The sidewalk was crowded with pedestrians."
+        ]
+      },
+      {
+        "term": "landmark",
+        "ipa_us": "/ˈlændmɑrk/",
+        "pronunciation_tip_zh": "重音在第一个音节，‘land’发/lænd/，‘mark’发/mɑrk/，发音清晰。",
+        "meaning_zh": "地标，标志性建筑物",
+        "explain_in_english": "A famous or important building or place that helps people recognize where they are.",
+        "usage_note_zh": "常用于给方向时描述位置。正式和非正式都适用。",
+        "examples": [
+          "Use the tall church as a landmark to find the street.",
+          "The statue is a well-known landmark in the city."
+        ]
+      },
+      {
+        "term": "bus stop",
+        "ipa_us": "/bʌs stɑp/",
+        "pronunciation_tip_zh": "‘bus’发/bʌs/，‘stop’发/stɑp/，两个单词连读自然。",
+        "meaning_zh": "公交车站",
+        "explain_in_english": "The place where buses pick up and drop off passengers.",
+        "usage_note_zh": "公共交通常用词，口语和正式场合均适用。",
+        "examples": [
+          "Wait for the bus at the bus stop.",
+          "The bus stop is across the street from the park."
+        ]
+      }
+    ],
+    "scene": {
+      "title": "Asking for Directions to the Bus Stop",
+      "context_zh": "在城市街道上，游客向当地人询问最近的公交车站方向。",
+      "script_en": "Tourist: Excuse me, could you please tell me how to get to the nearest bus stop?\nLocal: Sure! Walk straight along this sidewalk for about three blocks.\nTourist: Okay, straight for three blocks. Any landmarks I should watch for?\nLocal: Yes, after two blocks, you’ll see a tall church on your left. Then turn right at the traffic light.\nTourist: Got it. Go straight, see the church, then right at the light. What’s next?\nLocal: The bus stop is right there, next to a small coffee shop.\nTourist: Thanks! Do buses from there go downtown?\nLocal: Yes, bus number 10 goes to the city center. Remember, the fare is two dollars.\nTourist: Great, and if I need to change buses?\nLocal: Just transfer at Main Street to bus number 5.\nTourist: Perfect. Thank you so much for your help!\nLocal: You’re welcome! Enjoy your visit.",
+      "translation_zh": "游客：打扰一下，请问最近的公交车站怎么走？\n当地人：当然！沿着这条人行道直走大约三个街区。\n游客：好的，直走三个街区。有什么地标我需要注意吗？\n当地人：有的，走两个街区后，你会看到左边有一座高大的教堂。然后在红绿灯处右转。\n游客：明白了。直走，看到教堂，然后在红绿灯右转。接下来呢？\n当地人：公交车站就在那儿，旁边是一个小咖啡店。\n游客：谢谢！那里的公交车去市中心吗？\n当地人：是的，10路公交车去市中心。记得车费是两美元。\n游客：太好了，如果我需要换乘呢？\n当地人：只需在主街换乘5路公交车。\n游客：完美。非常感谢你的帮助！\n当地人：不客气！祝你玩得开心。",
+      "practice_tip_zh": "多练习描述路线时提到的地标和具体动作，比如‘turn right at the traffic light’和‘next to a coffee shop’，这样表达会更自然。"
+    },
+    "reading": {
+      "title": "Exploring the City by Bus for the First Time",
+      "genre": "travel journal",
+      "text_en": "When I moved to a new city recently, I decided to try the public bus system to explore different neighborhoods. At first, I was a bit nervous because I wasn’t sure where the bus stops were or how to buy tickets. But soon I found it was easier than I thought.\n\nOn my first day, I asked a local resident for directions to the nearest bus stop. She told me to walk straight on the sidewalk for three blocks and look for a tall church, which is a famous landmark in the area. Then, she said, I should turn right at the traffic light, and I’d see the bus stop next to a cozy coffee shop. Following these directions, I found the bus stop without any problem.\n\nI bought a ticket for two dollars, which is the fare for a single ride, and waited for bus number 10. The bus took me to the city center, passing by parks and markets I hadn’t seen before. I noticed many people transferring to other buses to get to their destinations. At Main Street, I transferred to bus number 5, just as I had planned. The transfer was smooth, and the drivers were friendly and helpful.\n\nBy the end of the day, I felt more confident using public transportation. I realized that knowing key words like 'sidewalk,' 'landmark,' and 'bus stop' made it easier to understand directions and communicate with locals. Now, I enjoy taking the bus because it gives me a chance to see the city from a different point of view and meet new people along the way.",
+      "summary_zh": "作者描述了初次使用城市公交的经历，包括问路、认地标、买票、换乘以及公交体验，表达了对公共交通的积极感受和信心。",
+      "questions": [
+        {
+          "question": "What landmark did the author use to find the bus stop?",
+          "answer": "A tall church was the landmark used to find the bus stop."
+        },
+        {
+          "question": "Why did the author feel more confident by the end of the day?",
+          "answer": "Because they learned important words and phrases and found public transport easy to use, making communication and travel smoother."
+        }
+      ]
+    }
+  },
+  "usage": {
+    "model": "gpt-4.1-mini",
+    "prompt_tokens": 8567,
+    "completion_tokens": 3127,
+    "total_tokens": 11694,
+    "reasoning_tokens": 0,
+    "attempts": 2
+  }
+}
