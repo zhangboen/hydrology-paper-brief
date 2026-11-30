@@ -8671,5 +8671,26 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s41467-026-79878-8",
     "checked_at": "2026-11-29T02:36:58.774562+00:00"
+  },
+  "10.1038/s41467-026-79778-x": {
+    "text": "In aging-related diseases, T cells show characteristics of aging and senescence but the regulating mechanisms, particularly the negative regulators, are still unclear. Using published transcriptomics datasets, we show that downregulation of etoposide-induced protein 2.4 (EI24) in human T cells is associated with aging and frailty, and this observation is also confirmed in mouse T cells. Using T cell-specific Ei24 knockout mice, we report that EI24 deficiency accelerates T cell aging characteristics, particularly in CD8 T cells, and promotes aging-related disorders. EI24-deficient CD8 T cells manifest endoplasmic reticulum (ER) stress and disturbed mitochondrial function. Mechanistically, EI24 deficiency upregulates IRE1α, a key protein in ER stress and unfolded protein response (UPR), which promotes aging characteristics in CD8 T cells. This upregulated IRE1α also promotes increase of mitochondrial reactive oxygen species, which contributes to aging characteristics in CD8 T cells. Together, our findings demonstrate a function of EI24 in inhibiting aging characteristics in CD8 T cells, as an organelle stress control hub, via suppressing IRE1α expression.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79778-x",
+    "checked_at": "2026-11-30T02:55:46.867917+00:00"
+  },
+  "10.1038/s41467-026-79385-w": {
+    "text": "Protein lactylation has been shown to influence the progression of various diabetes-related conditions, yet the landscape of lactylation modifications in diabetes mellitus-induced erectile dysfunction (DMED) remains undefined. Integrative lactylome profiling of DMED mouse models revealed hyperlactylation of Chromobox 5 (CBX5) at lysine 91 (CBX5 K91la), catalyzed by alanyl-tRNA synthetase (AARS1), as a critical pathogenic driver. This process is amplified by histone H2B K16 lactylation, which epigenetically upregulates CBX5 transcription. Mechanistically, CBX5 K91la enhances phase separation, forming nuclear condensates that facilitate the transcriptional activation of FOXO4 and activate senescence programs in corpus cavernosum smooth muscle cells (CCSMCs). Mitochondrial dysfunction and cytosolic mitochondrial DNA accumulation are accompanied by activation of STING-associated inflammatory signaling, which may contribute to the senescence phenotype. Genetic ablation of CBX5 or pharmacological inhibition of K91 lactylation using Betulin significantly restored erectile function in diabetic mice. Targeting FOXO4-mediated aging similarly attenuated CCSMC senescence and reversed DMED phenotypes. Our work establishes CBX5 lactylation as a key epigenetic mechanism linking metabolic dysregulation to vascular senescence in DMED. Targeting CBX5 lactylation or FOXO4 signaling may represent a promising therapeutic strategy for DMED and provide further insight into the molecular mechanisms underlying its pathogenesis.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79385-w",
+    "checked_at": "2026-11-30T02:55:47.330273+00:00"
+  },
+  "10.1038/s43247-026-04245-w": {
+    "text": "During the Toarcian Oceanic Anoxic Event (T-OAE, ~183 Ma), marine primary productivity (MPP) exhibited spatial heterogeneity, with limited organic carbon burial in many regions and unclear recovery mechanisms. Here we show isotopes, iron speciation, and redox data from Argentina’s Neuquén Basin, to investigate post-T-OAE MPP recovery in a back-arc setting. Zircon U–Pb ages agree with the ammonite record, correlating the section with the middle Toarcian bifrons –upper Toarcian thouarsense zones. Our results show that subaerial arc volcanism intensified weathering, raising CIA from ~49 to ~65, increasing phosphorus input. This phosphorus excess triggered nitrogen fixation (δ¹⁵N bulk from +13.81‰ to +2.81‰), relieving nitrogen limitation and sustaining high MPP, with TOC rising from <1 wt% to 3.75 wt%. Enhanced organic burial shifted the sulfate reduction zone upward, boosting sulfate supply and isotopic fractionation (very negative δ³⁴S py ). We conclude that regional arc volcanism drove post-T-OAE MPP recovery by modulating weathering and nutrient cycling, offering insights into MPP recovery after major anoxia events.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04245-w",
+    "checked_at": "2026-11-30T02:55:48.303219+00:00"
   }
 }
