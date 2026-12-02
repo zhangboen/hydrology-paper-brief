@@ -9028,5 +9028,628 @@
     "kind": "abstract",
     "url": "",
     "checked_at": "2026-12-01T10:36:40.791144+00:00"
+  },
+  "10.1038/d41586-026-03868-5": {
+    "text": "The warming effect from carbon dioxide released by draining peatlands since 1800 outweighs the cooling effect resulting from a reduction in methane emissions, explaining about 3% of current anthropogenic global warming. This induced warming could almost double by 2100 if existing drainage is maintained. Raising water-table levels in drained peatlands could mitigate further climate warming.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03868-5",
+    "checked_at": "2026-12-02T17:01:23.401667+00:00"
+  },
+  "10.1038/s41586-026-11291-z": {
+    "text": "Many dynamic processes in chemistry, physics and biology proceed through nanometre-scale structural transformations, yet directly observing these pathways in three-dimensional (3D) space and time remains challenging 1 , 2 , 3 , 4 , 5 , 6 . Here we present autonomous liquid-cell electron tomography (AutoLCET), which combines closed-loop acquisition with liquid-cell transmission electron microscopy (TEM) 7 and electron tomography 8 to generate four-dimensional (4D) datasets of nanoparticle (NP) transformations at subnanometre voxel resolution. Using these reconstructions, we compute maps of evolving local etching rates and surface geometry. The resulting trajectories are coupled to rejection-free kinetic Monte Carlo (KMC) simulations to track atom-by-atom reshaping in NPs spanning tens to hundreds of nanometres and containing more than 30 million atoms under oxidative conditions. This experiment–simulation integration links stochastic site exposure, element-dependent energetics as well as curvature-dependent and facet-dependent reactivity to asymmetric shape evolution and hollowing pathways. Demonstrations on bimetallic core–shell, semiconductor and chiral NPs establish AutoLCET as a general framework for resolving nanoscale transformation mechanisms and connecting structural dynamics to the energetic and kinetic origins of heterogeneous reactivity.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11291-z",
+    "checked_at": "2026-12-02T17:01:24.073889+00:00"
+  },
+  "10.1038/s41586-026-11356-z": {
+    "text": "Cis -regulatory sequences in metazoan genomes contain elaborate combinations of transcription factor (TF) motifs, and DNA binding by sequence-specific TFs initiates the decoding of regulatory information to enable control of gene expression 1 , 2 , 3 , 4 , 5 . Simple TF motifs have been extensively catalogued 3 , 6 , yet promoters and enhancers contain context-dependent motif combinations whose regulatory syntax remains challenging to decipher 2 , 5 . Stereospecific arrangements of simple motifs constitute composite elements (CEs) that enhance DNA–protein interaction specificity and enable combinatorial regulatory logic 7 , 8 , 9 , 10 , 11 , 12 , but their prevalence and functional diversity remain underexplored 12 , 13 . Here, by integrating genome-scale computational discovery (CEseek) with customized massively parallel reporter assays 14 , we show that CEs comprise an extensive, cell-type-specific higher-order lexicon of the gene regulatory code, including activating, repressing and configuration-dependent elements corroborated by coincident and/or cooperative TF binding in vivo and in vitro. A deep learning model, genome regulatory analysis of simple and composite transcriptional elements (GRACE), trained on massively parallel reporter assay data at single-nucleotide resolution, learns the CE lexicon and predicts activities of variants and alternative stereospecific CE configurations that were not included in the experimental design. Comparative analysis with other sequence-to-function models trained on orthogonal modalities 15 , 16 demonstrates convergence within the CE lexicon while resolving how individual motifs contribute to transcription versus chromatin accessibility. The expanded lexicon enables CE-aware predictions and mechanistic interpretation of disease-associated non-coding variants, moving regulatory annotation beyond isolated motifs towards a higher-order grammar of gene regulation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11356-z",
+    "checked_at": "2026-12-02T17:01:24.788006+00:00"
+  },
+  "10.1038/s41586-026-11346-1": {
+    "text": "Quantum many-body systems driven far from equilibrium can exhibit phase transitions, chaos and entanglement, but examining these phenomena in large, nearly closed systems remains challenging 1 , 2 . The Dicke model, which couples an ensemble of two-level systems collectively to a single bosonic mode, provides a fundamental framework for exploring these phenomena in light–matter interactions 3 , 4 . Here we show that a two-dimensional crystal of approximately 100 trapped ions realizes this model and accesses integrable dynamical phase transitions, signatures of chaotic dynamics and fluctuation-driven spin–phonon excitation growth. Adiabatic elimination of the vibrational mode reveals ferromagnetic and paramagnetic dynamical spin phases, whereas strong spin–phonon coupling produces irregular trajectories and local relaxation consistent with quantum thermalization. Following a quench from an unstable fixed point, correlated excitation growth precedes generalized vacuum Rabi collapses and revivals; calibrated calculations identify two-mode squeezing 2.6 dB below the standard quantum limit (SQL), supported by reconstruction from spin measurements. By connecting collective dynamical instabilities to experimentally accessible signatures of quantum correlations, these results establish large ion crystals as a scalable platform for investigating non-equilibrium light–matter dynamics and generating resources for quantum-enhanced sensing 5 , 6 .",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11346-1",
+    "checked_at": "2026-12-02T17:01:25.309377+00:00"
+  },
+  "10.1038/d41586-026-03685-w": {
+    "text": "Permafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences for greenhouse-gas emissions.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03685-w",
+    "checked_at": "2026-12-02T17:01:25.940636+00:00"
+  },
+  "10.1038/s41586-026-11360-3": {
+    "text": "Homology-directed repair (HDR) in terminally differentiated somatic cells remains highly inefficient. This limitation represents a persistent barrier to precise genome engineering for the treatment of genetic diseases 1 , 2 , 3 . Here we present an HDR booster that comprises a transiently expressed dual-component system that recruits the resection-promoting CtIP protein 4 to CRISPR cut sites. Simultaneously, the system inhibits the HDR antagonist 53BP1 (ref. 5 ). Combined, these activities promote repair of double-strand breaks (DSBs) via HDR. In vitro, the HDR booster achieved precise gene insertion and an approximate 20-fold increase in marker-free biallelic knock-ins in human induced pluripotent stem cells. In vivo, delivery of the HDR booster via lipid nanoparticles combined with an adeno-associated virus serotype 8 (AAV8) donor template led to human coagulation factor IX (Hs F9 ) expression in around 30% of quiescent hepatocytes. HDR accounted for about 10% of total editing outcomes at the Mm Alb locus, with no detectable increase in genotoxicity. In an adult mouse model of haemophilia B, the HDR booster, coupled with the Hs F9 PADUA (ref. 6 ) donor template, induced functional restoration of coagulation activity at an AAV dose around 60-fold lower than non-homologous end-joining-based approaches 7 , 8 . This method offers a potential path to mitigate high-dose AAV toxicity, a substantial obstacle to gene therapy 9 . Together, these results establish the HDR booster as a versatile strategy for precise somatic genome engineering, demonstrated here in the liver, mitigating the cell cycle constraints that have intrinsically limited HDR to dividing cells 1 , 2 , 3 .",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11360-3",
+    "checked_at": "2026-12-02T17:01:26.553684+00:00"
+  },
+  "10.1038/d41586-026-03433-0": {
+    "text": "Rotation of a machine known as an Archimedes screw can cause fluid to flow; conversely, a fluid stream can induce its rotation. When an electric current is applied to a molecular version of an Archimedes screw, the molecule rotates in a voltage-dependent direction, and this rotation enhances electrical conductance. When a current is applied to a helical molecule, it rotates and, in so doing, reduces electrical resistance.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03433-0",
+    "checked_at": "2026-12-02T17:01:27.234250+00:00"
+  },
+  "10.1038/s41586-026-11306-9": {
+    "text": "Genome editing has revolutionized biomedical research by enabling programmable alterations to DNA. However, many genetic diseases cannot be addressed through simple nucleotide corrections. Indeed, diseases caused by repeat expansions or the loss of large functional coding regions often require precise insertion, deletion, replacement or reconstruction of genomic segments at the kilobase scale. Furthermore, because pathogenic mutations are distributed across multiple sites within the same gene, small-scale editing strategies require patient- or mutation-specific editors, thereby limiting the development of broadly applicable therapies. Recent technological advancements that enable large-scale genetic manipulation without introducing double-strand breaks indicate that genome editing is shifting to structural-level manipulation. Various transposon/retrotransposon-based and recombinase/integrase-based systems have been identified and engineered to support programmable, large-scale genome engineering. Specifically, prime editing technology, which can insert tens of base pairs at cargo landing sites or generate multiple single-stranded 3′-flaps for hybridization either between genome sequences or between the genome and a donor, has substantially accelerated the development of large-scale genome editing tools. This Review outlines the concepts underlying large-scale genome editing technologies and explores how these approaches could expand therapeutic applications, including mutation-agnostic structural editing, structural restoration of abnormal genes and virus-independent cell engineering.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11306-9",
+    "checked_at": "2026-12-02T17:01:28.036194+00:00"
+  },
+  "10.1038/s41586-026-11359-w": {
+    "text": "Microbiome responses to warming may amplify or ameliorate terrestrial carbon loss and thus are a critical unknown in predicting climate outcomes 1 , 2 , 3 , 4 , 5 . Because the rapid thaw of permafrost peatlands makes a very large store of soil carbon available to microbial metabolism 6 , 7 , 8 , 9 , 10 , 11 , understanding their microbiome dynamics is particularly urgent 12 , 13 , 14 , 15 . Here we quantified microbial warming response over seven years across three habitats in a thawing permafrost peatland, using large-scale multi-omics data. We integrated analyses of organisms (via taxonomy), functions (via metabolic pathways and proteins) and community organization (via network structure and ecological assembly) to deeply characterize response mechanisms. We consistently found a pattern of within-habitat microbiome stability, with virtually no signal of gradual change in the warming period studied. The resistance to change appeared bolstered by habitat-specific dispersal processes and community-level functional redundancy, particularly via versatile carbon generalists. Our findings also reveal key genome-inferred metabolic processes that underlie microbiome stability. Together, our results highlight the importance of understanding the limits of these stabilizing processes and suggest that future research should reorient towards critical habitat transitions.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11359-w",
+    "checked_at": "2026-12-02T17:02:02.573135+00:00"
+  },
+  "10.1038/d41586-026-03616-9": {
+    "text": "In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03616-9",
+    "checked_at": "2026-12-02T17:02:03.281866+00:00"
+  },
+  "10.1038/d41586-026-03289-4": {
+    "text": "Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe and even Siberia moved to the region. This indicates that population movements in Europe were much more dynamic than previously thought. Ancient-DNA data indicate several groups moved to the region from Southern Europe independently during and after the last ice age.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03289-4",
+    "checked_at": "2026-12-02T17:02:04.276154+00:00"
+  },
+  "10.1038/s41586-026-11323-8": {
+    "text": "The avian egg is an extraordinary evolutionary innovation and engineering marvel. More than 300 million years ago, the amniotic egg sparked the diversification of land vertebrates by enabling reproduction away from water 1 . Modern birds evolved a highly sophisticated version of this ancestral egg, with a hard calcified shell and soft, organic inner shell membrane 2 , 3 , 4 , 5 , 6 . The avian eggshell is a remarkable composite material that effectively resists premature fracture until it cracks to allow the chick to hatch. We lack a detailed understanding of how the eggshell fulfils these opposing mechanical roles. Here, using emu ( Dromaius novaehollandiae ) eggs as a model, we demonstrate how the eggshell achieves its ‘strong but breakable’ design. Counterintuitively, the intrinsic strength of the calcified shell is lower when loaded from the outside than from within because the mammillary cones at the shell interior act as microscopic notch-like defects. However, this intrinsic weakness is mitigated by the three-dimensional geometry of the eggshell and by the coordinated action of these same cones with the stretchy membrane: the cones and membrane work together to redistribute stress and dissipate energy to prevent catastrophic failure. When loaded from the inside, the eggshell facilitates breakage. The membrane’s high notch sensitivity, the stress-concentrating effects of the mammillary cones, and the weakened shell–membrane interface during incubation make the egg fragile from within. Our findings offer a detailed description of the biomechanical design of the avian eggshell, yield new insights into the evolution of eggs in birds and other amniotes, and provide inspiration for novel materials.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11323-8",
+    "checked_at": "2026-12-02T17:02:17.348770+00:00"
+  },
+  "10.1038/d41586-026-03611-0": {
+    "text": "The discovery of simple compounds, known as phosphoesters, in samples collected from an asteroid has far‑reaching implications for the origin of life.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03611-0",
+    "checked_at": "2026-12-02T17:02:17.914841+00:00"
+  },
+  "10.1038/d41586-026-03892-5": {
+    "text": "A high-level committee says journals take too long to correct the scientific record. Improvements will need the involvement of funders and institutions, too.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03892-5",
+    "checked_at": "2026-12-02T17:02:18.368959+00:00"
+  },
+  "10.1038/d41586-026-03903-5": {
+    "text": "Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03903-5",
+    "checked_at": "2026-12-02T17:02:18.941046+00:00"
+  },
+  "10.1038/d41586-026-03613-y": {
+    "text": "Participation in clinical trials is biased towards high-income countries. This affects the generalizability of results, health equity and the development of research systems.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03613-y",
+    "checked_at": "2026-12-02T17:02:19.576559+00:00"
+  },
+  "10.1038/s41586-026-11347-0": {
+    "text": "The expansion of rainforests into savannas is often attributed to large-scale shifts in abiotic drivers 1 , 2 , 3 . However, observed rates of forest expansion in many ecosystems are appreciably faster than abiotically driven expansion from the forest edge would singularly predict 4 , 5 . Consequently, questions arise regarding how forest plants reach, establish and survive in savannas that undergo frequent disturbance, which favours savanna stability 1 , 2 , 6 , 7 . Biotic interactions that enable seed transport and improved conditions for growth could provide a mechanistic underpinning of forest plant survival and recruitment into savannas 8 , 9 . However, such interactions have been challenging to integrate with abiotic drivers or to study at broad scales. Here we show that rainforest expansion in Odzala-Kokoua National Park, Republic of the Congo, is driven by biotic interactions that lead to thicket nucleation, which is seemingly aided by animal-mediated seed dispersal. Plant–plant facilitation then leads to enhanced woody growth in thickets and a reduction in tree susceptibility to fire. These fine-scale facilitative interactions create self-reinforcing feedback loops that enable rainforest trees to persist and ultimately drive an emergent, landscape-scale conversion of savanna to forest. Our results suggest that once environmental conditions favour forests over savannas, biotic interactions, rather than abiotic drivers, shape the transition from savanna to rainforest and lead to rapidly accelerating rates of forest expansion.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11347-0",
+    "checked_at": "2026-12-02T17:02:20.061685+00:00"
+  },
+  "10.1038/d41586-026-03686-9": {
+    "text": "Plants rely on microbes for nutrients such as nitrogen. Now it emerges that a fungus and a bacterium together boost plant growth when nitrogen is scarce, yet stay rivals.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03686-9",
+    "checked_at": "2026-12-02T17:02:20.690710+00:00"
+  },
+  "10.1038/s41586-026-11358-x": {
+    "text": "Nitrogen availability limits crop productivity worldwide, and beneficial microorganisms can help plants to overcome nitrogen deficiency 1 . However, how multikingdom consortia cooperate to achieve this has remained poorly understood. Here we identify a tripartite symbiotic strategy orchestrated by root endophyte Colletotrichum tofieldiae 2 . We show that C. tofieldiae promotes the growth of diverse plant species, both within and beyond its native Brassicaceae hosts, under nitrogen-poor field and laboratory conditions. In Arabidopsis thaliana , this growth promotion relies on both a fungal nitrate assimilation regulator ( Ct AREA) 3 and the host’s nitrate transporters ( At NRT2s) 4 . Isotope tracing shows that the fungus directly transfers nitrogen through a Ct AREA-dependent pathway, complementing the plant’s own At NRT2-mediated uptake, which C. tofieldiae also enhances. Furthermore, C. tofieldiae hyphae serve as conduits for plant-growth-promoting bacterium Paraburkholderia monticola , which has a dual role. First, P. monticola degrades amino acids, enhancing plant nitrogen acquisition and promoting plant growth additively with C. tofieldiae . Second, it restricts fungal colonization, thereby preventing fungal overgrowth in hosts that lack Brassicaceae-specific secondary metabolite defences. Conversely, C. tofieldiae restricts P. monticola root colonization in wild-type plants, establishing reciprocal control that may stabilize the partnership and maximize promotion of plant growth. Together, our findings reveal a multikingdom plant–fungus–bacterium interaction that secures robust plant growth by enhancing nutrient acquisition while maintaining partnership stability across diverse plant lineages. Harnessing such tripartite partnerships could guide the development of microbial inoculants to reduce reliance on chemical nitrogen fertilizers in sustainable agriculture.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11358-x",
+    "checked_at": "2026-12-02T17:02:21.323411+00:00"
+  },
+  "10.1038/s41586-026-11343-4": {
+    "text": "Polymer deconstruction is an essential process for biological systems and waste disposal 1 , 2 , 3 , 4 , yet a thorough understanding of how polymer structure, particularly topology, affects deconstruction is lacking 5 , 6 . Here we report topologically selective bond-cleavage reactions, specifically showing that esters in primary loops are hydrolysed substantially faster than compositionally identical esters in non-primary loops. The effect is observed in linear polyesters, hydrogels and hydrophobic thermosets, suggesting it is a general mode of reactivity. Model studies and coarse-grained simulations indicate that topologically selective bond cleavage arises from reduced local and network-level steric crowding at primary-loop junctions. As a result, selectivity is correlated with the network mesh size, ester-cleavage reagent size (for example, enzyme, methoxide or hydroxide), network decomposition mechanism (surface compared with bulk) and composition. Preferential cleavage of primary loops allows hydrogels to retain more of their initial stiffness during early enzymatic deconstruction than during random base-induced deconstruction 7 , 8 . These findings introduce the first examples of topologically selective chemical reactivity and show how selective bond cleavage can decouple chemical and mechanical network integrity during polymer deconstruction, with broad implications for (bio)materials remodelling and polyester recycling.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11343-4",
+    "checked_at": "2026-12-02T17:02:21.843435+00:00"
+  },
+  "10.1038/d41586-026-03615-w": {
+    "text": "Training mice to report nerve stimulation shows that a brain region both represents the inputs and shapes judgements about whether they occurred.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03615-w",
+    "checked_at": "2026-12-02T17:02:35.464319+00:00"
+  },
+  "10.1038/s41586-026-11393-8": {
+    "text": "Lattices of quantized vortices are a defining property of rotating superfluids and of type II superconductors in magnetic fields 1 , 2 , 3 . Realizing an analogous vortex lattice in an exciton superfluid—formed from bound electron–hole pairs—has remained challenging because excitons are electrically neutral. Building on previous theoretical studies of the low-energy excitations in an exciton superfluid 4 , 5 , 6 , recent theory has predicted that, in a strong magnetic field, a weakly charged exciton superfluid can stabilize a vortex–antivortex lattice arising from the mutual repulsion of fractionally charged vortex cores 7 . Here we report evidence for this predicted vortex lattice in a bilayer exciton condensate by imaging its charged vortices with the scanning tunnelling microscope. The condensate forms between Landau levels of two graphene layers separated by a thin hexagonal boron nitride (hBN) barrier in a perpendicular magnetic field 8 , 9 , 10 . We find that the vortex lattice periodicity scales with the total excess charge and is insensitive to its distribution between the two layers, in quantitative agreement with theoretical predictions. Our observations provide evidence for phase coherence in an exciton superfluid system.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11393-8",
+    "checked_at": "2026-12-02T17:02:35.948290+00:00"
+  },
+  "10.1038/d41586-026-03881-8": {
+    "text": "Some researchers argue that unreviewed manuscripts posted online are the future of science.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03881-8",
+    "checked_at": "2026-12-02T17:02:36.459308+00:00"
+  },
+  "10.1038/d41586-026-03612-z": {
+    "text": "A biomechanical analysis of eggshells reveals how they have the strength and weakness needed to ensure that they crack only when a chick is ready to emerge.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03612-z",
+    "checked_at": "2026-12-02T17:02:36.958825+00:00"
+  },
+  "10.1038/s41586-026-11396-5": {
+    "text": "Artificial intelligence (AI) is rapidly transforming survey research, the primary means of measuring public opinion. Although survey research has continually adapted to technological change, generative AI represents an unusually rapid shift that touches every stage of the survey process. Its capacity to generate human-like language has prompted fears that surveys are on the verge of extinction, especially if AI-generated synthetic respondents replace human ones. These concerns reflect genuine risks but often overgeneralize their scope and consequences. Conversely, AI offers new opportunities to improve survey design, implementation and analysis. In this Perspective, we shift attention from broad claims about the promise or peril of AI to the conditions under which it strengthens or compromises public opinion research. We distinguish the various roles of AI in the survey workflow, highlighting the uneven opportunities and risks. As AI becomes more deeply embedded in survey research, methodological transparency becomes both more difficult and more necessary. We argue that standards for transparency and disclosure are essential for the responsible integration of AI into survey research. Transparency enables evaluation of the role of AI in the survey process, facilitates methodological innovation and helps policymakers, journalists and the public to assess the credibility of resulting claims about public opinion.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11396-5",
+    "checked_at": "2026-12-02T17:02:37.542976+00:00"
+  },
+  "10.1038/d41586-026-03917-z": {
+    "text": "The unseasonably warm waters in the Pacific Ocean have disrupted food webs, leaving sea birds and sea lions starving.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03917-z",
+    "checked_at": "2026-12-02T17:02:38.050795+00:00"
+  },
+  "10.1038/s41586-026-11286-w": {
+    "text": "Dopamine neurons have seemingly distinct roles in reinforcement 1 , 2 , 3 , motivation 4 , 5 and movement 6 , 7 , and dopamine-modulating therapies relieve symptoms across a puzzling spectrum of neurological and psychiatric symptoms 8 . Yet, the relationship among these roles is unclear. Here we show that the tripartite functions of dopamine in mice are causally linked by a process in which phasic striatal dopamine rapidly and persistently recalibrates the propensity to move, a measure of vigour. Using a self-timed movement task, we found that single exposures to dopamine-reward transients (both endogenous and exogenously induced) exerted next-trial updates to movement timing in an unexpected manner. Rather than reinforce specific movement times, dopamine transients quantitatively changed movement timing on the next trial, 10–60 s later, with larger transients leading to earlier movements (and smaller to later), consistent with a stochastic search process that calibrates the frequency of movement. Both abrupt and gradual changes in external and internal contingencies—such as timing criterion, reward content and satiety state—caused changes in the amplitude of dopamine transients that causally altered movement timing. The rapidity and bidirectionality of the next-trial effects are difficult to reconcile with gradual synaptic plasticity, and instead point to more flexible cellular mechanisms, such as dopamine-dependent modulation of neuronal excitability. Our findings shed light on how natural reinforcement, as well as dopamine-related disorders such as Parkinson’s disease, could affect behavioural vigour.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11286-w",
+    "checked_at": "2026-12-02T17:02:38.798470+00:00"
+  },
+  "10.1038/d41586-026-03614-x": {
+    "text": "In central Africa, rainforest has been found to advance into savannah as scattered thickets in which trees shield one another from fire. How general is this route?",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03614-x",
+    "checked_at": "2026-12-02T17:02:39.321019+00:00"
+  },
+  "10.1038/d41586-026-03514-0": {
+    "text": "Commercial hardware are making it easier for scientists to work on biocomputers.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03514-0",
+    "checked_at": "2026-12-02T17:03:00.095721+00:00"
+  },
+  "10.1038/s41586-026-11486-4": {
+    "text": "Distilling the intrinsic physics of the superconducting CuO 2 plane from the complexities of charge-reservoir layers is a defining challenge in high-temperature superconductivity 1-3 . While superconducting electron-doped infinite-layer cuprates have been synthesized 4-9 , controllable and uniform hole doping has long remained elusive despite exploratory attempts, limiting spectroscopic insights 10-14 . Here, we realize superconductivity in hole-doped (Ca,Li)CuO 2+ δ and electron-doped (Sr,Eu)CuO 2 single-crystalline thin films. Structural and spectroscopic measurements show that the infinite-layer framework is retained upon doping and support a hole-doped state extending through the film thickness in (Ca,Li)CuO 2+ δ . Superconducting films on both doping directions show pronounced electrical resistance anisotropy, indicating the quasi-two-dimensional electronic nature of the CuO 2 planes. Angle-resolved photoemission spectroscopy reveals persistent band folding across the antiferromagnetic zone boundaries, coexisting with superconductivity. Remarkably, at a hole doping ~0.07 determined by Luttinger volume, a Fermi arc is observed accompanied by a weaker folded band, with the superconducting transition beginning above 40 K and zero resistance reached at 24 K. These findings establish a new platform to investigate the mechanism of high-temperature superconducting cuprates.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11486-4",
+    "checked_at": "2026-12-02T17:03:00.999655+00:00"
+  },
+  "10.1038/d41586-026-03913-3": {
+    "text": "The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far beyond today’s capabilities.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03913-3",
+    "checked_at": "2026-12-02T17:03:01.447620+00:00"
+  },
+  "10.1038/d41586-026-03927-x": {
+    "text": "An Anthropic algorithm could, in principle, break advanced encryption systems — but the Internet is safe for now. Plus, a beautiful deep-sea worm and how to choose the right mentor.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03927-x",
+    "checked_at": "2026-12-02T17:03:01.929177+00:00"
+  },
+  "10.1038/d41586-026-03891-6": {
+    "text": "Some countries are developing weapons for use in space, endangering the science and engineering that underpins humanity’s development.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03891-6",
+    "checked_at": "2026-12-02T17:03:02.525955+00:00"
+  },
+  "10.1038/d41586-026-03848-9": {
+    "text": "Universities are changing what they value faster than employees can adapt. Support for career transitions is needed.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03848-9",
+    "checked_at": "2026-12-02T17:03:03.006914+00:00"
+  },
+  "10.1038/d41586-026-03880-9": {
+    "text": "Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03880-9",
+    "checked_at": "2026-12-02T17:03:56.107847+00:00"
+  },
+  "10.1038/d41586-026-03887-2": {
+    "text": "The gap between computational prediction and how a molecule functions in a living system needs better measurement and reporting.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03887-2",
+    "checked_at": "2026-12-02T17:04:29.077873+00:00"
+  },
+  "10.1038/d41586-026-03726-4": {
+    "text": "The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our weekly dip into Nature’s archive. Snippets from Nature’s past.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03726-4",
+    "checked_at": "2026-12-02T17:04:29.670019+00:00"
+  },
+  "10.1038/s41586-026-11319-4": {
+    "text": "In the version of this article initially published, in Fig. 4d,h,j, the labels “Normalized expression” now replace the original “Mean TPM”. In Fig. 5, the plot shown in panel g was a duplicate of Fig. 3r, and in Fig. 5n, the “IPF versus COPD” panel was a duplicate of the adjacent “IPF versus control” panel. Textual errors have been corrected in the legends for Fig. 2q,s,t, Fig. 3d–h, Fig. 5o, Extended Data Fig. 1G and Extended Data Fig. 8A,B.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:05:00.032571+00:00"
+  },
+  "10.1038/d41586-026-03919-x": {
+    "text": "Science and tech have always been top targets for espionage. Plus, see a quasar from when the Universe was just a baby and how the microbiome might help diagnose brain injury in athletes.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03919-x",
+    "checked_at": "2026-12-02T17:05:26.557785+00:00"
+  },
+  "10.1038/s41558-026-02816-5": {
+    "text": "Climate change is shifting the timing of seasonal events worldwide, and such shifts are often interpreted as evidence of adaptation. Yet a population’s average timing can also change when its composition changes, even if no individual changes its behaviour. Here, using 30 years of non-breeding season data on a migratory songbird in Jamaica, we show that a demographic shift towards birds from more southern breeding areas, which depart earlier, accounts for 59% (95% confidence interval 20–110%) of a 5.1-day advance in spring departure, whereas arrival timing on this population’s breeding region shows no change. This compositional shift is attributed to a demographic filter: a climate-driven drying trend in the Caribbean selects against northern breeding, farther-migrating individuals. Phenological advances can therefore signal the selective loss of long-distance migrants rather than adaptive tracking of climate, with opposite implications for survival and population persistence.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41558-026-02816-5",
+    "checked_at": "2026-12-02T17:07:58.856179+00:00"
+  },
+  "10.1038/s41558-026-02817-4": {
+    "text": "Climate warming may make ecosystem functions harder to predict. Research shows that identical warming treatments can send soil communities along increasingly different trajectories, undermining ecosystem functioning.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41558-026-02817-4",
+    "checked_at": "2026-12-02T17:07:59.387472+00:00"
+  },
+  "10.1038/s41558-026-02813-8": {
+    "text": "Soil biological communities have an essential role in maintaining ecosystem functioning, however little is known about how climate change impacts the relationships between their community dispersion and ecosystem functionality. Here, by examining the effects of warming, altered precipitation and annual biomass removal on grassland soil communities over 12 years, we demonstrate that experimental warming plays a predominant role in significantly increasing community dispersion across bacteria, fungi, protists and nematodes. Mechanistically, warming-enhanced dispersal limitation and heterogeneous selection contribute to increased community dispersion of different biological groups, particularly for bacteria and nematodes. More importantly, our results reveal negative correlations between community dispersion and ecosystem multifunctionality, including nutrient cycling and plant productivity. These findings imply that warming-amplified soil community dispersion might more severely impair ecosystem functioning under future climate scenarios.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41558-026-02813-8",
+    "checked_at": "2026-12-02T17:08:00.087288+00:00"
+  },
+  "10.1038/s41467-026-79698-w": {
+    "text": "Augmented reality (AR) displays are emerging as next-generation display platforms for human-machine interactions. However, state-of-the-art AR displays are restricted by undesirable flexibility and low system efficiency. Here, we present a flexible and efficient retinal projection display based on perovskite light-emitting diodes (PeLEDs) for AR applications. Based on the concept of global optimization and integration from component to system levels, we first employed flexible optical fiber bundles to replace traditional off-axis optics for stable efficiency at curvatures up to 12.5 mm radius of fibers. Moreover, we incorporated an interfacially optimized PeLED display panel with high color purity to suppress dispersion for efficient light transmission and high-fidelity imaging. The successful construction of a PeLEDs-based retinal projection display enabled a high in-eye system efficiency and retinal imaging across a wide variation range of depth of field, exceeding that of the traditional AR displays. This system-level work highlights the unprecedented potential of PeLED-based retinal projection display in terminal AR applications.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79698-w",
+    "checked_at": "2026-12-02T17:08:01.392894+00:00"
+  },
+  "10.1038/s41467-026-79497-3": {
+    "text": "Atmospheric CO₂ rise during the last deglaciation is attributed to deep-ocean carbon release, yet the mechanisms driving basin-scale carbon sequestration during CO₂ decline remain unclear. Three late-glacial CO₂ drawdowns since the last interglacial (MIS5d-b, MIS4, and MIS2) provide key intervals to resolve these processes. Here we reconstruct vertical profiles of carbonate ion concentrations ([CO₃²⁻]) in the South Pacific at a critical Antarctic Circumpolar Current (ACC) gateway linking Pacific and Atlantic deep waters, using a µCT-based carbonate dissolution proxy calibrated to bottom-water [CO₃²⁻]. During CO₂ drawdown intervals, our reconstruction uncovers the emergence of a pronounced two-layer structure, marked by a 10–15 µmol kg⁻¹ vertical [CO₃²⁻] gradient, indicating upper bathypelagic carbon accumulation overlying well-ventilated lower waters. Integration with equatorial Pacific and Atlantic records reveals basin- and depth-specific carbon storage, demonstrating that Pacific–Atlantic carbon redistribution regulated by the Atlantic Meridional Overturning Circulation (AMOC)–ACC can account for multi-millennial atmospheric CO₂ drawdown.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79497-3",
+    "checked_at": "2026-12-02T17:08:02.155510+00:00"
+  },
+  "10.1038/s41467-026-79352-5": {
+    "text": "Moiré superlattices, formed by twisting two-dimensional atomic crystals, provide a powerful platform for engineering the underlying quantum geometry of electrons, particularly the Berry curvature. This capability opens new avenues for exploring and harnessing the valley degree of freedom. Here, we report the direct observation of a large photo-induced valley Hall effect in twisted double bilayer graphene. Using mid-infrared optical pumping, we generate and detect a valley-polarized photovoltage, achieving an ultra-high valley Hall conductivity up to 0.125 e 2 / h at 78 K—orders of magnitude larger than that observed in transition metal dichalcogenides-based systems. We associate this substantial response to an enhanced Berry curvature, induced by symmetry breaking via the moiré potential. Combined experimental and theoretical analyses reveal the evolution of this valley Hall conductivity with an external displacement field, demonstrating its full electrical tunability. Furthermore, the valley Hall measurement geometry effectively suppresses additional noise voltage under a longitudinal bias, yielding a low noise voltage floor of 29.7 nV/ \\(\\sqrt{{{{{\\bf{Hz}}}}}}\\) . With good responsivity and inherent low-noise configuration, our devices enable circular-polarization-resolved mid-infrared imaging at 10.6 μm. Our findings establish moiré engineering as a powerful route to harnessing the valley degree of freedom and point towards promising architectures for ultra-low-noise optoelectronic and valleytronic devices.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79352-5",
+    "checked_at": "2026-12-02T17:08:02.599746+00:00"
+  },
+  "10.1038/s41467-026-79994-5": {
+    "text": "Tensegrity robots offer potential for disaster rescue and environmental monitoring. Traditional designs, however, rely on non-consumable electromechanical components that increase passive weight, reduce payload efficiency, and result in persistent electronic waste upon mission completion. To resolve this challenge, we propose an edible, self-powered, membrane-driven tensegrity robot that functions as both a delivery vehicle and a metabolic nutritional source. The robot employs a stiff-compliant coupled architecture, utilizing food-grade cookies as compressive members and gelatin-based membranes as tensile elements. To enable electronics-free terrestrial locomotion, we integrated an edible pneumatic energy system that exploits the neutralization reaction between citric acid and sodium bicarbonate to generate carbon dioxide gas. This gas is modulated into pulsatile signals by a monostable fluidic logic valve, triggering out-of-plane expansion of the membrane surfaces. This expansion shifts the robot’s center of mass to induce a controllable rolling gait. Furthermore, the robot offers metabolizable energy owing to its carbohydrate-rich composition (54.1 percent). To evaluate biological safety, we conducted systematic evaluations ranging from in vitro simulated digestion to in vivo trials with live mice, indicating favorable biocompatibility and metabolic integration. The proposed approach offers a sustainable, low-environmental-impact solution for applications such as wildlife vaccination and emergency sustenance, thereby mitigating the ecological footprint of robotic deployment in sensitive environments.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79994-5",
+    "checked_at": "2026-12-02T17:08:03.115136+00:00"
+  },
+  "10.1038/s41467-026-79696-y": {
+    "text": "Spatial gene expression underlies tissue organization, development, and disease, yet current methods for detecting spatially variable genes (SVGs) fail to capture multi-scale structure, ensure cross-platform robustness, and connect to disease genetics. We present Spacelink, a unified framework modeling spatial variability at whole-tissue and cell-type resolution using an adaptive mixture of spatial kernels, summarized by an Effective Spatial Variability (ESV) metric. Spacelink achieves up to 3.7x higher power than eight existing methods, with false discovery rate control and stronger cross-platform concordance. Across three human tissues and 113 complex traits, Spacelink SVGs show 2.2x more disease informativeness than other gene programs. In mouse organogenesis, Spacelink identifies stage-associated developmental programs enriched for Wnt and Rap1 signaling, and links autism-risk gene perturbations to spatially structured, autism-enriched programs. In Alzheimer’s cortex, genes with declining ESV along amyloid and tau pathology implicate PKM , CLU , and GPI , with PKM tied to a colocalized splicing/amyloid quantitative trait locus.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79696-y",
+    "checked_at": "2026-12-02T17:08:03.908274+00:00"
+  },
+  "10.1038/s41467-026-80401-2": {
+    "text": "Germline stem cells (GSCs), the source of gametes, are the only stem cells capable of passing genes to future generations making them cellular units of natural selection. Yet, factors regulating their fitness, and thus governing GSC competition, which exist in both protochordates and mammals, remain poorly understood. We study how aging affects GSC fitness in the protochordate Botryllus schlosseri , an evolutionary crosspoint between invertebrates and vertebrates. GSCs were isolated using flow cytometry and characterized by single-cell RNA sequencing, supported by a new PacBio genome assembly. GSC transplantation assays confirmed their function, further validated through a transgenerational lineage tracing strategy combining membrane-labeling dyes and single-cell transcriptomic analysis. Leveraging our method to isolate them, we uncover significant age-related changes in GSCs, while spermatids and sperm show minimal differences, suggesting that reproductive aging is influenced primarily by GSCs rather than by gametes. Reduced expression of markers like DDX4 and PIWIL1 in aged GSCs mirrors trends in mammalian datasets, suggesting conserved age-associated molecular changes in GSCs across chordate evolution. This study provides new techniques that lay the foundation to investigate further drivers of GSC fitness and highlights fertility-related genes as promising targets for therapies to preserve reproductive health.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80401-2",
+    "checked_at": "2026-12-02T17:08:04.791103+00:00"
+  },
+  "10.1038/s41467-026-80078-7": {
+    "text": "In dynamic real-world applications, intelligent systems require hardware neural networks to perform flexible and rapid task switching while maintaining high accuracy. Here, we propose an ultra-fast weight reconstruction (UWR) strategy based on dual-state memristor (DS-Memristor) differential pairs. Programmable conductance enables long-term electrical weight storage, while global illumination enables array-scale-independent weight switching with a latency of ~23.7 μs, approaching the single-device-level response time. The correlated dark- and photo-conductance states further enable hardware-level knowledge transfer, analogous to transfer learning, increasing task accuracy from 84.9% to 97.5% in fully connected networks. A 32×64 memristor array experimentally achieves 94.32% classification accuracy, improving accuracy by 10.58% over conventional training while maintaining microsecond-scale switching. Simulations further demonstrate switching among up to 16 tasks within a single network, achieving an average accuracy of 81.59%. By combining nonvolatile weight storage, global weight reconstruction, and knowledge transfer, UWR provides a scalable approach for flexible multitask neuromorphic systems.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80078-7",
+    "checked_at": "2026-12-02T17:08:05.331565+00:00"
+  },
+  "10.1038/s41467-026-79980-x": {
+    "text": "While antimicrobial resistance (AMR) is a global health crisis, Latin American and Caribbean region faces the additional challenge of profound data scarcity. Local studies offer valuable insights, yet fragile healthcare infrastructure and lack of systematised indicators prevent accurate quantification of health and financial impacts. Grounded in data reflecting the true burden of AMR in resource-limited settings, governments can design pragmatic, context-specific plans. In this Commentary, the authors critically discuss the challenges that Latin American and the Caribbean region face in antimicrobial resistance research, raising awareness of the fragile healthcare infrastructure and lack of systematized indicators preventing accurate quantification of health and financial impacts.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41467-026-79980-x",
+    "checked_at": "2026-12-02T17:08:05.812392+00:00"
+  },
+  "10.1038/s41467-026-79669-1": {
+    "text": "Despite the widespread use of lipid nanodiscs for structure–function studies of membrane proteins, little is known about how lipids are spatially organized within nanodiscs and how this organization influences embedded proteins. The activity and conformational equilibria of the human A 2A adenosine receptor, a class A G protein-coupled receptor, are highly sensitive to anionic lipids that directly interact with the receptor. We leverage this lipid-dependent sensitivity to probe the accessibility of anionic lipids across nanodiscs of varying sizes. We identify a threshold concentration of anionic lipids required to fully populate active receptor conformations that is higher for POPS than for POPG. Simulations reveal that POPS and POPG each form lipid clusters reducing the effective availability of anionic lipids to interact with the receptor. This effect is stronger for POPS and scales with increasing nanodisc size, correlating with experimental biophysical and biochemical measurements. Simulations further identify positively charged residues within the membrane scaffold protein that coordinate anionic lipid headgroups. Targeted protein engineering reduces the threshold concentration of anionic lipids required for receptor activation, providing a strategy to control lipid accessibility within nanodiscs. Because membrane scaffold proteins are derived from apolipoprotein A-I, our results give rise to a hypothesis that analogous lipid–protein interactions may contribute to lipid organization in biological lipoprotein particles, including high-density lipoproteins (HDL).",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79669-1",
+    "checked_at": "2026-12-02T17:08:09.517918+00:00"
+  },
+  "10.1038/s41467-026-79688-y": {
+    "text": "Heterogeneous catalytic ozonation (HCO) is promising for advanced wastewater treatment, yet precisely designing dual-atom catalysts (DACs) and elucidating how inter-site synergy governs HCO pathways remain challenging. Herein, we report an atomically dispersed FeCo DAC with well-defined FeCo-N 6 sites, where adjacent metal centers enable efficient inter-site electronic coupling and regulate HCO pathways. The FeCo DAC outperforms its single-atom counterparts, achieving a 1.6-2.0-fold enhancement in reaction kinetics. Mechanistic investigations suggest a Janus-type effect: Fe atoms preferentially activate ozone and generate surface-bound reactive oxygen species (*O, *O 2 ), while adjacent Co atoms mediate internal electron transfer and convert *O 2 toward singlet oxygen, driving nonradical evolution. Furthermore, millimeter-sized FeCo dual-atom carbon beads were engineered for fixed-bed operation, stably treating multiple types of real wastewater with effluent COD below 50 mg L −1 . This work uncovers a fundamental principle of Janus-type dual-atom synergy, demonstrating how atomic-level interactions regulate reactive oxygen species generation for efficient wastewater purification.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79688-y",
+    "checked_at": "2026-12-02T17:08:10.862292+00:00"
+  },
+  "10.1038/s41467-026-78961-4": {
+    "text": "Quantifying mutation rates is central to studying evolution in clinical and experimental systems, yet current methods are labor intensive, difficult to validate, and, in cancer, often yield inconsistent estimates. Here we present μ Seq, a combined experimental and theoretical framework that infers mutation rates from deep sequencing of a single clonal expansion relative to a closely related ancestor. Extending the classic Luria-Delbrück fluctuation test to the subclonal mutation spectrum, μ Seq accounts for sequencing depth and sampling noise on firm theoretical grounds and is validated against mutation-accumulation line experiments. We explore the reference distance, sequencing depth, genome size, and mutation-frequency range required for accurate inference, showing that violating these conditions produces errors that may span several orders of magnitude, explaining biases in patient-derived estimates. Our validation of μ Seq in colorectal cancer organoids, yeast, and mouse xenografts, reveals purifying selection in mutation-accumulation lines and shows broad applicability to growing asexual populations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-78961-4",
+    "checked_at": "2026-12-02T17:08:11.424590+00:00"
+  },
+  "10.1038/s41467-026-80377-z": {
+    "text": "Gaze estimation for augmented and virtual reality requires efficient image processing. Here, we present MetaGaze, a metasurface-based optoelectronic neural network for eye segmentation and gaze estimation. A bilayer metasurface generates four optical channels, which are combined into two signed feature maps and processed by a lightweight electronic network. On the metasurface-reconstructed pseudo-eye dataset, MetaGaze-S1 reduces floating-point operations by 47% and network forward-pass latency by 36% to 8.92 ms relative to UGaze-S2, with segmentation mIoU decreasing from 0.9538 to 0.9333. Controlled pseudo-eye evaluation yields a mean angular error of 0.47°. Preliminary experiments with three participants yield a mean angular error of 2.87° under a pooled frame-level split, using a 1-s exposure. These results demonstrate optical offloading of task-specific feature extraction, while identifying optical throughput and generalization as constraints for future wearable implementations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80377-z",
+    "checked_at": "2026-12-02T17:08:12.037933+00:00"
+  },
+  "10.1038/s41467-026-79834-6": {
+    "text": "Coherent extreme-ultraviolet (EUV, λ < 120 nm) sources based on solid-state high-harmonic generation (HHG) are attractive for semiconductor metrology owing to their short wavelength, compactness and beam controllability, but optical damage of the crystal limits the driving power and hence the attainable EUV power. Here we demonstrate power scaling of solid-state HHG using an actively controllable multi-spot driving field. A spatial light modulator splits the near-infrared driver (λ = 800 nm) into a 2×2 to 5×5 array on a 150-µm-thick MgO crystal, keeping every spot below the damage threshold while the emitted EUV beams are spatially superposed. The EUV power from the 5×5 array exceeds that of a single spot by factors of 10, 17 and 36 at the 7th (115 nm), 9th (89 nm) and 11th (73 nm) harmonics, and remains stable within 5 % over one hour. Multi-spot HHG offers a practical route to high-power tabletop EUV sources.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79834-6",
+    "checked_at": "2026-12-02T17:08:12.421394+00:00"
+  },
+  "10.1038/s41467-026-79641-z": {
+    "text": "Uncertainties surround the timing, magnitude, and biological impacts of the progressive rise of oxygen on Earth. A study in Nature Communications reports responses of >100 experts to a questionnaire that assesses the prevailing views and open questions in this field. Uncertainties surround the timing, magnitude, and biological impacts of the progressive rise of oxygen on Earth. A study in Nature Communications reports responses of >100 experts to a questionnaire that assesses the prevailing views and open questions in this field.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41467-026-79641-z",
+    "checked_at": "2026-12-02T17:08:12.959790+00:00"
+  },
+  "10.1038/s41467-026-80431-w": {
+    "text": "Extracellular vesicles show great promise as biomarkers and therapeutic vectors, yet the lack of dependable, high-efficiency isolation methods hinders reproducibility, cross-laboratory comparisons, and clinical translation of methods using them. Here, we introduce an enzyme-driven nanoswimmer platform that achieves >85% yield of high-purity vesicles in 40–45 minutes using equipment available in resource-limited settings. Nanoswimmers produce directional gas jets during urea or glucose catalysis, increasing vesicle capture through hydrophobic interactions with the nanoswimmer spiropyran surface. Ultraviolet light reverses this capture by inducing hydrophobic-to-hydrophilic isomerization of spiropyran. Nanoswimmers yield better vesicle recovery than ultracentrifugation from complex biological samples, including serum and urine, to improve proteomic profiling of disease-specific vesicle factors; detection of cancer-associated vesicle markers; and production of therapeutic vesicles. Nanoswimmers are reusable and should, in theory, be useful in scalable and automated vesicle isolation procedures, providing a transformative approach to overcome critical challenges in vesicle research and accelerate development of extracellular vesicle-based diagnostics and therapeutics.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80431-w",
+    "checked_at": "2026-12-02T17:08:13.432011+00:00"
+  },
+  "10.1038/s41467-026-79769-y": {
+    "text": "Increasingly frequent and intense marine heatwaves are driving widespread coral mortality within the euphotic zone. In contrast, mesophotic coral ecosystems (MCEs)—spanning turbid, low-light shallow reefs (‘brown’ MCEs) and clear, low-light deeper reefs (‘blue’ MCEs)—often show greater resilience, leading to the hypothesis that they may serve as refugia under accelerating climate change. Yet, whether MCEs can offer long-term refuge remains unclear, in part due to key temporal dynamics remaining unresolved. Here, we argue for the urgent integration of palaeontological data to address this knowledge gap. By bridging neontological and palaeontological perspectives, we aim to improve understanding of MCEs’ capacity to buffer coral biodiversity and inform conservation strategies in a warming ocean.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79769-y",
+    "checked_at": "2026-12-02T17:08:13.873912+00:00"
+  },
+  "10.1038/s41467-026-80135-1": {
+    "text": "Nighttime unmanned aerial vehicle (UAV) vision requires compact detectors that combine broadband infrared detection with in-sensor processing, yet visible-light sensors fail in darkness and existing long-wave infrared (LWIR) detectors typically require cryogenic cooling and off-chip computation. Self-powered two-dimensional (2D) van der Waals photodetectors combining LWIR sensing, in-sensor convolution, and nighttime UAV perception are currently underexplored. Here we report Nb 8 PtSe 20 , a metallic 2D van der Waals material in which the Pt–Se bonding expands the Se–Nb rings to yield a large six-membered ring area (~15 Å 2 ). Its metallic electronic structure enables room-temperature, self-powered photothermoelectric detection from 671 nm to 10.6 μm. At 10.6 μm, the device delivers a zero-bias responsivity of 3.0 A W −1 and a responsivity of 100.6 A W −1 at 0.5 V. Its bidirectional photocurrent scales linearly with illumination position and intensity, enabling in-sensor convolution across visible and infrared bands. Combined with a multimodal Vision Transformer, the Nb 8 PtSe 20 sensor array achieves a mean average precision (mAP) of 50.76% for nighttime UAV small-object detection on the RGBTDronePerson dataset, outperforming architectures without in-sensor convolution (45.82%) and single-modality network (23.00%). These results establish Nb 8 PtSe 20 as a platform for broadband optoelectronics and hardware-efficient intelligent vision in low-visibility environments.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80135-1",
+    "checked_at": "2026-12-02T17:08:14.322924+00:00"
+  },
+  "10.1038/s41467-026-79234-w": {
+    "text": "Excessive alcohol consumption is increasingly recognized as a health risk. In response, new non-alcoholic products are being introduced as alternatives to alcoholic drinks. However, current non-alcoholic alternatives of beverages such as beer, wine and spirits often lack flavor, body and mouthfeel. These defects are caused by the lack of ethanol, a crucial flavor compound that influences taste directly and indirectly. Here, we combine extensive chemical analyses with machine learning to identify natural compounds that mimic the aroma and mouthfeel of ethanol. We established an extensive chemical (224 parameters) and sensory (81 descriptors) dataset of non-alcoholic ( n = 38) and alcoholic beers ( n = 136). Using machine learning models and mutual information correlation analyses, we identified glycerol and dextrin as important contributors to body and mouthfeel, and 1-propanol, 1-butanol, 2-methyl-1-butanol, isoamyl alcohol, ethyl acetate, and dimethyl sulfide as contributors to the alcoholic aroma, while piperine and nicotinic acid (vitamin B3) mimic the warming effect of ethanol. We show that supplementing a mixture of these compounds enhances the body and alcoholic impression of alcohol-free lagers and ale, and that their effects are generalizable to other alcohol-free beverages such as gin-and-tonic. Together, our results highlight the potential of machine learning approaches for developing healthier, tasteful foods in general, and non-alcoholic alternatives in particular.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79234-w",
+    "checked_at": "2026-12-02T17:08:15.026972+00:00"
+  },
+  "10.1038/s41467-026-79839-1": {
+    "text": "Analyses of 16S rRNA gene sequences are central to research on prokaryotic systematics, diversity, and molecular ecology. The LTP database, which compiles all available 16S rRNA gene sequences of bacterial and archaeal type strains, has served taxonomists for two decades. Here we report LTPlus, a manually curated and aligned database expanding LTP with high-quality sequences covering most of the known prokaryotic phylogenetic diversity. LTPlus intends to be a compact, continuously maintained and optimized dataset for taxonomists to select high-quality sequences for phylogenetic inferences, and for evaluating taxonomic incongruencies. To this purpose, LTPlus integrates non-redundant sequences, applying a 99% identity threshold, obtained from available public databases up to 2025. A manually curated alignment of ~100 K positions allowed reconstructing a phylogenetic tree with stable topology. In addition, we superimposed official nomenclature from the International Code of Nomenclature of Prokaryotes to make LTPlus useful for taxonomic practices. The database and its associated OPUcheck tool allow fast evaluation of amplicon sequence diversity in microbiomes based on 16S rRNA sequences. We anticipate that LTPlus will be useful to taxonomists, ecologists, and other researchers requiring an identification of their query microorganisms.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79839-1",
+    "checked_at": "2026-12-02T17:08:15.461186+00:00"
+  },
+  "10.1038/s41467-026-79729-6": {
+    "text": "Translating molecular design principles into predictive rules for extended solid-state materials remains a fundamental challenge in chemistry. The substituent effect, a cornerstone of molecular chemistry, is well understood at the molecular level yet often becomes ambiguous in solids where collective electronic interactions dominate. Here, we establish a quantitative framework to elucidate how the substituent effect governs charge transport in extended crystalline materials using a family of eight isoreticular conductive metal-organic frameworks constructed from hexahydroxytriphenylene ligands bearing substituents with varied electronic and steric characteristics. Small electron-withdrawing groups are found to improve energy-level alignment and enhance charge transport, whereas bulky electron-donating groups suppress charge transport. To unify the electronic and steric contributions from the substituents, we introduce a parameter, the harmonic substituent constant, that correlates experimental charge transport parameters, establishing a conceptual bridge between classical molecular substituent theory and charge transport in extended solids.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79729-6",
+    "checked_at": "2026-12-02T17:08:15.962931+00:00"
+  },
+  "10.1038/s41467-026-79662-8": {
+    "text": "In the version of this article initially published, a copy-paste error occurred during data compilation, resulting in the duplication of the 1.9 GPa data for the 2.8 GPa dataset and the 5.1 GPa data for the 6.5 GPa dataset. Consequently, the neutron diffraction curve at 2.8 GPa in Fig. 4e as well as those at 2.8 and 6.5 GPa in Supplementary Fig. 4d were affected. The Source Data and figures have been updated in the HTML and PDF versions of the article. For comparison, the original figures are available as Supplementary Information accompanying this amendment.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:08:18.205148+00:00"
+  },
+  "10.1038/s41467-026-80185-5": {
+    "text": "In the version of this article initially published, estimated economic value loss figures were incorrect due to manuscript revision errors. In the Abstract and first paragraph of the Discussion, the value of trade disruption at chokepoints, now listed at USD191 billion annually, is revised from the original “USD192 billion.” In the Abstract, in the second paragraph of the “Chokepoint economic risk” section and fifth paragraph of the Discussion, a loss risk of USD9.8 billion per year replaces the original “USD10.7 billion per year.” In the third paragraph of the “Expected value of trade disrupted” section, the expected value of trade disrupted figure of USD191.4 billion per year replaces the original “USD191.5 billion.” In the fifth paragraph of the Discussion, a container freight rate increase of USD3.4 billion now replaces the original “USD7.6 billion.” The changes are made in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:08:20.645927+00:00"
+  },
+  "10.1038/s41467-026-80453-4": {
+    "text": "In the version of this article initially published, in the Supplementary Fig. 10a Source Data and associated figure panel, the FTIR intensity dataset for Zn‑TAPB‑COF‑1 (Supplementary Fig. S10a, column M in the worksheet titled Figures S9–12) was mistakenly overwritten with the dataset for ZnZn‑TAPT‑COF‑1 (Supplementary Fig. S11b). In the Fig. 3 Source Data, the dataset for ZnZn‑TAPB‑COF‑1 (Fig. 3h, columns from HF to OW in the worksheet titled Figure 3) was incorrectly copied from data for Zn‑TAPB‑COF‑1 (Fig. 3g). The corrected Supplementary Information and Source Data are available alongside this amendment. Due to the age of the article, the files cannot be updated directly. This notice serves to correct the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:08:39.042616+00:00"
+  },
+  "10.1038/s41467-026-80300-6": {
+    "text": "In the original version of this article, references 32–37 were incorrect. These references have been replaced with the correct references to Heumos et al. ( Nat. Rev. Genet . https://doi.org/10.1038/s41576-023-00586-w , 2023), Kumar et al. ( Nature https://doi.org/10.1038/s41586-023-06252-9 , 2023), Gray et al. ( Dev. Cell https://doi.org/10.1016/j.devcel.2022.05.003 , 2022), Reed et al. ( Nat. Genet . https://doi.org/10.1038/s41588-024-01688-9 , 2024), Travaglini et al. ( Nature https://doi.org/10.1038/s41586-020-2922-4 , 2020) and Sikkema et al. ( Nat. Med . https://doi.org/10.1038/s41591-023-02327-2 , 2023), respectively. The subsequent references have been reordered and renumbered accordingly, and the corresponding in-text citations have been updated. The original references 32–37, which are no longer cited, have been removed. The errors are corrected in the PDF and HTML versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:08:41.043486+00:00"
+  },
+  "10.1038/s41467-026-80009-6": {
+    "text": "In the version of this article initially published, there were copy-paste errors in the values listed in the Source Data for Figs. 4b, c, g and 5m and Supplementary Figs. 5d and 6a. Only the presentation of Fig. 4b, c, g and corresponding Supplementary Fig. 6a were affected. These errors do not affect the study’s conclusions or the validity of the reported findings. The Source Data and corresponding figures have now been amended in the HTML and PDF versions of the article. For comparison, the original figures are available as Supplementary Information accompanying this amendment.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:08:52.013959+00:00"
+  },
+  "10.1038/s41467-026-80152-0": {
+    "text": "Following publication of this article, text in the third paragraph of the Discussion has been revised to clarify differences between the current study and findings by Dias-Solange et al. ( Sci. Adv ., https://doi.org/10.1126/sciadv.ads6862 (2025)). For comparison, the original text follows: “However, our data conflict with recent claims made by Dias-Solange et al. 49 that suggested dimerization of 3C with or without the CL RNA. We identified several differences in their experimental conditions and flaws in data interpretation while exploring potential reasons for this discrepancy. First, based on a previous study, they introduced multiple mutations in the 3C protein (G55A, D58A, and V63A) to reduce aggregation or dimerization44. Although it remains unclear how these mutations affected dimerization, interpreting the 3C dimerization using such a construct is self-contradictory. Second, some conditions, such as the K+ concentration used in their measurements, differ from ours. While K+ seems to influence 3C oligomerization based on their mass-photometry (MP) results, their report does not clarify its role49. Third, the limitations of the MP technique in analyzing the molecular mass of a small protein with an MW less than 50 kDa make their data interpretations questionable.” The text is updated in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:09:31.380062+00:00"
+  },
+  "10.1038/s41467-026-80151-1": {
+    "text": "In the version of this article initially published, there was an error in the electron analyzer description in the “Operando ambient pressure XPS measurements and data analysis” section of the Methods, where the text now reading “The analysis chamber was separated from the differentially pumped electrostatic lens system and the hemispherical electron analyzer (Hipp-3, Scienta Omicron) by a 0.3 mm aperture. … The C 1s, O 1s, Ni 2p, and Ti 2p XPS spectra were all collected at the photon energy of 1240 eV with a step size of 0.1 eV” now replaces the original “The analysis chamber was separated from the differentially pumped electrostatic lens system and the hemispherical electron analyzer (Phoibos 150, SPECS Surface Nano Analysis GmbH) by a 0.3 mm aperture. … The C 1s, O 1s, Ni 2p, and Ti 2p XPS spectra were all collected at the photon energy of 1240 eV with a step size of 0.1 eV using the Hipp-3 electron energy analyzer (Scienta Omicron).” The text is amended in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:09:39.993395+00:00"
+  },
+  "10.1038/s41467-026-80006-9": {
+    "text": "In the version of the article initially published, the Fig. 8b legend incorrectly stated that the healthy-control group comprised “ n = 30”; the correct value is “ n = 7”. In the Fig. 9d legend, the sample sizes for both E16.5 WT and Frem2 G7229A/G7229A lungs were incorrectly given as “ n = 5”; the correct value for each group is “ n = 6”. In the Supplementary Fig. 2a legend, the genotype was incorrectly given as “ Frem2 G7229A/G7229A ” ; the correct genotype is “ Frem2 −/− ”. In the Supplementary Fig. 7b legend, the sample sizes for both E16.5 WT and Frem2 G7229A/G7229A were incorrectly given as “ n = 6”; the correct value for each group is “ n = 3”. In the Supplementary Fig. 8f legend, TUNEL + cells were incorrectly described as being quantified “per 500 mesothelial cells”; the correct description is “per 500 lung parenchymal cells”. This correction has been made to the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:10:08.953302+00:00"
+  },
+  "10.1038/s41467-026-80003-y": {
+    "text": "In the version of this article initially published, in the “Methods—Determination of light intensity” section, there was a typographical error in a radius listed in Eq. (10), where in the last term now reading \\(\\frac{\\pi \\left({r}_{3}^{2}-\\,{r}_{2}^{2}\\right)\\,\\times \\,\\left({I}_{{{{\\rm{C}}}}}+\\,{I}_{{{{\\rm{E}}}}}\\right)}{\\pi {r}_{3}^{2}}\\) , \\({r}_{2}^{2}\\) appeared originally as \\({r}_{1}^{2}\\) . The equation has been amended in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:10:27.475084+00:00"
+  },
+  "10.1038/s41467-026-79664-6": {
+    "text": "In the version of the article initially published, an error occurred in the calculation of the error bars in Figs. 2d,e,f and 5c. Due to an oversight in Excel, the average absolute deviation function (AVEDEV) was incorrectly used instead of the standard deviation in the calculation of the error bar. The figures and source data have now been corrected. The original figures are available for comparison in the Supplementary information accompanying this notice.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:10:28.134665+00:00"
+  },
+  "10.1038/s41467-026-80499-4": {
+    "text": "In the version of this article initially published, the gene editing efficiencies of the herA1 and cas1 targets reported in the sixth paragraph of the “TnpB facilitates gene editing on diverse TAMs without compromising transformation efficiency” section were incorrect, where “92.68% and 85.0%” now replace “91% and 82%.” In the Source Data for Fig. 3c, the TAM sequences of the herA1 and cas1 targets were labeled incorrectly and are amended to read “CTTGA” and “ATTGA,” respectively. The text and Source Data are now updated in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:10:28.785548+00:00"
+  },
+  "10.1038/s41467-026-80184-6": {
+    "text": "In the version of this article initially published, there were textual errors in the figure captions and text. In the Fig. 1 title, now reading “Oat and rice seeds form fibrillar aggregates after 10 h of cooking,” “soybean” has been removed for clarity. In the Fig. 2A caption now reading “Oat globulin samples underwent proteolysis predominantly under pH2 conditions,” predominantly now replaces the original “exclusively.” In the Fig. 5B caption, in the text now reading “Hydrophobicity (yellow) to hydrophilicity (green) is indicated by the color bar,” hydrophobicity and hydrophilicity are swapped. In the last paragraph of the “Mass spectrometry” section, in the text now reading “…followed by MS2 scans in the Orbitrap analyzer,” Orbitrap analyzer replaces the original “linear trap.” In the second paragraph of the “Cryo-electron microscopy (Cryo-EM) sample preparation and data collection” section, in the text now reading “…with 2 s exposure time and −1.0 to −2.0 μm defocus value in a total dose of 55 e-Å –2 ,” e-Å –2 replaces the original “e-Å 2 .” The changes are made in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:10:50.181042+00:00"
+  },
+  "10.1038/s41467-026-80010-z": {
+    "text": "In the original article, the group-wise 1.5×interquartile range (IQR) screening procedure applied to Fig. 3 was not explicitly described, and unavailable cosine-similarity observations were incorrectly represented as numerical values. We have clarified the analysis procedures, corrected the handling of missing data and statistical reporting, and revised Fig. 3 and its legend to ensure that the displayed observations, summary statistics, and sample sizes are consistent with those used in the statistical analyses.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:11:09.303110+00:00"
+  },
+  "10.1038/s41467-026-80008-7": {
+    "text": "In the version of the article initially published, in the seventh paragraph of the “Spectral characteristics of aperiodic activity drive ripple detection during sleep” section, the sentence “To illustrate and summarize these results, we calculated the percent overlap of observed ripples relative to the surrogate distribution (Fig. 2f)” should have read “To illustrate and summarize these results, we calculated the percent overlap of observed ripples by dividing the number of detected ripples on surrogate data by the number of ripples detected on experimental data (Fig. 2f).” In the “Event density over time” section of the “Methods,” the text “…by dividing the number of ripples detected on experimental data by those detected on surrogate simulated data” should have read “...by dividing the number of detected ripples on surrogate simulated data by the number of ripples detected on experimental data.” These corrections have been made to the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:11:20.373313+00:00"
+  },
+  "10.1038/s41467-026-80457-0": {
+    "text": "In the version of this article initially published, there were errors in the main text, Source Data and Supplementary Information. In the seventh paragraph of the “Effects of SAMs on perovskite crystallization” section, the mobility of S-BA-SAM was incorrectly reported as 7.92 × 10⁻⁵ and has been corrected to 7.29 × 10⁻⁵; the corresponding unit in the main text and Supplementary Fig. 39 has been corrected from cm⁻² V⁻¹ s⁻¹ to cm² V⁻¹ s⁻¹. In the third paragraph of the “The PV performance of WBG single-junction PSCs” section, the control and target device values were reversed; the corrected values for the control, O-BA-SAM-modified, N-BA-SAM-modified and target devices are 1.48, 1.44, 1.45 and 1.01 kT/q, respectively. In the Source Data for Supplementary Fig. 47b, column T inadvertently duplicated column R and the label “S-BA-SAM” was incorrectly given as “S-BA-SAN”; the duplicated column has been removed and the label corrected. The caption to Supplementary Fig. 48 incorrectly stated the illumination duration, which has been corrected to 60 min. In Supplementary Fig. 46b, the labels for Me-4PACz and S-BA-SAM were interchanged and are now corrected. The text, Source Data and Supplementary Information are now amended in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:11:58.323833+00:00"
+  },
+  "10.1038/s41467-026-79997-2": {
+    "text": "In the version of the article initially published, there were numerous copy–paste errors in the source data for Fig. 1h–j. Fig. 1 and its source data have been corrected, as seen in Fig. 1, below. In the Supplementary Fig. 7d source data, the uncorrected vernier caliper measurements of seed thickness for SMS6 G -OE1 were inadvertently copied into the entries for SMS6 G -OE3 . The source data and figure have been corrected. In the source data for Supplementary Fig. 24c, the third reported P value was “0.08” but should have been “0.59.” These corrections have been made to the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:12:12.339823+00:00"
+  },
+  "10.1038/s41467-026-80182-8": {
+    "text": "In the original version of this article, there were errors in several figures and the associated Source Data. In Fig. 2c, the labels for the Dub and Akk groups were inadvertently switched; in Fig. 2g, an incorrect representative HE-staining image was shown for the Abx-Akk group; in Fig. 3i, an incorrect representative HE-staining image was shown for the Gpr43 −/− Veh group. In Supplementary Fig. 7e, an incorrect representative image was shown for the Veh group.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:12:14.674217+00:00"
+  },
+  "10.1038/s41467-026-80000-1": {
+    "text": "In the version of this article initially published, there were errors in the Fig. 5e–g x -axis units (average CS power (mW)), where the original ranges “1.0–2.5” are now replaced by “1.0–2.6.” The figure is now amended in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:13:07.028492+00:00"
+  },
+  "10.1038/s41467-026-79463-z": {
+    "text": "In the version of this article initially published, in the Fig. 3c Source Data, there was a copy–paste error of Ir(PPy)₂acac absorption values into the tCz-FI-Abs column. In Fig. 5b, a maximum PE of “187.7 lm/W” was originally reported; the correct value is “185.5 lm/W.” The value in the figure has been updated with identical edits in the abstract, introduction, Results, Discussion and Table 1. The changes are made in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:13:55.318277+00:00"
+  },
+  "10.1038/s41467-026-80395-x": {
+    "text": "In the version of this article initially published, several errors were present in the main text. In the Fig. 3c legend, “counter” should have read “contour”; in the first paragraph of the “Demonstration of 3D multifunctional glass architectures” section, “4.8 µmol” should have read “4.8 µmol g −1 ”; in the third paragraph of the Results,“450 to 710 nm” should have read “456 to 720 nm”; and in the third paragraph of the “Physical and chemical dual confinement of QDs” section, “30 days” should have read “38 days” and “86% of its PL intensity after 16 h” should have read “87% of its PL intensity after 17 h.”",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:13:56.216220+00:00"
+  },
+  "10.1038/s41467-026-79734-9": {
+    "text": "In the version of this article originally published, there were errors in several figures, figure legends, statistical analyses, Supplementary Information and Source Data files. In Fig. 4g and associated Source Data, an unintentional copy-paste error was made. The group mean was mistakenly included as the fifth independent observation; the actual number of independent samples should be n = 4 (as indicated in the legend). In Fig. 4f, graph values were mislabeled during figure layout. The figure and Source Data themselves are correct. The values were updated to match the Source Data. In the Methods “TCGA database analysis” section, during revision, the TCGA analysis was updated to a newer database release. The sample sizes in the Methods were inadvertently left from the previous release and have now been updated. The analyses and conclusions are unchanged",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:14:07.833111+00:00"
+  },
+  "10.1038/s41467-026-79999-0": {
+    "text": "In the original version of the manuscript, Eq. (4) of the Methods section and Eq. (S4) in the Supplementary Information for Bloch-Grüneisen form of resistivity had an incorrect prefactor, with (θ_D) appearing in the denominator. In the correct expression, (θ_D) appears in the numerator with an additional (ℏ/4) in the denominator. This error was typographical and did not impact any of the calculations. The associated reference for this equation, ref. (16) of the manuscript, and Supplementary ref. (41) were incorrect and are now replaced by Allen, P.B. in Handbook of Superconductivity (Poole, C. P., Jr., Ed.) 478–483 (Academic Press, 1999). The text and Supplementary Information have now been updated in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:14:23.363353+00:00"
+  },
+  "10.1038/s41467-026-78183-8": {
+    "text": "In the version of this article initially published, in Fig. 2b(ii) and Fig. 4b(ii), the P values originally reported were incorrect; in Equations (2), (4), typographical errors were present. In Supplementary Fig. 3, the P values originally reported were incorrect; in Supplementary Figs. 8, 9 legends, there were errors in the range provided (now reading 0.1 to 10 rad/s). In the Supplementary Figs. 3, 8, 9 Source Data, raw data were omitted. In the text, the last sentence of the first paragraph of the “Optimization of the muscle block: Enriching the texture and flavors through myogenesis” section, originally reading “Additionally, there was no significant difference in the cell viability of the HALC and LALC compared to that of the culture well group, confirming the non-cytotoxicity of the HALC and LALC scaffolds,” has now been removed. In the third paragraph of the “Cell differentiation section,” in the text now reading “The angular frequency ranged from 0.1 to 10 rad/s (Shear strain at 1%),” rad/s now replaces “%,” while in the paragraph below Equation (3), the following text has now been included: “The reported modulus represents the mean of the values obtained over the angular-frequency range of 0.1–10 rad/s.” The text, figures, Supplementary Information and Source Data are now updated in the HTML and PDF versions of the article. For comparison, the original Figs. 2, 4 are available as Supplementary Information accompanying this amendment.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:14:41.799226+00:00"
+  },
+  "10.1038/s41467-026-80394-y": {
+    "text": "In the version of this article initially published, the legends to Fig. 2a, d, e were incorrect. In Fig. 2a legend, in the text now reading “Correlation among the 2a/1A ratio, Mn, SEC, and Ð SEC in the synthesis of 4a ,” Ð SEC replaces the original “ Ð = M w / M n .” In the Fig. 2d legend, now reading “Correlation among the monomer conversion, M n , SEC , and Ð SEC ,” Ð SEC replaces the original “ Ð . ” In the Fig. 2e caption, now reading “SEC traces (eluent: THF) of poly(aryl isocyanide) before and after ring expansion using a macroinitiator 3a ,” 3a was originally missing. The figure legends are updated in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:14:43.591281+00:00"
+  },
+  "10.1038/s41467-026-80454-3": {
+    "text": "In the version of this article initially published, there were typographical errors. In the Abstract, in the text now reading “(3.13 A mg PGM −1 @0.65 V),” A was missing; in the fourth paragraph of the Introduction, in the text now reading “MA (3.13 A mg PGM −1 @ 0.65 V) and specific PPD (2.55 W mg PGM −1 ),” MA and specific PPD were originally interchanged; in the first paragraph of the Discussion, in the text now reading “3.13 A mg PGM −1 @0.65 V,” A was missing. In the second paragraph of the “HOR and AEMFCs performance” section, the text now reading “which is ca. 7.9- and 15.1-folds of Pt/C (0.822 A mg Pt −1 ” replaces the original “which is ca. 10.0- and 15.1-folds of Pt/C (0.65 A mg Pt −1 )”; in the first paragraph of the “Anion exchange membrane water electrolyzers (AEMWE) tests” section, the text now reading “anode (2.25 × 2.25 cm 2 ) and cathode (2.25 × 2.25 cm 2 )” replaces the original “anode (2.25 cm) and cathode (2.25 cm).” The changes have been made in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:14:44.863641+00:00"
+  },
+  "10.1038/s41467-026-79462-0": {
+    "text": "In the version of this article initially published, in the Fig. 2o Source Data and associated figure plot, AIH group values were not normalized; in the Fig. 3c Source Data, during manual data compilation, six values from positive- and negative-ion modes was inadvertently mixed, while other values were represented incompletely. In Supplementary Fig. 4b, the label in the first line originally read “TUDCA” and is now amended to read “TCDCA.” The Source Data, Fig. 2, and the Supplementary Information are updated in the HTML and PDF versions of the article. For comparison, the original Fig. 2 is available as Supplementary Information accompanying this amendment.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-02T17:15:02.883842+00:00"
+  },
+  "10.1038/s43247-026-04181-9": {
+    "text": "The Colorado River is a critical water source for the arid and semi-arid U.S. Southwest, yet projections of its future streamflow remain uncertain, partly due to long-standing climate model biases in representing mountain hydroclimate. Across global climate models with grid resolutions from ~250 km to ~25 km, model performance generally improves at finer resolutions, consistent with better representation of complex topography and high-elevation snowpack. Snowpack acts as a hydrological buffer by storing precipitation that would otherwise be subject to evapotranspiration and releasing it as runoff months later. Under present-day conditions, variability in high-elevation snowpack and runoff is primarily controlled by precipitation. Under continued warming, however, winter temperatures approach or exceed the melting threshold, amplifying snowpack sensitivity to temperature and shifting precipitation partitioning toward evapotranspiration at the expense of runoff. Lower-skill models, which typically operate at coarser resolution, inadequately represent these processes, leading to biased runoff responses. Although differences in precipitation projection contribute to runoff projection uncertainty, their influence is secondary within the range projected by current models. The dominant source of uncertainty stems primarily from structural bias in how models represent snow-related processes that mediate runoff responses to warming.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04181-9",
+    "checked_at": "2026-12-02T17:15:05.885550+00:00"
   }
 }
