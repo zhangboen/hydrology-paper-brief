@@ -9651,5 +9651,257 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s43247-026-04181-9",
     "checked_at": "2026-12-02T17:15:05.885550+00:00"
+  },
+  "10.1038/s41586-026-11500-9": {
+    "text": "Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates. 1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic framework in a directional manner. 7,8 Here we show that protonated alkyl pyridines undergo photochemical ring contraction to bicyclic aziridinium ions 9,10 that rearrange before returning to a different pyridinium isomer. This sequence enables positional isomerization through directional movement of the ring nitrogen relative to the carbon substituents. Experimental and computational studies support a mechanism in which strained bicyclic cations interconvert through aza-benzvalenium intermediates, with product formation governed by differential cycloreversion barriers. The reaction displays strong selectivity for substrates bearing sterically differentiated alkyl groups at the 3,5-positions, preferentially relocating the smaller substituent adjacent to the nitrogen atom. These findings reveal complementary excited- and ground-state pyridinium reactivity and provide a strategy for constitutional reorganization within the pyridine framework, enabling access to isomeric substitution patterns that are difficult to obtain by conventional synthetic approaches.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11500-9",
+    "checked_at": "2026-12-03T21:09:39.373575+00:00"
+  },
+  "10.1038/d41586-026-03876-5": {
+    "text": "The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03876-5",
+    "checked_at": "2026-12-03T21:09:39.962726+00:00"
+  },
+  "10.1038/d41586-026-03893-4": {
+    "text": "He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03893-4",
+    "checked_at": "2026-12-03T21:09:40.482720+00:00"
+  },
+  "10.1038/d41586-026-03971-7": {
+    "text": "Researchers have spent decades preparing for quantum threats. Now governments and tech firms are urging the migration to post-quantum cryptography.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03971-7",
+    "checked_at": "2026-12-03T21:09:49.436325+00:00"
+  },
+  "10.1038/d41586-026-03902-6": {
+    "text": "The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03902-6",
+    "checked_at": "2026-12-03T21:09:50.085336+00:00"
+  },
+  "10.1038/d41586-026-03969-1": {
+    "text": "US biomedical funder wants scientists to share manuscripts online as soon as they submit them to journals.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03969-1",
+    "checked_at": "2026-12-03T21:09:50.599354+00:00"
+  },
+  "10.1038/s41586-026-11447-x": {
+    "text": "In the version of this article initially published, the IMPACC Network author list included one member, Tyson Holmes, who has since been removed at his request. The author list is amended in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-03T21:09:55.814169+00:00"
+  },
+  "10.1038/d41586-026-03931-1": {
+    "text": "A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions. Hear the biggest stories from the world of science | 02 December 2026",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03931-1",
+    "checked_at": "2026-12-03T21:10:00.250909+00:00"
+  },
+  "10.1038/d41586-026-03916-0": {
+    "text": "Wee ‘water bears’ bounce back after years of desiccation by turning cells’ interiors into what might be a glass-like state.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03916-0",
+    "checked_at": "2026-12-03T21:10:05.147550+00:00"
+  },
+  "10.1038/d41586-026-03929-9": {
+    "text": "Europe’s Gaia space observatory releases massive trove of data — wowing astronomers.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03929-9",
+    "checked_at": "2026-12-03T21:10:13.783231+00:00"
+  },
+  "10.1038/s41561-026-02131-w": {
+    "text": "Moist air once helped to offset the impact of Greenland’s warm extremes, because increased snowfall outweighed ice loss. Since around 2000, that balance has flipped, and moisture-rich warm events have been accelerating, rather than mitigating, ice loss.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41561-026-02131-w",
+    "checked_at": "2026-12-03T21:11:52.519220+00:00"
+  },
+  "10.1038/s41561-026-02134-7": {
+    "text": "Compound warm extremes have increased sharply over Greenland, but their evolving impacts on the ice-sheet surface mass balance remain poorly understood. Here we combine reanalysis and model simulations to investigate summer warm–wet and warm–dry events over Greenland during 1979–2024, their surface mass-balance impacts and links to large-scale climate variability. Both event types have increased, and their diagnosed contributions together correspond to ~60% of the long-term decrease in summer surface mass balance. From the late 1990s to early 2000s, warm–wet contributions shifted from net positive to net negative, while the already negative warm–dry contributions intensified. Both shifts are concentrated in the low-elevation ablation zone and coincide with warmer events. Atlantic and Pacific sea-surface temperature patterns are associated with Greenland ridging, Rossby wave activity and poleward moisture transport during warm–wet events, whereas warm–dry variability is closely linked to Greenland blocking. Greenland-reaching atmospheric rivers and moisture convergence also differ before and after the warm–wet transition. These results identify basin-scale ocean and circulation variability as favourable background conditions and atmospheric rivers as an event-scale moisture pathway. They show how compound warm extremes can increasingly amplify Greenland summer surface melt as the climate warms.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41561-026-02134-7",
+    "checked_at": "2026-12-03T21:11:53.034156+00:00"
+  },
+  "10.1038/s41467-026-80350-w": {
+    "text": "Inland waters are important sources of methane (CH 4 ), but how salinity shapes microbial methane potential and its relationship with CH 4 accumulation in oxygenated waters remains poorly resolved. Here we show that dissolved CH 4 and diffusive flux decline from fresh to saline waters despite higher nutrients, organic carbon and sulfate. Microbial methane potential does not decline in parallel. Salinity and particle size jointly structure mcrA and phnJ abundance, with saline 0.2–5 μm fractions shifting toward phnJ dominance. Saline waters also show a greater contribution of methylotrophic methanogens, while the summed abundance of phosphonate transport and C–P lyase genes is approximately 2.3 times that in fresh and brackish waters. Salinity reshapes the taxonomic and genomic architecture of microbial methane potential associated with particles, while the relationship between this genetic potential and dissolved CH 4 accumulation varies across environments and spatial scales. These findings can improve predictions of CH 4 dynamics in inland waters.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80350-w",
+    "checked_at": "2026-12-03T21:11:54.081474+00:00"
+  },
+  "10.1038/s41467-026-80022-9": {
+    "text": "Mpox is not always a short illness. Many survivors live with scars, prolonged disease, or psychological harm long after infection. We propose a framework to define this burden and argue that research in Africa is urgently needed.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41467-026-80022-9",
+    "checked_at": "2026-12-03T21:11:54.522287+00:00"
+  },
+  "10.1038/s41467-026-80119-1": {
+    "text": "After injury, haem released from ruptured erythrocytes constitutes the major iron source in the microenvironment, nourishing pathogenic bacteria and inflicting ferroptotic stress upon host tissue. Here, we present a “haem scavenging” strategy utilising hydrogel dressings to rapidly and massively sequester excess haem, suppressing local haem below pathological threshold (approximately 5 μM) and reprogramming wound iron metabolism. We engineer a portable dressing (IDEAL) based on methacrylated lactoferrin, featuring high haem-binding capacity and affinity. IDEAL achieves rapid in situ solidification and adhesion under smartphone flashlight. Through haem sequestration, IDEAL shows broad-spectrum activity against multidrug-resistant pathogens while inhibiting ferroptotic stress of fibroblasts. Transcriptomic analysis indicates attenuation of hyperinflammatory pathways following IDEAL treatment. The efficacy of IDEAL is further validated in porcine wound models, underscoring its clinical translation potential. In summary, our study proposes a haem-targeted strategy that restores local iron homoeostasis to reshape the wound microenvironment and promote tissue regeneration.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80119-1",
+    "checked_at": "2026-12-03T21:12:04.028087+00:00"
+  },
+  "10.1038/s41467-026-80161-z": {
+    "text": "Bacteriophages (phages) are promising antibiotic alternatives, yet their utility can be limited by rapid resistance evolution. Current phage–antibiotic combination strategies prioritize immediate killing without predicting how resistance will evolve. Here, we establish a mechanistic framework to rationally design phage–antibiotic cotreatments that suppress resistance by leveraging evolutionary tradeoffs. Across diverse E. coli phages, receptor loss produced distinct antibiotic-sensitivity profiles, with lipopolysaccharide disruption preferentially sensitizing cells to lipophilic antibiotics. These tradeoffs were recapitulated in experimentally evolved phage-resistant mutants and predicted resistance suppression during cotreatments. The same relationships held across multiple clinical E. coli isolates and phylogenetically distinct phages. Extending the framework to Pseudomonas aeruginosa revealed analogous tradeoffs involving lipopolysaccharide- and type IV pili-targeting phages in laboratory and clinical isolates. Together, our results establish receptor-associated evolutionary tradeoffs as a practical strategy for prioritizing phage–antibiotic combinations that constrain resistance emergence.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80161-z",
+    "checked_at": "2026-12-03T21:12:04.566078+00:00"
+  },
+  "10.1038/s41467-026-80245-w": {
+    "text": "The construction of three-dimensional covalent organic frameworks with ultra-large pores is fundamentally challenged by structural interpenetration, framework collapse upon linker elongation and harsh conditions. Herein, we report a room-temperature and fast synthetic strategy for synthesis of highly crystalline materials with record pore size by rationally pairing elongated six-connected and four-connected aldehyde and amine monomers. The obtained material exhibits a sharp powder X-ray diffraction peak at 1.4° (2 θ ), corresponding to a d-spacing of 6.3 nm, and the resulting pore aperture of 6.2 nm is directly visualized by transmission electron microscopy and surface area tests, confirming preserved long-range order and an ultra-large pore aperture that substantially exceeds the previous record of 5.2 nm. This mild and rapid approach effectively suppresses uncontrolled interpenetration and pore collapse, overcoming the intrinsic limitations of conventional solvothermal routes. The large-pore covalent organic frameworks demonstrate excellent photocatalytic activity and adsorption performance of dye molecules and vitamin B12. The ability to construct large-pore, highly crystalline material at room temperature not only accelerates high-throughput screening of framework architectures but also opens new opportunities for the in-situ encapsulation of temperature-sensitive biomacromolecules, representing a significant advance toward sustainable and practical porous materials design.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80245-w",
+    "checked_at": "2026-12-03T21:12:05.144301+00:00"
+  },
+  "10.1038/s41467-026-80356-4": {
+    "text": "The heterochromatin-associated histone modification H3K9me3 is broadly deposited across the genome and has been implicated in higher-order chromatin organization. Although H3K9me3 is essential for normal hematopoiesis, its regulation and functional contribution to acute myeloid leukemia pathogenesis remain insufficiently understood. Here, through systematic knockdowns and knockouts, we identify SUV39H1/2 as the predominant methyltransferase responsible for H3K9me3 deposition in leukemia cells. We show that SUV39H1/2 depletion markedly reduces global H3K9me3, with losses occurring preferentially in broad peaks and GC-poor regions. Analysis of higher-order chromatin architecture reveals that while only a small fraction of chromatin compartments is altered, these local structural transitions are associated with changes in gene expression and chromatin accessibility. Functionally, loss of SUV39H1/2 impairs leukemia cell growth and clonogenicity, while promoting monocyte/macrophage differentiation, triggering endogenous retrovirus reactivation and subsequent activation of interferon signaling. Together, these findings delineate the regulatory basis of H3K9me3 deposition in acute myeloid leukemia cells and reveal its role in leukemogenesis and higher-order chromatin organization.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80356-4",
+    "checked_at": "2026-12-03T21:12:05.635833+00:00"
+  },
+  "10.1038/s41467-026-80011-y": {
+    "text": "Oases function as critical socio-ecological ecotopes sustaining the boom-and-bust dynamics of human civilizations in arid regions. Situated at the major crossroads of ancient trans-Eurasian exchange, the hyperarid Tarim Basin provides an ideal natural laboratory for exploring long-term climate–oasis–society co-evolution. However, the evolutionary history of the Tarim Oases and the relative roles of hydroclimatic and anthropogenic drivers remain poorly understood. Here, we reconstruct oasis dynamics over the past 15,000 years using 202 direct OSL/radiocarbon dates, identifying three phases of oasis expansion at 15,000–12,500, 9000–5500, and 3000–1000 BP. By integrating palaeoclimatic, archeological and historical data, we demonstrate that human activities have amplified oasis development despite constrained runoff since ~3000 BP, particularly through intensified irrigated agriculture and sociopolitical organization, triggering the expansion of artificial oases and forming favorable environmental conditions for the flourishing of the Silk Roads. Subsequent aridification and societal collapse likely contributed to oasis contraction after ~1000 BP.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80011-y",
+    "checked_at": "2026-12-03T21:12:06.129900+00:00"
+  },
+  "10.1038/s41467-026-79483-9": {
+    "text": "Fault-tolerant (FT) preparation of diverse logical stabilizer states in quantum error-correcting (QEC) codes is essential for FT computation. Existing constructions of these FT circuits are often constrained by classical computational resources or result in unnecessarily large quantum circuits. This work introduces a modular construction for FT preparation circuits in CSS codes of arbitrary distance, yielding significantly more resource-efficient circuits than previous approaches-especially for the largest codes studied. The key insight is that in bipartite CX circuits used to prepare CSS states, X errors propagate from the partition of control qubits to the partition of target qubits , while Z errors propagate in the opposite direction. By appending X -detecting flag gadgets to the control partition and Z -detecting flag gadgets to the target partition, the circuit becomes FT. To manage the associated overhead, we propose an algorithm that discovers optimal (or near-optimal) flag gadgets at any distance. These gadgets are reusable across different QEC codes and FT subroutines, such as flag-based QEC. We estimate the logical state preparation error using subset-sampling Monte Carlo simulations at the circuit level, combined with approximate maximum-likelihood look-up table decoding. On Quantinuum’s H2-1 device, preparation of the \\(| \\overline{0}\\left.\\right\\rangle\\) state in the [[23,1,7]] Golay code achieves a logical SPAM error rate of \\(3.{3}_{-2.4}^{+8.6}\\times 1{0}^{-4}\\) with an acceptance rate of 47.23(86)%. This estimation surpasses (within 95% confidence intervals) the minimum SPAM error rate of 6.0(1.6) × 10 −4 for a physical \\(| 0\\left.\\right\\rangle\\) , as well as the best previously demonstrated logical state preparations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79483-9",
+    "checked_at": "2026-12-03T21:12:06.603766+00:00"
+  },
+  "10.1038/s41467-026-78508-7": {
+    "text": "Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from \\({{{\\mathcal{O}}}}(N)\\) to \\({{{\\mathcal{O}}}}(1)\\) . Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves ≥95.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, resource-efficient, and regulation-aligned paradigm for privacy-compliant medical AI.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-78508-7",
+    "checked_at": "2026-12-03T21:12:07.229813+00:00"
+  },
+  "10.1038/s41467-026-79057-9": {
+    "text": "Emerging evidence suggests that concurrent COVID-19 mRNA vaccination may enhance immune checkpoint inhibitors (ICIs) effectiveness by augmenting antitumor immune activation. Yet real-world estimates of survival benefit across cancers and clinical subgroups are limited. We emulate a randomized trial comparing two strategies at initiation of first-line ICI therapy: receipt of any COVID-19 mRNA vaccine versus no vaccination within ±100 days of ICI initiation. Using the TriNetX linked network, we identify 11,870 adults with lung, melanoma, or kidney cancers (renal cell carcinoma, RCC) who initiated first-line ICI between Sep 2020 and Sep 2025, among whom 604 received a COVID-19 vaccine within ±100 days of ICI initiation. Vaccination is associated with improved overall survival (OS) and treatment-free survival (TFS) in lung cancer, with a modestly longer 4-year mean OS of 3.18 months (95% CI, 1.45–4.81, P < 0.001; OS HR, 0.82; 95% CI, 0.73–0.92; P < 0.001). Vaccination is not associated with TFS or OS improvement in RCC or melanoma.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79057-9",
+    "checked_at": "2026-12-03T21:12:27.195839+00:00"
+  },
+  "10.1038/s41467-026-79367-y": {
+    "text": "Personalized functional brain developmental trajectories can be studied with Precision Functional Mapping (PFM). In this work we demonstrate the utility of high-field 7T MRI compared to 3T MRI for facilitating PFM in infants. We showcase data from multi-echo fMRI acquisitions in the same infants at both 7T and 3T and demonstrate that 7T imaging in infants is safe and feasible with our subject-specific safety workflow. Moreover, we demonstrate that the use of a higher magnetic field strength affords a spatial resolution more appropriately matched to infants’ smaller brain sizes, yielding notable improvements in data quality, especially for PFM. The increase in both spatial precision and reliability also suggests that 7T MRI can reduce the amount of data required for PFM. Last, we show how ultra-high field imaging can help us study functional brain development during this developmental window, making 7T MRI a promising avenue for developmental cognitive neuroscience.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79367-y",
+    "checked_at": "2026-12-03T21:12:46.374070+00:00"
+  },
+  "10.1038/s41467-026-80129-z": {
+    "text": "The discovery of stable, functional β-sheet peptides for specific protein recognition remains a major challenge, largely because of the structural flexibility, inefficient folding and limited sequence tolerance of existing scaffolds. To address these limitations, we develop disulfide-stabilized triple β-hairpins (DST-β-hairpins), a conformationally constrained peptide scaffold composed of three β-hairpins stabilized by four disulfide bonds, including two formed by a pair of disulfide-directing CXC motifs and two formed by four additional cysteine residues. This architecture promotes efficient oxidative folding and accommodates extensive sequence diversification within the two flanking loop regions. Using DST-β-hairpins as evolvable scaffolds, we construct combinatorial phage-display libraries and screen them against cell-surface receptors. This approach yields specific binders, including Inducible T-cell costimulator (ICOS) protein-binding peptides with single-digit nanomolar dissociation constants and predominant β-sheet-associated CD features in solution. Under a single proof-of-concept imaging condition, Cy5-LI-3-ox shows consistent but modest preferential accumulation in ICOS-positive xenografts relative to paired control xenografts. These results establish DST-β-hairpins as an evolvable platform for discovering constrained peptide ligands while motivating further structural and pharmacokinetic optimization.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80129-z",
+    "checked_at": "2026-12-03T21:12:46.832644+00:00"
+  },
+  "10.1038/s41467-026-79756-3": {
+    "text": "Harnessing NIR-II luminescence is fundamentally reshaping non-destructive sensing and biomedical photonics. While Fe 3+ serves as a sustainable NIR emitter, its spin- and parity-forbidden d - d transitions restrict it to near-ultraviolet excitation and NIR-I emission. Here, we show a blue-light-excitable LiGaS 2 :Fe 3+ sulfide phosphor engineered via d - p orbital hybridization, achieving NIR-II luminescence at 1400 nm. Strong Fe-S covalency drives ultrafast electron transfer from S-3 p bonding to Fe-3 d antibonding orbitals within 89.2 ps, unlocking the doubly forbidden 6 A 1 → 4 T 1 , 4 T 2 , 4 E, 4 A 1 transitions for ultrabroadband excitation from 300 to 700 nm. Concurrently, the pronounced nephelauxetic effect reduces interelectronic repulsion, narrowing the emission energy gap to ~0.89 eV. The strong covalent Ga-S bonding and rigid structure further impede S 2- protonation in water, overcoming the intrinsic hydrolysis vulnerability of sulfides. A prototype 450 nm-pumped NIR LED demonstrates utility in information encryption, liquid analysis, and non-invasive bioimaging. This orbital hybridization design paradigm bypasses fundamental transition restrictions, advancing NIR photonic materials and technologies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79756-3",
+    "checked_at": "2026-12-03T21:12:47.327780+00:00"
+  },
+  "10.1038/s41467-026-79564-9": {
+    "text": "Cryptococcus neoformans is a global fungal pathogen that causes fatal cryptococcosis, and the limitations of current antifungals underscore the urgent need for new therapeutics. Here we systematically investigate essential transcriptional regulators in C. neoformans as potential antifungal targets, developing experimental pipelines that assess growth requirement, essentiality and function through conditional gene expression, constitutive overexpression, and meiotic spore analysis. We identify one quasi-essential (growth-required but non-essential) transcription factor, Fhl1, and 13 essential transcriptional regulators, three of which are transcription factors (Ezt1, Ezt2 and Cbf1) highly divergent from counterparts in other eukaryotes. Notably, Ezt1 modulates the expression of more than 1,200 genes, controlling growth, antifungal drug and stress responses, sexual development and virulence. Our findings define the essential transcriptional regulator landscape of C. neoformans and provide a framework for prioritising divergent essential regulators, particularly Ezt1, for antifungal target discovery.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79564-9",
+    "checked_at": "2026-12-03T21:12:56.969637+00:00"
+  },
+  "10.1038/s41467-026-80158-8": {
+    "text": "Pure-red perovskite light-emitting diodes (PeLEDs) that satisfy the BT.2020 color standard are critically important for next-generation display technologies. However, their performance is fundamentally constrained by poorly controlled perovskite nucleation and growth kinetics, which is prone to form small disordered crystals with high defect density, resulting in low electroluminescence, severe efficiency roll-off, and poor operational stability. Here, we develop a surface-energy regulation strategy that suppresses excessive nucleation and promotes thermodynamically stable nucleus growth by modulating ligand adsorption to increase the surface energy of perovskite nuclei. These yields enlarged perovskite crystals with reduced trap density, well-aligned low-dimensional phases, and enhanced photophysical stability. As a result, the pure-red PeLEDs achieve a peak external quantum efficiency of 31.1%, a high luminance of 17,480 cd m −2 , and an operational lifetime of 207 h at an initial luminance of 100 cd m −2 . This work provides a surface-energy dominated crystallization framework for realizing efficient and stable perovskite emitters.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80158-8",
+    "checked_at": "2026-12-03T21:12:57.456836+00:00"
+  },
+  "10.1038/s41467-026-78962-3": {
+    "text": "As somatic mutations accumulate with each cell division, they serve as a natural record of cellular lineage, providing insights into tumor evolution. While single-cell RNA sequencing can capture somatic mutations near the 3′-end of transcripts, these data are noisy and sparse. To address this limitation, we propose VAETracer, a deep learning framework that reconstructs cellular lineages by extracting cellular generation index, a latent variable representing the number of mitotic divisions a cell has undergone, from mutation profiles derived from widely used 3′-end enriched single-cell RNA sequencing data. Instead of relying on error-prone tree topologies, VAETracer models mutation accumulation through a probabilistic cumulative mutation model, enabling accurate lineage/clone inference even under high noise. By integrating generational information with transcriptomic dynamics, VAETracer further predicts ancestral and future cellular states. Validation on simulated and real tumor datasets demonstrates accurate reconstruction of clonal relationships, tumor progression, and unmeasured cellular states.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-78962-3",
+    "checked_at": "2026-12-03T21:13:05.841582+00:00"
+  },
+  "10.1038/s41467-026-79966-9": {
+    "text": "Localized high-concentration electrolytes are widely adopted to stabilize reactive electrodes in high-energy batteries, yet their defining component, fluorinated diluent, has been universally regarded as chemically inert. Here, we reveal an electron-cloud redistribution mechanism that activates these diluents for interfacial lithium fluoride formation. In polar solvent environments, δ + H···δ - F electrostatic coupling polarizes C–F bonds, lowers their dissociation energy, and promotes selective F - release under Li + coordination. Using a model localized high-concentration electrolyte, we demonstrate that electron-cloud redistribution-driven activation converts fluorinated diluents into effective interfacial precursors, forming lithium fluoride-rich inorganic interphases that stabilize both negative electrode and positive electrode surfaces. Counter to conventional localized high-concentration electrolyte design principles, higher solvent fractions, when sufficiently polarized, can enhance interfacial stability while preserving anion-dominated solvation. A molecular descriptor, ratio of maximum surface electrostatic potential to molecular polarization index, is further established to identify electron-cloud redistribution-active solvent-diluent pairs, providing a predictive guideline for electrolyte design. This work introduces electrostatic-polarization-induced bond activation as an effective design principle, redefining fluorinated diluents from passive components to activatable interfacial precursors and providing insights for engineering stable electrochemical interfaces.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79966-9",
+    "checked_at": "2026-12-03T21:13:21.247534+00:00"
+  },
+  "10.1038/s41467-026-79940-5": {
+    "text": "In the version of this article initially published, errors were present in the Source Data associated with Fig. 2i, Supplementary Fig. 8a and Supplementary Fig. 29b. These resulted from a copy-paste error, a calculation error and an error during data compilation. The affected figures and Source Data have now been corrected in the HTML and PDF versions of the article. For comparison, the original figures are available as Supplementary Information accompanying this correction.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-03T21:13:28.815435+00:00"
+  },
+  "10.1038/s41467-026-80425-8": {
+    "text": "In the original version of this article, several data-handling and labelling errors occurred during preparation of the Source Data file and Supplementary Information.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-03T21:13:35.472131+00:00"
+  },
+  "10.1038/s41467-026-79705-0": {
+    "text": "Interfacial defects, especially misfit dislocations and disconnections, are critical to the structural integrity and functionality of heterophase boundaries, yet their dynamic role during chemically driven phase transformations remains a long-standing enigma. Using the oxidation of Ni to NiO as a model system, we reveal through atomic-resolution in-situ imaging that these defects nucleate concurrently with crystalline oxide formation via a collective lattice rearrangement triggered by subsurface oxygen enrichment. As the oxidation front advances, the interfacial defects exhibit intermittent “stop-go” glide-climb dynamics governed by an energetic preference for line-straightening and coupled to bidirectional ionic transport. We identify a spatial partitioning of mass transport across the heterophase interface. Misfit dislocation cores act as preferential sinks for cation vacancy injection, providing a thermodynamically downhill pathway that sustains outward Ni flux. Conversely, inward oxygen incorporation is energetically unfavorable at dislocation cores and instead proceeds at coherent interfacial terraces. These results redefine interfacial line defects as primary kinetic modulators of reactive phase transformations rather than passive strain-relief relaxation features. By establishing how interfacial topology dictates site-specific ionic flux and defect mobility, this work provides a mechanistic foundation for defect engineering in corrosion-resistant coatings, oxide-metal catalysis, and oxide-based electronic materials.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79705-0",
+    "checked_at": "2026-12-03T21:13:36.049201+00:00"
+  },
+  "10.1038/s41467-026-80189-1": {
+    "text": "In this article the affiliation details for Zengwei Yuan were incorrectly given as ‘Frontiers Science Center for Critical Earth Material Cycling, Nanjing University, Nanjing, P. R. China.’ and ‘Department of Environmental Science and Engineering, Huazhong University of Science and Technology, Wuhan, P. R. China.’ but should have been ‘School of Environmental Science and Engineering, Huazhong University of Science and Technology, Wuhan, P. R. China’. The original article has been corrected.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-03T21:13:43.873353+00:00"
+  },
+  "10.1038/s41467-026-78881-3": {
+    "text": "The original version of this article contained errors in the structuring of author names including the English names of Wenyan Zhou, Chencheng Qin, and Hou Wang and the Chinese names of all authors. The correct author list is as follows: Wenyan Zhou (周文艳), Chencheng Qin (钦陈程), Zhiyan Feng (冯志研), Keru Yang (杨珂茹), Aoqiang Shu (舒澳强), Zihan Shu (舒子涵), Siwei Dai (戴思维), Yige Yuan (袁依格), Xingzhong Yuan (袁兴中), Hou Wang (王侯), and Yan Wu (吴艳). This replaces the incorrect author list: Zhou Wenyan (文艳 周), Qin Chencheng (陈程 钦), Zhiyan Feng (志研 冯), Keru Yang (珂茹 杨), Aoqiang Shu (澳强 舒), Zihan Shu (子涵 舒), Siwei Dai (思维 戴), Yige Yuan (依格 袁), Xingzhong Yuan (兴中 袁), Wang Hou (侯 王) & Yan Wu (艳 吴). The original article has been corrected.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-03T21:13:45.133212+00:00"
+  },
+  "10.1038/s43247-026-04267-4": {
+    "text": "Solar-powered sacoglossan sea slugs are charismatic organisms capable of sequestering functional chloroplasts from their algal prey, thereby enabling survival during prolonged periods of starvation. Thus far, the impacts of climate change on these organisms remain poorly documented. We quantified global species richness in solar-powered sacoglossan sea slugs and projected their distributional response under climate change using species distribution models. We show that species richness of solar-powered sacoglossan sea slugs is primarily concentrated in northern Australia and is positively associated with photosynthetically active radiation. Most solar-powered sacoglossan sea slugs are projected to shift their distributions poleward and into deeper waters under future climate scenarios. Together, these findings confirm the fundamental role of photosynthetically active radiation in shaping species richness patterns and advance our understanding of the climate-driven redistribution of solar-powered sea slugs. Our results emphasize the need of accounting for light when protecting light-dependent marine organisms and of incorporating climate-driven range shifts into marine conservation planning.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04267-4",
+    "checked_at": "2026-12-03T21:13:46.526163+00:00"
+  },
+  "10.1038/s43247-026-04239-8": {
+    "text": "Intensive nitrogen fertilization in greenhouse vegetable systems promotes nitrification-derived nitrous oxide emissions and soil carbon loss, yet contributions of autotrophic nitrifiers to soil carbon inputs remain unclear. Here, dual nitrogen-15 tracing showed that autotrophic nitrification (58.3 ± 24.3%) dominated nitrous oxide production in greenhouse vegetable soils, exceeding heterotrophic nitrification (23.3 ± 15.5%) and denitrification (18.4 ± 11.7%). These autotrophic nitrifiers also acted as carbon sinks, with carbon dioxide fixation rates (1.23 ± 0.75 μg g −1 d −1 ) comparable to global terrestrial dark carbon fixation. Notably, complete ammonia oxidizers (comammox) showed contrasting activities, with low nitrous oxide production (2.06 ± 3.01 ng g −1 d −1 ) but high carbon dioxide fixation rates (0.71 ± 0.50 μg g −1 d −1 ). Carbon-13 tracing and deoxyribonucleic acid-stable isotope probing provided evidence for carbon dioxide assimilation by comammox, while metagenomic analyses suggested the reductive tricarboxylic acid cycle as the primary pathway for this autotrophic capacity. Furthermore, soil pH emerged as a key factor influencing both nitrification-derived nitrous oxide production and carbon dioxide fixation by nitrifiers. Collectively, our findings reveal an overlooked coupling between nitrification-derived nitrous oxide emissions and carbon dioxide fixation, providing a framework for re-evaluating nitrification in soil carbon and nitrogen cycling under high nitrogen input agricultural systems.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04239-8",
+    "checked_at": "2026-12-03T21:13:47.187319+00:00"
   }
 }
