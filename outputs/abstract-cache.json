@@ -9903,5 +9903,89 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s43247-026-04239-8",
     "checked_at": "2026-12-03T21:13:47.187319+00:00"
+  },
+  "10.1038/d41586-026-03915-1": {
+    "text": "A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03915-1",
+    "checked_at": "2026-12-04T10:49:25.589063+00:00"
+  },
+  "10.1126/science.aen0271": {
+    "text": "The predicted 2026 “Super” El Niño (1), along with ongoing global warming, underscores the urgency of protecting Mexico’s mega-diversity. From kelp forests to cloud forests, from deserts to coral reefs, the megadiversity of Mexico, which comprises about 10% of global biodiversity (2), is located squarely in the path of intensifying climate extremes. However, researchers based in Mexico account for barely 1% of authors in climate change biology worldwide (3). Protecting this biodiversity with so few specialists requires scientists, managers, and decision-makers to act together, guided by local evidence, before extreme events strike.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:50:49.088770+00:00"
+  },
+  "10.1038/s41467-026-79731-y": {
+    "text": "The β decay of neutron-rich nuclei probes the microscopic nature of weak interactions in the nuclear medium under extreme conditions. Such weak decays drive the synthesis of heavy elements in astrophysical environments, but remain poorly understood. Far from stability, experimental data are scarce, placing strong demands on ab initio nuclear theory. Two-body weak currents have been proposed as the dominant mechanism responsible for the universal quenching of theoretically predicted Gamow-Teller decay strength. However, direct experimental validation in neutron-rich nuclei has been lacking. Here we measure the β decay of 54 K, a nucleus at the experimental frontier of radioactive ion-beam facilities. In this work, the doubly magic nature of the daughter nucleus 54 Ca results in a remarkably simple decay pattern, dominated by a single transition to a neutron-unbound state at 6.2 MeV with a comparative partial half-life \\(\\log ft=4.4(1)\\) or Gamow-Teller decay strength \\(B({{{\\rm{GT}}}})=0.2{6}_{-0.04}^{+0.08}\\) . Our measurement is reproduced by new state-of-the-art calculations of the decay, providing direct evidence for the essential role of two-body currents in nuclear β decay for systems with a significant neutron excess. We establish a key benchmark for theoretical predictions of weak processes in exotic nuclei.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79731-y",
+    "checked_at": "2026-12-04T10:52:12.585971+00:00"
+  },
+  "10.1038/s41467-026-79732-x": {
+    "text": "In the version of this article initially published, there were minor numerical, transcription and calculation inconsistencies. In the first paragraph of the Results, the concentration-ratio definition was corrected from “ C [I 3 − ]/ C [I 3 − ]” to “ C [I 3 − ]/ C [I − ].” In Fig. 1i, and the third and fifth paragraphs of the Results, a Q Transfer value of “6.76 C” now replaces “6.74 C” and “6.67 C.” In the first paragraph of the “Enhancing device thermopower and stability with hydrogel matrix” section, the temperature coefficient of I 3 − /I − was corrected from −0.6 to −1.13 mV K −1 to +0.6 to +1.13 mV K −1 , and that of Fe(CN) 6 3− /Fe(CN) 6 4− from +1.3 to −1.3 mV K −1 , with associated changes in Fig. 3d. In the fourth paragraph of the “Enhancing device thermopower and stability with hydrogel matrix” section, the relative Carnot efficiencies at 50% and 70% heat recuperation were corrected from “6.36% and 8.39%” to “6.33% and 8.36%,” respectively, while in the last paragraph of the Results, for 70% heat recuperation, “8.36%” now replaces “8.39%.” The low-temperature condition in the Fig. 4i legend was corrected from “−15 °C” to “−10 °C.” In the third paragraph of the “Designing t-ITC modules for round-the-clock energy harvesting” section, the unit “mA” was added to the reported I sc value of “7.7 mA.” In the bottom two η carnot (%) values in Supplementary Table 4, “6.33” and “8.36” now replace “6.28” and “8.39.” The text, figures and Supplementary Table 4 are now updated in the HTML and PDF versions of the article. For comparison, the original figures are available as Supplementary Information accompanying this amendment. Fig. 1 : Mechanism of TASR treatment. Full size image a Schematic illustration of spatial temperature gradient harvesting via the i-TE generator: (i) voltage build-up, (ii) power output, and (iii) rest phases; b Schematic illustration of time-domain temperature gradient harvesting via i-TE cycles: (i) voltage build-up, (ii) power output at high temperature, (iii) voltage build-up, and (iv) power output at low temperature; c Schematic illustration of the unequal electrode potentials of PAM/PVP-Fe(CN) 6 3– /Fe(CN) 6 4– and PAM-PVP-I 3 – /I – before the start of the regeneration treatment; d \\({E}_{Ag/A{g}^{+}}^{{{I}_{3}}^{-}/{I}^{-}}\\) for the PAM/PVP-I 3 – /I – and \\({E}_{Ag/A{g}^{+}}^{Fe{({{{{\\rm{CN}}}}})}_{6}^{3-/4-}}\\) for PAM-PVP- Fe(CN) 6 3– /Fe(CN) 6 4– at the start of regeneration treatmen t ( t 0 ); e Schematic illustration of the electrode potential change for PAM/PVP-I 3 – /I – and PAM-PVP-Fe(CN) 6 3– /Fe(CN) 6 4– a t t = 6 h; f \\({E}_{Ag/A{g}^{+}}^{{{I}_{3}}^{-}/{I}^{-}}\\) for the PAM/PVP-I 3 – /I – and \\({E}_{Ag/A{g}^{+}}^{Fe{({{{{\\rm{CN}}}}})}_{6}^{3-/4-}}\\) for PAM-PVP-Fe(CN ) 6 3– /Fe(CN ) 6 4– at t = 6 h; g Schematic illustration of the equal electrode potential for PAM-PVP-Fe(CN) 6 3– /Fe(CN) 6 4– and PAM/PVP-I 3 – /I – at the final state of the regeneration treatmen t ( t end = 12 h); h \\({E}_{Ag/A{g}^{+}}^{{{I}_{3}}^{-}/{I}^{-}}\\) for the PAM/PVP-I 3 – /I – and \\({E}_{Ag/A{g}^{+}}^{Fe{({{{{\\rm{CN}}}}})}_{6}^{3-/4-}}\\) for PAM-PVP-Fe(CN) 6 3– /Fe(CN) 6 4– at final stage of regeneration trea t ment t end ; i Change in electrode potential and accumulated Q transfer of electrons over treatment time. Fig. 3 : Device performances and stability measurements. Full size image a Schematic structure of the PAM-PVP double network hydrogel matrix; b Schematic structure of the PAM-PVP-I 3 – /I – hydrogel; c Raman spectra of PAM- x I 3 – hydrogels ( x represents concentrations of 0.01 M, 0.05 M, 0.1 M, 0.15 M, and 0.2 M) and UV-VIS spectra of PAM-PVP-I 3 – /I – hydrogel with different PVP ratios of 1% to 10%; d Comparison of temperature coefficients α of I 3 – /I – and Fe(CN) 6 3– /Fe(CN) 6 4– solutions (left column) and PAM-PVP-I 3 – /I – and PAM-PVP-Fe(CN) 6 3– /Fe(CN) 6 4– hydrogels (right column); e Stress–strain curves for PAM, PAM-5% PVP, PAM-5% PVP- Fe(CN) 6 3– /Fe(CN) 6 4– , and PAM-5% PVP- I 3 – /I – hydrogels, respectively; f Discharging voltage-time curve in one cycle of the t-ITC system with T CR of 35 °C under T H = 60 °C and T L = 10 °C conditions; g Two-hour output energy densities ( E 2h ) during discharging at T H and T L ; h Comparison of energy retention percentages for the t-ITC system with and without PVP addition during 300 cycles; i Relative Carnot efficiency ( η r ) plotted against heat recuperation efficiency ( η HR ) for the t-ITC system with varying active layer thicknesses.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:52:18.960065+00:00"
+  },
+  "10.1038/s41467-026-80238-9": {
+    "text": "In the version of the article initially published, there were errors in Supplementary Figs. 2c and 10. In Supplementary Fig. 2c, the immunofluorescence image for shNR4A1, TGF-β (0 h) was inadvertently duplicated from shNR4A1, TGF-β (24 h). In Supplementary Fig. 10, the western blot data were incorrectly labelled as corresponding to Fig. 2d instead of Fig. 2f. The corrected Supplementary Figs. are included as Supplementary Information alongside this amendment. Due to the age of the article, the article cannot be updated directly; this notice serves to correct the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:52:32.404087+00:00"
+  },
+  "10.1038/s41467-026-80240-1": {
+    "text": "In this article the author’s name Morten S. Olesen was incorrectly written as Morten Salling Olesen. The original article has been updated.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:53:25.766702+00:00"
+  },
+  "10.1038/s41467-026-80002-z": {
+    "text": "In the version of this article initially published, a small number of values were inadvertently duplicated in Figs. 2c and 2d and in the associated Source Data. The Source Data file for Fig. 3j inadvertently included two additional datasets during normalization; these datasets were not used to generate the published Fig. 3j. During processing of Fig. 4d, some data points in the plateau region were improperly plotted. Figures 2c, d, 4d and the Source Data have now been corrected in the HTML and PDF versions of the article. These changes do not affect the results or conclusions of the study. For comparison, the original figures are available as Supplementary Information accompanying this amendment.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:53:26.801607+00:00"
+  },
+  "10.1038/s41467-026-80180-w": {
+    "text": "In the version of this article initially published, several clerical and typographical errors were present in the Source Data file and in the article text. In the Source Data file, the dataset for Fig. 2m was inadvertently duplicated, one column of HL-60-lactate readings for Supplementary Fig. S2i was omitted, and column headings in Figs. 4c, 5h, Supplementary Fig. S3l, and Supplementary Fig. S6d were mislabeled. The revised Source Data file corrects all these errors and has now been replaced. In the article text, typographical errors in the reported P values in Figs. 1h, 5a, and 7i have been corrected; the y -axis tick labels in Figs. 5f, 6g, and Supplementary Fig. 4a (second panel) have been adjusted; redundant citations (references 29, 30, and 33) have been removed from specific sentences; and an erroneous reference to “Fig. 8” has been removed from the “Statistics and reproducibility” section. All underlying raw data and scientific conclusions remain unchanged. The authors apologize for these errors. The changes are made in the HTML and PDF versions of the article. For comparison, the original figures are available as Supplementary Information accompanying this amendment.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:53:27.564629+00:00"
+  },
+  "10.1038/s41467-026-80423-w": {
+    "text": "In the version of this article initially published, in the Fig. 1 inset of the quasi-BIC unit cell, the two tilted ellipses were oriented incorrectly, and are now amended in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:54:06.321016+00:00"
+  },
+  "10.1038/s41467-026-80004-x": {
+    "text": "In the version of this article initially published, there was an error in the color key to Fig. 5e, where the current labels “Concurrence, C ” (dashed dark blue line) and “Fidelity, F ” (dotted light blue line) were interchanged. The figure is now amended in the HTML and PDF versions of the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:54:11.017954+00:00"
+  },
+  "10.1038/s41467-026-80293-2": {
+    "text": "In the original version of this article, the data presented for Cupriavidus necator in Fig. 2b were obtained with plasmids that cannot be maintained in this host. The reporter plasmid pACYC-184-EGFP carries a p15A replicon and the sRNA plasmid pEK-bhr-antiEGFP is an Escherichia coli – Corynebacterium glutamicum shuttle vector carrying pUC and pBL1 replicons; neither replicates in C. necator H16. Although the isolates recovered after conjugative transfer and antibiotic selection yielded positive colony PCR results in the original experiments, these results did not establish that the isolates were C. necator transformants and may instead have reflected contaminating bacteria carrying the respective plasmids. Therefore, the original C. necator panel of Fig. 2b should not be relied upon.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:54:16.264404+00:00"
+  },
+  "10.1038/s41467-026-80243-y": {
+    "text": "In the version of the article initially published, in Supplementary Fig. 11d, incorrect datasets were selected in the formula used to calculate the standard deviations. The SD values in the Source Data file have been updated, and the bar graph revised to better reflect the distribution of the underlying data. Also in the Source Data file, in Supplementary Table 3, the reported numbers of clean DNA-seq and RNA-seq reads were incorrectly listed as 0.341 million and 230.929 million, respectively. The correct values are 3.05 million and 132.66 million. These errors do not affect any downstream analyses or the conclusions of the study. Due to the age of the original article, the Supplementary information and Source Data cannot be directly replaced, so the amended files are provided with this notice.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-04T10:54:25.576074+00:00"
   }
 }
