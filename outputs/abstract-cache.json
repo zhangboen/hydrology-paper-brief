@@ -10330,5 +10330,138 @@
     "kind": "abstract",
     "url": "",
     "checked_at": "2026-12-06T02:44:24.298650+00:00"
+  },
+  "10.1038/s41467-026-80537-1": {
+    "text": "Exawatt lasers stand as the current pinnacle of optical peak power endeavored in laser physics. Tackling the resistance of pulse compression gratings to laser damage, the weakest link of the superscale apparatus for Exawatt lasers, remains a challenge in the laser world. Here, we invent electrum gratings based on the high-peak-power laser-induced electron deep penetration effect. Compared with normal gold gratings of identical specifications, electrum gratings push beyond both the spectral boundary and the laser-induced damage-threshold limit, extending the effective diffraction bandwidth by over 100 nm toward shorter wavelengths and achieving a damage threshold up to twice that of the gold gratings. Furthermore, electrum gratings exhibit near-zero phase modulation and pass a three-year spectral durability test. Implementing robust electrum gratings at a 2 m scale enables previously impracticable power for strong-field science. This work contributes to related industrial readiness and removes a key obstacle to achieving next-generation Exawatt laser projects.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80537-1",
+    "checked_at": "2026-12-07T02:52:21.711343+00:00"
+  },
+  "10.1038/s41467-026-80436-5": {
+    "text": "The medial entorhinal cortex supports both path integration and landmark anchoring, but how these computations interact during goal-directed navigation is unclear. Here we show that grid cells dissociate from landmarks and instead encode distance along goal-directed trajectories when male mice perform a path integration task on a cue-rich treadmill. Grid cell population activity reset at the completion of reward journeys and shifted coherently across trials, consistent with continuous attractor dynamics repeatedly realigned during navigation. Furthermore, grid cells exhibited shorter-period spatial oscillations, broader theta frequency distributions, and altered temporal coordination. These phenomena were captured by a theta interference model in which the frequencies of theta-oscillating inputs shifted apart. Switching to cue-based navigation stabilized the firing fields and partially restored spatial and temporal dynamics. These results demonstrate that MEC circuits can flexibly realign to encode goal-directed trajectories and suggest that continuous attractor and interference mechanisms normally cooperate but can decouple under path integration demands.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80436-5",
+    "checked_at": "2026-12-07T02:52:22.290762+00:00"
+  },
+  "10.1038/s41467-026-80108-4": {
+    "text": "RNase H2 has long been acknowledged as a specialized endonuclease that preserves genomic stability by selectively degrading the RNA moiety of RNA–DNA hybrids (RDHs) and R-loops. However, how RNase H2 achieves efficient and thorough substrate clearance despite its low cellular abundance remains inadequately addressed. Here, we explore the dynamics of RNase H2 processing hybrid substrates at the single-molecule level. We find that following RNA removal, RNase H2 remains bound to the resulting ssDNA products. Taking advantage of a positively charged intrinsically disordered region, RNase H2 can undergo fast and persistent one-dimensional diffusion along ssDNA. Remarkably, upon encountering RNA segments, the diffusing enzyme acts as a bidirectional exoribonuclease and processively eliminates them. Coating of ssDNA by the prevalent ssDNA-binding protein RPA constrains both the diffusion and exoribonucleolytic processivity of RNase H2. Collectively, our findings support a ssDNA-based “surveil-and-eliminate” mechanism by which RNase H2 ensures comprehensive RDH clearance.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80108-4",
+    "checked_at": "2026-12-07T02:52:22.897084+00:00"
+  },
+  "10.1038/s41467-026-80351-9": {
+    "text": "Precision synthesis of polymers represents a central goal in materials science. Cooperative organocatalysis has emerged as a useful strategy in this endeavor, enabling reactivity, selectivity, and control unattainable with single-site catalysts. This Review provides an overview of cooperative organocatalytic strategies for polymer synthesis, encompassing hydrogen-bonding systems, borane-based Lewis pairs, and emerging directions including step-growth polymerization, chemical recycling, polymeric organocatalysts, and organocatalyst–metal hybrids. These collective efforts distill into core design principles, such as acid–base complementarity, dual activation, chain-end stabilization, and spatial organization. This Review aims to equip the community with conceptual tools for rational catalyst development and to inspire innovation at the interface of catalysis and polymer science.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80351-9",
+    "checked_at": "2026-12-07T02:52:23.469474+00:00"
+  },
+  "10.1038/s41467-026-80202-7": {
+    "text": "Molecular semiconductors represent attractive gain media for flexible, wavelength-tunable organic lasers, with broad prospective applications in spectroscopy, optical communication and chemical/biological sensing. However, state-of-the-art organic lasers predominantly rely on femtosecond-pulsed optical pumping, restricting their practical applications. Continuous-wave (CW) organic lasing constitutes an essential milestone toward electrically injected organic lasers, yet remains challenging primarily due to triplet-induced absorption that spectrally overlaps with the singlet gain region. Critically, the molecular-level determinants that govern such triplet-associated loss channels, and thus define the feasibility of steady-state population inversion, have not been established, impeding the rational design of high-performance CW organic laser materials. Here, we demonstrate a molecular design strategy to minimize triplet-related losses, ultimately enabling stable CW lasing in organic semiconductors. Combining systematic spectroscopic investigations and theoretical analyses, we identify triplet–phonon coupling as a major factor governing triplet-induced losses, particularly at room temperature. We show that molecular rigidification and planarization effectively reduce triplet–phonon interactions, thus stabilizing singlet optical gain under steady-state excitation. Guided by this molecular-design consideration, we employ a spirofluorene-based gain medium with intrinsically suppressed triplet–phonon coupling, and spectrally separated triplet absorption and stimulated emission. The optimized material enables CW lasing sustained for over 10 minutes at room temperature, featuring well-defined threshold behaviour, linewidth narrowing, and stable temporal and spatial coherence. Our findings establish a molecular framework for mitigating triplet-related losses in organic semiconductors and provide a viable pathway toward the long-sought electrically pumped organic lasers.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80202-7",
+    "checked_at": "2026-12-07T02:52:24.169977+00:00"
+  },
+  "10.1038/s41467-026-79961-0": {
+    "text": "Large-scale atmospheric circulation is a critical but underexplored driver of soil erosion changes, particularly in agriculturally pivotal yet climate-sensitive black soils. Here, we identify a distinct rainfall erosivity dipole based on satellite observations from 2001 to 2020 over Eurasian black soils. Specifically, jet stream intensification enhances erosivity (25 ± 7%) in the Northeast Plain of Asia (NPA), whereas poleward positional shifts reduce erosivity (21 ± 14%) in the East European Plain (EEP). This dipole is reflected in increasing water erosion intensity in the NPA but decreasing intensity in the EEP. Consequently, such spatial disparity imposes regional inequality in demographic exposure to soil productivity loss, with a larger population residing in regions of severe productivity loss in the NPA than in the EEP. Our findings reveal a mechanistic link between atmospheric circulation and soil threats, underscoring the urgency of climate-adaptive management.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79961-0",
+    "checked_at": "2026-12-07T02:52:24.907412+00:00"
+  },
+  "10.1038/s41467-026-80260-x": {
+    "text": "Changes in protein-protein interactions are widely observed in many biological processes related to disease, with genetic mutations being one of the most common factors resulting in this variation. Understanding the underlying interactions can shed light on disease mechanisms. Existing models can accurately predict quantitative binding affinity, but their application to diseases is limited by difficulties in defining trend types, particularly extreme ‘disrupting’ cases, along with insufficient biological interpretability. Here, we present an interpretable protein language model-driven deep learning framework that performs Trends Assessment of Protein-Protein Interaction or TAPPI. TAPPI categorizes trends in the changes in protein-protein interactions into disrupting, decreasing, no effect, and increasing, enabling fine-grained functional assessments and bridging genetic mutations and disease mechanisms. The framework generalizes effectively across both single-point and multi-point mutations and captures complex trend outcomes relevant to diverse disease landscapes. In benchmark evaluations, TAPPI achieves well-adapted prediction performance and demonstrated biological relevance through interpretable results. In external datasets from Autism Spectrum Disorder, Lennox-Gastaut syndrome, and Epileptic Encephalopathies, given the premise that TAPPI’s predicted results align with pathogenic patterns, results show how genetic mutations indirectly perturb disease-associated pathways and support our proposed framework of ‘crucial disrupting’ and ‘bridging mutations-disease’.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80260-x",
+    "checked_at": "2026-12-07T02:52:25.471390+00:00"
+  },
+  "10.1038/s41467-026-79924-5": {
+    "text": "AlphaFold transformed biology by predicting millions of protein structures, motivating structure alignment at scale. Established approaches to estimating significance of structure alignments assume scores follow an Extreme Value distribution (EVD). We show that unlike sequence search, structure alignment scores diverge substantially from an EVD, causing commonly-used measures to over-estimate significance by several orders of magnitude. We find that the bulk distribution of false positives reflects a combination of underlying distributions corresponding to different secondary structure compositions (e.g., helix-rich versus sheet-rich), and is therefore not well-modeled by any simple analytic function. We show that well-calibrated structure E -values are much larger than amino acid sequence E -values; consequently, some E -values ≫ 1 may correspond to a high probability of homology in large databases, contrary to their familiar interpretation. We provide a more intuitive significance measure for search of large structure databases by implementing well-calibrated p -values for leading aligners DALI, Foldseek, TM-align and Reseek.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79924-5",
+    "checked_at": "2026-12-07T02:52:26.233780+00:00"
+  },
+  "10.1038/s41467-026-79877-9": {
+    "text": "Triboelectric performance depends on a dielectric’s ability to sustain polarization under rapidly evolving, strongly nonequilibrium electromechanical fields. Conventional polymers often relax within the timescale of triboelectric potential formation, limiting charge generation to shallow, thermally unstable states. High dielectric ceramics address this mismatch through persistent ionic displacement, defect-anchored dipoles, and lattice vibration associated polarization, while reorganizing polymer interfaces to concentrate local fields and stabilize deep traps. We propose designing triboelectric layers as polarization architectures whose temporal response and energetic stability are matched to triboelectric dynamics, enabling programmable polarization bandwidth and durable charge retention across extreme environments for predictable, stable, high-performance operation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79877-9",
+    "checked_at": "2026-12-07T02:52:26.740534+00:00"
+  },
+  "10.1038/s41467-026-80330-0": {
+    "text": "With over 285 million visually impaired individuals relying on Braille, developing high-accuracy assistive technologies remains a critical challenge. Current neuromorphic Braille recognition suffers from insufficient feature distinctiveness, limiting accuracy to below 97%, far from the 0.01% standard error rate for published materials. Here, we present a high-accuracy Braille interaction system enabling synaptic tactile visualization and optical neural network processing. The approach integrates a pressure-sensing array with an electrochromic array to convert Braille patterns into binary images. The electrochromic material exhibits volatile and non-volatile synaptic transmittance responses, enabling the distinctiveness of each Braille pattern. Next, the Braille patterns are input into optical neural networks for classification. An electrochromic-based diffractive neural network and biased transmittance computing achieve 100% accuracy through programmable optical levels. A photoresist-based diffractive neural network achieves 100% algorithm-based classification accuracy for 44 Braille patterns (error rate below 0.01%). With CMOS integration, it achieves 99.9% hardware-based accuracy with 127 phase-modulation levels. The interaction system offers high accuracy and instantaneous computing, representing a transformative advancement in accessible assistive technology.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80330-0",
+    "checked_at": "2026-12-07T02:52:27.380650+00:00"
+  },
+  "10.1038/s41467-026-80023-8": {
+    "text": "Synthetic biology is moving beyond the repurposing and reconfiguration of natural components toward the design and construction of programmable biological systems from first principles. De novo protein design supports this transition by enabling proteins with defined structures and functions. Here, we propose a hierarchical framework in which designed proteins function across input, processing, actuator, and infrastructure layers, mediating molecular recognition, signal processing, cellular control, and spatial organization. This framework organizes designed proteins by system-level role and connectivity, clarifying their integration into cellular information processing and architecture. We review advances, design principles, and challenges in reliability, validation, and system-level integration.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80023-8",
+    "checked_at": "2026-12-07T02:52:28.028863+00:00"
+  },
+  "10.1038/s41467-026-80369-z": {
+    "text": "The catalytic annulation of α,β-unsaturated aldimines with 1,3-dienes via allylic C(sp³)−H activation is of great interest and importance as an efficient route for synthesizing alkenyl-functionalized cycloalkylamines, but has remained undeveloped due to the diverse reactivities and selectivities of these substrates. Herein, we report the regio- and diastereoselective [3 + 2] and [4 + 2] annulations of α,β-unsaturated aldimines with a wide array of 1,3-dienes by half-sandwich rare-earth catalysts, proceeding via allylic C(sp³)−H activation at the β‘- and γ-positions, respectively. Reactivity and selectivity diverged significantly with subtle variations in both catalyst architecture and substrate substituents. This work provides an atom-efficient protocol for the divergent synthesis of a family of alkenyl-functionalized cycloalkylamines, featuring 100% atom efficiency, broad substrate scope, and high regio- and diastereoselectivity. The mechanistic details and the origin of the regio- and diastereoselectivity were elucidated by density functional theory calculations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80369-z",
+    "checked_at": "2026-12-07T02:52:28.515465+00:00"
+  },
+  "10.1038/s41467-026-80354-6": {
+    "text": "Biological tactile sensing relies on ion-mediated signaling to achieve rapid and low-loss transmission upon mechanical stimuli. Mimicking this phenomenon in soft materials is difficult because most piezoionic devices rely on diffusion of preloaded ions, causing ionic current signal decay with distance. Here, to address these limitations, we present a carbon dots (CDs) -crosslinked piezo-protonic egg white hydrogel (CEH) that operates as a mechanically driven proton pump, generating localized H⁺ under mechanical stimuli and supporting long-range, low-loss proton conduction consistent with a substantial Grotthuss-type contribution. The CDs within the hydrogen-bonded protein network serve as mechanically responsive proton-generating and signal-amplifying sites, while the hydrated egg-white matrix provides continuous hydrogen-bonded hydrated channels for proton transport. This proton generate-and-hop strategy overcomes the limitation of conventional ion diffusion and establishes a distinct framework for ionic signal transduction in soft matter.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80354-6",
+    "checked_at": "2026-12-07T02:52:29.093211+00:00"
+  },
+  "10.1038/s41467-026-80086-7": {
+    "text": "Alka, an alkaline pH-activated chloride channel, functions as an alkaline taste receptor in Drosophila , yet the molecular mechanism underlying this pH-dependent gating has remained elusive. Here, we determine cryo‑EM structures of Alka across a wide pH range and combine them with electrophysiological analyses to reveal its gating mechanism. We find that a conserved lysine residue (K229) acts as an intrinsic ligand mimic, constitutively stabilizing the channel in a non-canonical resting state that resembles the desensitized state of canonical neurotransmitter-gated Cys-loop receptors. A conserved histidine–tyrosine dyad (H249/Y170) at the extracellular–transmembrane domain interface functions as a pH sensor. This dyad maintains a stabilizing hydrogen bond under acidic and neutral conditions, which breaks at alkaline pH. Hydrogen-bond disruption triggers an allosteric conformational cascade that ultimately leads to expansion of the intracellular gate and channel opening. Our work elucidates a dual regulatory mechanism—built-in ligand priming and sensor-driven gating—in a pH-activated chloride channel, providing a paradigm for understanding functional diversification within the ligand-gated ion channel superfamily.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80086-7",
+    "checked_at": "2026-12-07T02:52:29.782759+00:00"
+  },
+  "10.1038/s41467-026-80544-2": {
+    "text": "Mycobacteriophages offer a promising strategy for combating drug-resistant mycobacterial infections, yet the host determinants underlying phage susceptibility remain poorly understood. Here, we performed combined genome-wide CRISPR interference (CRISPRi) and knockout (CRISPR-KO) screens to systematically identify host factors governing mycobacteriophage D29 infection in Mycobacterium tuberculosis . The screens revealed dozens of genes implicated in phage susceptibility or resistance, including those involved in cell envelope biogenesis, cellular energy metabolism and toxin-antitoxin systems. Genetic and chemical validations indicated that the arabinogalactan layer might protect M. tuberculosis from phage D29 infection by limiting phage adsorption, whereas the peptidoglycan layer might be required for D29 by facilitating phage DNA injection. Furthermore, treatment with ethambutol, a first-line anti-tuberculosis drug which inhibits biosynthesis of arabinogalactan, in combination with D29 reduced bacterial burden more effectively than either monotherapy in mice infected with M. tuberculosis or Mycobacterium abscessus . Collectively, our study provides a genome-wide and infection-stage-resolved analysis of host determinants governing D29 infection in M. tuberculosis . Our findings support a model in which distinct components of the mycobacterial envelope differentially influence D29 adsorption and a post-adsorption step consistent with a role in phage DNA injection, providing a framework for investigating phage-host interactions and phage-antibiotic combinations against mycobacterial infections.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80544-2",
+    "checked_at": "2026-12-07T02:52:30.306265+00:00"
+  },
+  "10.1038/s41467-026-79979-4": {
+    "text": "Gram-negative bacteria transport phospholipids from the inner membrane (IM) to the outer membrane (OM) via poorly understood processes. Here, we conducted cryo-electron microscopy, in vivo assays, and lipidomics to investigate the role of the “translocation and assembly module” (TAM) in lipid transport. We found that the OM-embedded subunit TamA anchors the IM-embedded subunit TamB to the OM by forming a stable hybrid-barrel with the highly conserved domain of unknown function 490 (DUF490). In vivo disulfide-tethering experiments showed that an amphipathic helix within TamB DUF490 is important for TAM to function in OM maintenance. Strikingly, we observed that the lipophilicity of a β-taco channel formed by TamB DUF490 is important for the maintenance of OM cardiolipin by TAM. We propose a model in which TAM transports critical lipid classes into the OM during cell growth and that TamB represents a prototype of a widespread superfamily of bridge-like lipid transfer proteins.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79979-4",
+    "checked_at": "2026-12-07T02:52:30.818072+00:00"
+  },
+  "10.1038/s41467-026-80270-9": {
+    "text": "Developmental robustness can manifest not only as phenotypic reproducibility but also as the capacity to accommodate developmental variability while preserving functional outcomes, potentially facilitating adaptive plasticity. However, the evolution of developmental variability has rarely been characterized systematically, particularly at cellular resolution. Here, we establish automated cell-lineage tracing through four-dimensional imaging in Caenorhabditis briggsae and C. nigoni , extending a system previously applied to C. elegans . By directly matching homologous cells across species, we systematically compare mean developmental programs and embryo-to-embryo variability in cell-division timing and positioning at single-cell resolution through the comma stage. Although mean embryonic programs are broadly conserved with subtle species-specific differences, C. nigoni shows significantly elevated embryo-to-embryo variability in cell-cycle length, sister-cell division asynchrony, global relative division timing, cell positioning and migration. Given the substantial differences in genomic composition among these closely related species, we hypothesize that the elevated variability in C. nigoni may be associated with its extensive gene-family expansion, particularly among genes involved in rapid embryonic cell division. Together, these findings demonstrate that developmental variability can diverge despite conserved cell lineages and support a potential association between genomic expansion, genetic redundancy and developmental variability, providing insights into the evolution of adaptive plasticity.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80270-9",
+    "checked_at": "2026-12-07T02:52:31.336867+00:00"
+  },
+  "10.1038/s41467-026-79781-2": {
+    "text": "Artificial molecular pumps can bias molecular motion and transport components directionally along molecular tracks. Although these systems have been used to perform constructive chemical work, their application to mechanical stereochemistry remains underdeveloped. Here we integrate stereochemical control with a stepwise transamidation-driven molecular pump to generate mechanically planar chiral (MPC) rotaxanes, which are subsequently diversified through post-pump functionalization. A chiral auxiliary at the pump terminus biases the orientation of a nonsymmetric macrocycle during loading, affording chromatographically separable [2]rotaxane diastereomers. The mechanical stereochemistry is retained during macrocycle relocation, while regeneration of the active ester pump site provides a common MPC intermediate competent for further reaction. This intermediate can undergo either a subsequent macrocycle-loading cycle or functionalization with amine-containing fragments, including drug, nucleotide, fluorophore, catalyst and polymer. This work provides a common platform for the construction and diversification of mechanically chiral rotaxanes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79781-2",
+    "checked_at": "2026-12-07T02:52:31.855147+00:00"
+  },
+  "10.1038/s43247-026-04179-3": {
+    "text": "Accurate subseasonal prediction for wildfire is vital for disaster risk reduction yet remains challenging, primarily due to insufficient understanding of its predictable sources. Focusing on the Eurasian boreal forest, one of the world’s most wildfire-prone regions, we identify two dominant intraseasonal variation modes over Eastern Siberia with distinct periodic bands of 9–15-day and 16–46-day, based on daily fire spot observations. Both wildfire intraseasonal variation modes coincide with mid-high-latitude intraseasonal propagating waves, which first generate anticyclonic anomalies over Eastern Siberia, thereby producing anomalous heat and dryness favorable for fire ignition. As intraseasonal waves propagate, a dipole pattern of geopotential height anomalies subsequently dominates Eastern Siberia, strengthening pressure gradients and intensifying near-surface winds. Extreme wildfires tend to occur under the 16–46-day mode due to the longer persistence of strong winds. Our findings highlight that propagating intraseasonal waves act as a potential predictive source for the subseasonal variability of wildfires, and persistent strong near-surface winds are indispensable for the occurrence of extreme wildfires.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04179-3",
+    "checked_at": "2026-12-07T02:52:33.482668+00:00"
   }
 }
