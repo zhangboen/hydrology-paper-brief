@@ -11037,5 +11037,229 @@
     "kind": "publisher_summary",
     "url": "https://www.nature.com/articles/s44221-026-00761-3",
     "checked_at": "2026-12-08T07:23:21.982076+00:00"
+  },
+  "10.1038/d41586-026-03977-1": {
+    "text": "In the first of a three-part series on artificial intelligence and science, Nature explains why the world must mitigate the dangers of AI.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03977-1",
+    "checked_at": "2026-12-09T06:08:08.347900+00:00"
+  },
+  "10.1038/d41586-026-04018-7": {
+    "text": "The Arctic Report Card, which lost US government support this year, also describes the first acidified ocean basin.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04018-7",
+    "checked_at": "2026-12-09T06:08:09.030446+00:00"
+  },
+  "10.1038/d41586-026-03618-7": {
+    "text": "One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to lower carbon dioxide levels.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03618-7",
+    "checked_at": "2026-12-09T06:08:22.806001+00:00"
+  },
+  "10.1038/d41586-026-03965-5": {
+    "text": "Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03965-5",
+    "checked_at": "2026-12-09T06:08:23.350188+00:00"
+  },
+  "10.1038/d41586-026-03961-9": {
+    "text": "Bioengineers are developing specialized microbes to extract key metals from ore leftover from mining.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03961-9",
+    "checked_at": "2026-12-09T06:08:23.923424+00:00"
+  },
+  "10.1038/d41586-026-03727-3": {
+    "text": "A special seasonal message for News & Views readers, and biting insects turn their nose up at one Nature reader. Snippets from Nature’s past.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03727-3",
+    "checked_at": "2026-12-09T06:08:24.512200+00:00"
+  },
+  "10.1038/d41586-026-03970-8": {
+    "text": "National Science Foundation staff members told Nature that the agency will appoint another temporary director when the current one leaves at the end of the year.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03970-8",
+    "checked_at": "2026-12-09T06:08:25.091286+00:00"
+  },
+  "10.1038/d41586-026-03923-1": {
+    "text": "Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03923-1",
+    "checked_at": "2026-12-09T06:08:25.814954+00:00"
+  },
+  "10.1038/s41586-026-11510-7": {
+    "text": "Modern computer systems rely on syslog 1 , a universal protocol that records critical events across heterogeneous infrastructure. Medicine’s rapidly growing AI stack has no equivalent. As medicine deploys AI tools at scale, there is no standard way to record how, when, by whom, and for whom these models are used. Without such records, it is difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift 2 . Here we introduce M ed L og , a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, M ed L og creates a record. Each record contains nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback. We apply M ed L og across four deployments in the US, Switzerland, and Vietnam: intensive care unit (ICU) deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. M ed L og records capture model behavior, workflow interactions, and downstream outcomes, including AI performance degradation during severe weather events in patient attendance prediction and increased laboratory testing after ICU deterioration alerts. M ed L og limits the data footprint through risk-based sampling and lifecycle-aware retention policies, and write-behind caching supports deployment in low-resource settings with intermittent network access. It also supports detailed traces for complex, agentic, or multi-stage workflows, creating a foundation for continuous monitoring, auditing, and improvement of medical AI.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11510-7",
+    "checked_at": "2026-12-09T06:08:26.529938+00:00"
+  },
+  "10.1038/d41586-026-03983-3": {
+    "text": "Scientists estimate that the reservoir beneath the Toba supervolcano holds roughly 180 cubic kilometres of molten rock, which could fuel future eruptions.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03983-3",
+    "checked_at": "2026-12-09T06:09:21.523103+00:00"
+  },
+  "10.1038/s41586-026-11516-1": {
+    "text": "Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif 1-6 . In contrast to piperidine and pyrrolidine, the development of azetidine-containing pharmaceuticals has long been constrained by limited synthetic tractability 1,2 . Cyclisation between a C–H bond and a native functional group is an ideal transformation in organic synthesis. However, the challenge of C(sp 3 )–H amination with free amines as well as the high energy barrier for the four-membered cyclisation has prevented the realisation of this apparently most direct approach for the synthesis of azetidines. Here, we report the development of a palladium-catalysed cyclative methyl C–H amination of free amines, affording a versatile and stereospecific one-step synthesis of azetidines. The triazole-pyridone ligand is crucial for the formation of the azetidine product. The abundance of diverse amines enables rapid access to broad azetidine chemical space, leading to the synthesis of azetidines representing 5 topologies, including fused and spiro azetidine scaffolds. Both chiral synthon and chiral auxiliary approaches to chiral azetidines were developed. The broad applicability of this reaction is demonstrated by the syntheses of 15 scaffolds found in preclinical candidates, as well as a two-step total synthesis of a nonopioid analgesic agent.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11516-1",
+    "checked_at": "2026-12-09T06:09:22.198803+00:00"
+  },
+  "10.1038/d41586-026-04011-0": {
+    "text": "A vibrating surface keeps bubbles stable for days. Plus, OpenAI has claimed to have disproved the last open question of the Poincaré conjecture.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04011-0",
+    "checked_at": "2026-12-09T06:09:33.028528+00:00"
+  },
+  "10.1038/s41467-026-80250-z": {
+    "text": "Dynamic control of radiative heat transfer, particularly via thermal rectification that enables directional heat flow, is essential for next-generation energy-efficient thermal management. However, its implementation in electrochemical emission-tunable systems remains challenging, as emissivity modulation is largely confined to a single active surface, neglecting the opposing side critical to radiative heat transfer. Here, we introduce an electrochemically switched infrared radiative rectification (ESIRR) strategy to enable dynamic unidirectional thermoregulation. Notably, the rectification is realized in a structurally symmetric electrochemical film, where electrochemical bias induces dynamic symmetry breaking in emissive properties. This generates opposite high- and low-emissivity states for two identical electrodes, driving unidirectional infrared radiation. As a result, the film achieves a high Planck-weighted integrated emissivity contrast of 0.42 over 2.5–15 μm, with fast switching times of 3.6/9.7 s. Moreover, a scalable, all-solid-state, flexible thermoregulation film is realized via roll-to-roll thermal pressing, producing films up to 20 m in length. Under solar irradiation, the system produces a temperature difference of 6.4 °C between the two rectification modes, enabling reversible switching between keep cool and keep warm states.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80250-z",
+    "checked_at": "2026-12-09T06:15:17.311547+00:00"
+  },
+  "10.1038/s41467-026-80196-2": {
+    "text": "Rational design of prodrug nanoassemblies critically depends on linker chemistry, which governs self-assembly and stimulus-responsiveness. Conventional linkers, predominantly chalcogen-based, are typically responsive to either oxidation or reduction, lack intrinsic pharmacological activity, and provide limited structural tunability. Here, redox-responsive arsenic-sulfur (As-S) hybrid bonds are introduced as multifunctional linkers to construct podophyllotoxin-based multimeric prodrug nanoassemblies (AsS-MPNAs). The As-S bonds not only enable the formation of stable nanoassembly and redox-triggered co-release of chemotherapeutics and arsenic, but also promote ROS overproduction and immune activation in solid tumors. Leveraging the unique multivalency of arsenic, this work synthesizes monomeric, dimeric, and trimeric prodrugs to systematically probe the impact of drug conjugation number on self-assembly behavior. Unexpectedly, the dimeric prodrug nanoassemblies exhibit superior self-assembly performance, striking an optimal balance between hydrophobic interactions and structural defects. The dimer results in enhanced assembly stability, optimal release kinetics, and improved pharmacokinetics, establishing a Goldilocks design for tumor delivery. Combination with PD-L1 blockade further enhances antitumor efficacy. This work establishes As-S hybridization as a versatile, chalcogen-pnictogen hybrid linker strategy for prodrug nanoassemblies and demonstrates the redox-responsiveness of As-S bonds, thereby expanding the conceptual scope beyond conventional chalcogen-based motifs and pioneering a carrier-free platform for arsenic-enabled chemo-immunotherapy.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80196-2",
+    "checked_at": "2026-12-09T06:15:17.965789+00:00"
+  },
+  "10.1038/s41467-026-80097-4": {
+    "text": "The development of low- κ dielectrics for advanced interconnects demands materials that combine low permittivity, low thermal budget processing, and electrical stability. Amorphous boron nitride (a-BN) is a promising candidate, yet conventional deposition typically requires elevated temperatures. Here, we show that plasma-enhanced growth with borazine at 25 °C produces stoichiometric a-BN films with tunable thicknesses from 1 to 50 nm and low impurity content. The resulting layers are fully amorphous, dense, and smooth, exhibiting a breakdown field of ~4.4 MV/cm. Metal-insulator-metal capacitors incorporating these films demonstrate a reproducible dielectric constant as low as ~2.78 for a ~ 19.5 nm film. Capacitors fabricated from extended-plasma a-BN films retain dielectric performance after two months of ambient storage. Growth studies reveal that borazine adsorbs and is subsequently converted into BN during plasma activation, enabling precise sub-nanometer control. Together, these results establish a practical, room-temperature route to low- κ a-BN dielectrics, offering both scalability and reliability for next-generation interconnect architectures.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80097-4",
+    "checked_at": "2026-12-09T06:15:18.502646+00:00"
+  },
+  "10.1038/s41467-026-79783-0": {
+    "text": "Mind-blanking refers to moments of seemingly no reportable thought content, challenging the view of a constant thought-full mind. What remains unclear is which brain modes can lead to mind-blanking and why. Here, we aim at delineating the nuances of mind-blanking by combining electroencephalography with functional magnetic resonance imaging and experience-sampling of thought content and self-reported vigilance. Using a dynamic framework, we show that mind-blanking is linked to a functional connectivity pattern of regional anticorrelations. At the same time, low vigilance is linked to a pattern of global positive connectivity and absence of anticorrelations, termed hyperconnectivity. Stratifying mental reports by vigilance levels, an interaction appears: when people are alert, connectivity around mind-blanking resembles the hyperconnected pattern, indicating that the neural correlates of mind-blanking depend on vigilance levels. This hyperconnected pattern further correlates with slow-wave-like activity, tying the topology of mind-blanking to sleep-like electrophysiology. We conclude that the neurophysiological correlates of mind-blanking vary with vigilance, and a more refined characterisation of the neural correlates of thought-free states exists.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79783-0",
+    "checked_at": "2026-12-09T06:15:19.015772+00:00"
+  },
+  "10.1038/s41467-026-80114-6": {
+    "text": "Achieving color-tunable room-temperature phosphorescence from nonconjugated polymers via weak through-space interactions (TSI), without introducing external luminophores, remains a significant challenge. Herein, we report a polymerization-induced strategy that enables nonconjugated polymaleimides to emit multicolor fluorescence and phosphorescence spanning 400–700 nm via phosphine-initiated polymerization. Photophysical characterization and theoretical simulations reveal that TSI-( n , π*) between terminal phosphines and main-chain imides induces conformational reorganization and generates diverse phosphine−imide complexes. The resulting charge-transfer states of phosphine−imide complexes are proposed to account for multicolor emission and afterglow. Moreover, luminescent colors, efficiencies, and lifetimes can be easily tuned by phosphine type. Notably, phenyldimethylphosphine-capped polymaleimide (PMI-PMP) shows high-efficiency green emission with a quantum yield of 31% and a yellowish-green afterglow lifetime of 270 ms. This work provides a simple and scalable route to polymers with multicolor persistent luminescence without external luminophores and offers mechanistic insights into TSI-enabled emission.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80114-6",
+    "checked_at": "2026-12-09T06:15:19.503013+00:00"
+  },
+  "10.1038/s41467-026-79819-5": {
+    "text": "Glioblastoma (GBM) remains largely refractory to immunotherapy because of its profoundly immunosuppressive microenvironment and the blood–brain barrier. Photoactivatable cancer vaccines offer a potential means to overcome these barriers by coupling local tumor destruction with systemic immune priming. Here, we develop a hierarchically targeted photoactivated nanovaccine for near-infrared II (NIR-II) imaging-guided immunotherapy of GBM. The nanovaccine incorporates a NIR-II chromophore with high photothermal efficiency, bacterial outer membrane vesicles and Angiopep-2–mediated targeting, enabling efficient brain penetration and selective accumulation in GBM. Upon NIR irradiation, mild photothermal therapy synergizes with pyroptosis to enhance tumor-antigen release and is accompanied by remodeling of the immunosuppressive GBM microenvironment and antitumour immunity. Mechanistic investigations reveal that the nanovaccine promotes dendritic-cell maturation and antigen presentation through activation of the DC–NLRP3 inflammasome axis, reprograms macrophage phenotypes, and elicits robust tumor-specific T-cell responses, as supported by single-cell transcriptomic analysis. Therapeutically, this photoactivated nanovaccine suppresses primary tumor growth, prevents tumor recurrence, and alleviates GBM-associated neurological deficits in male C57BL/6 GBM models. Together, this work establishes an integrated NIR-II imaging-guided immunovaccine strategy for treating deep-seated, poorly immunogenic tumors such as GBM.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79819-5",
+    "checked_at": "2026-12-09T06:15:50.290466+00:00"
+  },
+  "10.1038/s41467-026-80465-0": {
+    "text": "The charge-transfer-to-solvent process, a key source of hydrated electrons in photoexcited aqueous solutions, is well understood for inorganic anions but remains mechanistically ambiguous for organic chromophores, where structural complexity often leads to delayed electron transfer. Here we show, using ab initio molecular dynamics and machine learning simulations of phenolate salts in bulk water and at the air-water interface, that the thermally activated delayed charge-transfer-to-solvent is driven by coupled solute-solvent dynamics. Photoexcitation drives structural changes of the solute with rapid rearrangement of the surrounding water, effectively promoting electron transfer accompanied by delocalization and stabilization of the nascent electron. This process is accelerated at the air-water interface, while proton transfer can further stabilize the nascent electron by organizing its local water environment. These findings extend the entirely solvent-controlled picture by revealing the central role of coupled solute-solvent dynamics in aqueous organic chromophores.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80465-0",
+    "checked_at": "2026-12-09T06:15:50.811687+00:00"
+  },
+  "10.1038/s41467-026-79815-9": {
+    "text": "The Huntingtin gene ( HTT ) contains a conserved yet expandable CAG tract within exon 1. While the pathogenic expansion in Huntington’s Disease (HD) is well studied, the contribution of surrounding exon 1 domains remains unclear. Using genome-edited mini-organoids and neurons, we dissect HTT exon 1 structure-function relationships and find that human exon 1 induces more severe neuronal phenotypes than the mouse. Swapping the highly divergent proline-rich domain (PRD) reveals its key role as the mouse PRD mitigates, while the human PRD worsens neuronal defects. Omics profiling shows that pathogenic human exon 1 induces broad protein dysregulation, largely reversed by mouse PRD replacement. Bioinformatics implicates actin cytoskeleton and the transcriptional coactivator megakaryoblastic leukemia 2 (MKL2). We validate MKL2 dysregulation in HD cellular models and show that MKL2 restoration rescues neuronal abnormalities associated with the human PRD. These in vitro findings highlight the PRD’s contribution to HD toxicity and point to MKL2 and the cytoskeleton as candidate mediators.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79815-9",
+    "checked_at": "2026-12-09T06:15:51.229826+00:00"
+  },
+  "10.1038/s41467-026-79627-x": {
+    "text": "Horses ( Equus caballus ) push metabolic performance to its limits. Here, we show that horses maximize bioenergetics by toxic overproduction of reactive sulfur species. We identify an Equus -specific duplication of cysteinyl-tRNA synthetase ( Cars1 ) convergent with sulfur-reducing anaerobes. While a chimeric fusion isoform preserves cysteinyl-tRNA charging, a subfunctionalized paralog (CARS1-b) has lost this function. Instead, CARS1-b displays enhanced cysteine persulfide synthase activity, increasing cellular persulfides and hydrogen sulfide, similar to Down syndrome. This promotes cell death, yet boosts equine mitochondrial respiration by ~50%, a gain that requires naturally elevated mitochondrial sulfide:quinone oxidoreductase (SQOR). Together, CARS1-b and SQOR enhance bioenergetics in human cells but require CARS1-b’s intron-derived C-terminal extension to prevent catastrophic mitochondrial dysfunction. Cars1-b is upregulated by hypoxia and nutrient stress and preferentially expressed alongside SQOR within tissues that become oxygen-limited during intense exercise. Thus, horses provide a genetic blueprint to achieve exceptional metabolic performance by leveraging an ancient sulfurous metabolic strategy.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79627-x",
+    "checked_at": "2026-12-09T06:15:52.127103+00:00"
+  },
+  "10.1038/s41467-026-79991-8": {
+    "text": "High-fidelity imaging of biological structures requires absorption and phase information, yet multimodal imaging often relies on complex optical systems. We present a complex-amplitude microscopy approach based on a k -space meta-pupil for quantitative label-free histological characterization using a monolithic metasurface. The device provides five polarization-controllable Fourier-plane amplitude transfer functions within a single static element, enabling switching between bright-field and quantitative phase imaging. Bright-field imaging captures tissue geometry through light attenuation, while phase imaging resolves microstructural details and refractive index variations. The two modes share the same spatial coordinates, allowing direct correlation between absorptive features and underlying biophysical structures. We demonstrate this capability in mouse colon tissues, resolving structural disarray, loss of glandular order, and infiltrative growth patterns associated with malignancy at 1.23 µm resolution and 570 µm × 570 µm field of view. This work establishes k -space frequency manipulation as a physical-layer strategy for investigating intricate biological morphologies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79991-8",
+    "checked_at": "2026-12-09T06:15:52.745266+00:00"
+  },
+  "10.1038/s41467-026-79423-7": {
+    "text": "Learning requires changes in the connections between neurons, known as synaptic plasticity. Powerful learning algorithms in artificial intelligence, such as backpropagation, deliver a specific error signal to each neuron that tells its synapses how to change. How the brain could deliver such targeted signals remains unclear, because classic models of synaptic plasticity rely either on local activity alone or broadly broadcast neuromodulators. Here, we propose that the balance between excitation and inhibition, which normally keeps neuronal activity stable, could carry these signals. Using a computational model, we show that targeted feedback to inhibitory neurons can break this balance in specific neurons or groups of neurons. This mechanism enables learning in multi-layer networks, agrees with established models of synaptic plasticity, and captures key features of inhibitory neuron activity in the amygdala and motor cortex during learning. Our results suggest that excitation/inhibition balance could serve not only stability but also learning.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79423-7",
+    "checked_at": "2026-12-09T06:16:14.021935+00:00"
+  },
+  "10.1038/s41467-026-80340-y": {
+    "text": "Decades of research on visual attention have revealed numerous effects on neural responses. Two competing models have been proposed for how attention-related task context may improve population representations: one highlights changes in neural tuning, the other points towards changes in trial-by-trial noise correlations. Here, we develop a neural population geometry framework that interprets response changes as geometric transformations in high-dimensional neural space, allowing us to disentangle and quantify effects of tuning and correlation changes across tasks. Applying this framework to extensive cortical recordings across tasks with differing attentional demands, we find tuning changes are the primary driver of improved population representations. In contrast, correlation changes, though present, have minimal—or even detrimental—effects on information content due to strong interactions with tuning and variability. Our results support the tuning change model of task modulation and demonstrate a general framework for adjudicating how different aspects of neural coding affect information processing.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80340-y",
+    "checked_at": "2026-12-09T06:16:17.037737+00:00"
+  },
+  "10.1038/s41467-026-79308-9": {
+    "text": "Piezoelectric materials are exciting from the perspectives of fundamental scientific research and actuator, sensor or energy harvesting applications 1 , 2 , 3 . Recently, amorphous CaCu 3 Ti 4 O 12 (CCTO) thin films were claimed by Han et al. 3 to exhibit dipolar polarization driven by local TiO 6 octahedra ordered in short range and defect-dipole-related interfacial polarization, being, therefore, employed to provide record-high output performance of flexible piezoelectric energy harvesters. However, besides contradictions in the data analyses and a lack of important experimental details, their evidence of the defect dipole, TiO 6 octahedra, and associated ferroelectric domain formations is questionable. Considering previous publications on the piezoelectric record-high performance, quasi-amorphous thin films, scanning force microscopy and dielectric spectroscopy, as well as our analysis of the presented results, the interpretations and mechanisms claimed by Han et al. 3 look untenable.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-09T06:16:23.867372+00:00"
+  },
+  "10.1038/s41467-026-79449-x": {
+    "text": "We respond to the comments raised by Tkach and Okhay regarding our original article ( Nat. Commun . 15 , 4129 (2024)). In this Reply, we address their concerns and clarify the experimental findings and interpretations underlying our conclusions. The high energy-harvesting performance reported for ~497-nm-thick amorphous CaCu 3 Ti 4 O 12 (a-CCTO) films in our original study 1 (~38.7 V, ~413 μW, and ~2.8 × 10 6 μW cm −3 ) remains among the highest reported for perovskite oxide thin films, to the best of our knowledge. More importantly, the unusually high performance achieved in the amorphous state is the central finding. Tkach and Okhay cited two studies 2 , 3 reporting output voltages and powers of 0.69 V/5.6 μW for Pb(Zr,Ti)O 3 films and 1.5 V/2.3 μW for BaTiO 3 /SrTiO 3 membranes, without explicitly reporting power densities. Their estimated power densities depend on assumed device dimensions, which may not fully represent the active device volume. For example, the 0.5 × 0.5 mm 2 electrode area reported in ref. 2 corresponds to a single patterned unit, whereas the device appears to comprise multiple units. More broadly, performance comparisons require consideration of different mechanical excitation modes, device configurations, and measurement conditions, as summarized in Supplementary Table 4 of our original study 1 .",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-09T06:17:16.771072+00:00"
+  },
+  "10.1038/s43247-026-04225-0": {
+    "text": "The global vehicle fleet is in the process of a transition from internal combustion engine vehicles to electric vehicles. The need for charging stations for electric vehicle operation is clear, but the inverse, the challenges to internal combustion engine vehicles operation as gasoline station infrastructure closes remains underexamined. We present the first analysis of the operability of internal combustion engine vehicles during this mid-transition period. Using existing station data and estimated trip data we model the impact of the closure of stations on access to refueling for internal combustion engine vehicles in all cities across Alberta based on a “convenience distance”, the detour required from existing trips to reach a station. Here we show the convenience distance increases sharply after 70-80% of the stations are removed for most cities. We find an average minimum viable network requires 6% of the existing stations. These results highlight several important issues for policy makers in the mid-transition.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04225-0",
+    "checked_at": "2026-12-09T06:17:20.628684+00:00"
+  },
+  "10.1038/s43247-026-04244-x": {
+    "text": "Extreme wildfire events with pyroclouds often exhibit unpredictable, accelerated spread. Although typically linked to daytime atmospheric instability, extreme fire behavior is increasingly observed under nocturnally stable conditions. Here we show that dry, penetrative plume turbulence into the free troposphere generates and maintains a deeper, unstable fire-induced atmospheric boundary layer (fireABL). This fireABL drives fire intensification and its extension through the night, regardless of fuel and surface weather conditions. Analyzing 189 extreme wildfire events and 958 spread hours with coupled modeling, we identify fireABL growth into the free troposphere as a diagnostic metric marking a regime transition from surface-driven buoyancy to top-down momentum forcing, contributing to daytime-to-nighttime intensification in 43.2% of events. Under projected climate change, shifts in free-tropospheric thermodynamic stability and diurnal land–atmosphere coupling are likely to further enhance the fireABL, thereby amplifying the persistence and severity of pyroconvective wildfires.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04244-x",
+    "checked_at": "2026-12-09T06:17:21.158870+00:00"
+  },
+  "10.1038/s43247-026-04257-6": {
+    "text": "Adakite-like rocks are geochemically distinctive intermediate-felsic igneous rocks widely distributed along convergent plate margins. They have attracted considerable attention in solid Earth sciences owing to their significant implications for geodynamics and porphyry mineralization. However, the controls on adakite-like signatures in magmas and the mechanisms make them fertile for porphyry mineralization remain controversial. Here, we integrate phase equilibrium modeling with geochemical observations from natural samples to evaluate the roles of pressure, temperature, water content, oxygen fugacity, and source composition in generating adakite-like magmas, and to assess the validity and applicability of geochemical proxy for crustal thickness reconstruction. Our findings suggest that the formation of adakite-like rocks and associated porphyry deposits does not necessarily require an unusually thick crust (≥50 km), as traditionally thought. We show that whole-rock K 2 O/Na 2 O, Sr/Y, and La/Yb ratios reflect the combined effects of source composition, pressure, temperature, water content, and redox conditions, rather than pressure alone. Furthermore, source oxidation is a prerequisite for porphyry deposit formation, whereas moderately hydrous conditions are optimal for generating fertile magmas, with a thick crust being beneficial but not essential. This work highlights the non-uniqueness of geochemical proxies in reconstructing crustal thickness and emphasizes the importance of source fertility in porphyry deposit generation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04257-6",
+    "checked_at": "2026-12-09T06:17:21.811650+00:00"
+  },
+  "10.1038/s43247-026-04251-y": {
+    "text": "Early detection of volcanic unrest is crucial for anticipating eruptive hazards and improving eruption forecasting. Nevertheless, conventional geodetic instruments often lack the sensitivity required to resolve the smallest and earliest volcanic deformation signals. Here, we detect and model ultra-small ground deformation occurring 2 hours before and during a minor eruption at Mount Etna. We obtain these observations through full-band distributed strain sensing of a borehole fibre-optic cable, interrogated using a reference-based Rayleigh backscatter instrument. We identify and analyse distributed signals of Earth tides, thereby demonstrating the long-term stability of the measurement at the nanostrain level across timescales ranging from near-static to minutes. Furthermore, we invert for subtle deformation associated with the magmatic processes and subsequent eruptive activity. Our findings demonstrate that distributed fibre-optic sensing represents a robust approach for long-term stable, near-static geodetic monitoring of ultra-small deformation, highlighting its significant potential for quantifying subtle deformation and improving monitoring capabilities in active volcanic environments.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04251-y",
+    "checked_at": "2026-12-09T06:17:22.298957+00:00"
+  },
+  "10.1038/s44221-026-00763-1": {
+    "text": "Reliance on desalination for urban water supply is increasing around the world, yet the carbon burden of desalination is overlooked in climate mitigation planning. We call for governance interventions, including targets, timelines and financial support, to drive decarbonization and mitigate the climate and security risks to urban water supply.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s44221-026-00763-1",
+    "checked_at": "2026-12-09T06:17:27.048328+00:00"
+  },
+  "10.1038/s44221-026-00764-0": {
+    "text": "Two insecticides banned from outdoor agricultural use nearly a decade ago, but which are still commonly used as pet parasiticides, remain widespread in UK surface waters, especially near urban areas. We explore the reasons underpinning this regulatory failure, pinpoint crucial knowledge gaps and highlight what scientists, communities, industry and policymakers can do to protect threatened ecosystems.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s44221-026-00764-0",
+    "checked_at": "2026-12-09T06:17:27.645063+00:00"
   }
 }
