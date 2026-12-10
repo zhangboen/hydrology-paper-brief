@@ -11261,5 +11261,495 @@
     "kind": "publisher_summary",
     "url": "https://www.nature.com/articles/s44221-026-00764-0",
     "checked_at": "2026-12-09T06:17:27.645063+00:00"
+  },
+  "10.1038/d41586-026-03457-6": {
+    "text": "US-imposed sanctions against the island nation are having a major impact on its science sector.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03457-6",
+    "checked_at": "2026-12-10T09:58:07.170582+00:00"
+  },
+  "10.1038/s41586-026-11384-9": {
+    "text": "Polyubiquitin chains convey various cellular signals, both degradative and non-degradative, via their distinct geometries 1 . Branched polyubiquitin chains involving more than one linkage are abundant in cells 2 , 3 , but little is known about their functions 4 . Here we show that branching on the essential DNA replication clamp proliferating cell nuclear antigen (PCNA)—mediated by the ubiquitin-conjugating enzyme UBE2K and involving lysines 63 and 48 of ubiquitin—orchestrates the response to DNA replication problems. Branched chains accumulate on PCNA in response to DNA lesions, replication stress or incomplete Okazaki fragment processing and trigger the loss of PCNA from chromatin. Through the use of inhibitors, we infer that this effect is due to extraction by VCP (also known as p97), a ubiquitin-dependent segregase that cooperates with a set of ubiquitin-binding adaptors and generally facilitates degradation via the disassembly of protein complexes or dislocation from membranes 5 . VCP-dependent removal of PCNA paves the way for a BRCA1-dependent pathway of daughter-strand gap repair on the lagging strand. Our results therefore provide a mechanistic basis for the toxicity of inhibitors of the PCNA-specific deubiquitylating enzyme USP1 in BRCA1-deficient cells. An unexpected preference of UBE2K to operate in trans suggests a general concept by which polyubiquitin chain branching can organize hierarchies and switch functionalities between ubiquitin signals.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11384-9",
+    "checked_at": "2026-12-10T09:58:07.981917+00:00"
+  },
+  "10.1038/d41586-026-03918-y": {
+    "text": "Although most new medicines developed last year came from North America, China is catching up.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03918-y",
+    "checked_at": "2026-12-10T09:58:38.609505+00:00"
+  },
+  "10.1038/s41586-026-11344-3": {
+    "text": "Over the past few years, altermagnets have emerged as a third class of collinear magnets with broken time-reversal symmetry, offering novel opportunities for spintronics beyond conventional magnets 1 , 2 , 3 , 4 . In contrast to ferromagnets with a net magnetic dipole moment, altermagnets break time-reversal symmetry through antiferroic magnetic dipoles locked to higher-order multipoles 5 , 6 , 7 , 8 , 9 , 10 , 11 , 12 . However, direct real-space evidence of multipole order is missing. Here we integrate synchrotron X-ray diffraction, polarized neutron diffraction and Wannier modelling to directly observe electric and magnetic multipoles in the canonical g -wave altermagnet chromium antimonide (CrSb). Our model-free reconstruction of the valence electron density based on core differential Fourier synthesis visualizes a pronounced directional anisotropy of the valence electron density distribution, alternating between Cr sublattices 2 . This evidences the antiferroic order of electric hexadecapoles predicted in g -wave altermagnets 5 . Its coexistence with antiferroic magnetic dipoles induces ferroic triakontadipoles, the order parameter of a g -wave altermagnet, reflected in the anisotropic spin-density distribution 5 , 11 , 12 . We further identify a microscopic model of altermagnetism that relates the g -wave multipole and the g -wave spin splitting. Through direct observation and quantification of multipoles, this work provides a real-space fingerprint of altermagnetism and establishes a general probe of hidden multipole order in quantum materials 13 , 14 .",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11344-3",
+    "checked_at": "2026-12-10T09:58:39.286086+00:00"
+  },
+  "10.1038/s41586-026-11414-6": {
+    "text": "Superoxide, a toxic by-product of aerobic respiration, is cleared in cells by superoxide dismutases (SODs), redox-active metalloenzymes that have evolved to disproportionate it with diffusion-limited catalytic rates 1 . The copper (Cu)-dependent SODs are the most efficient isozymes, achieving rates of about 10 9 M −1 s −1 by optimizing electrostatic substrate funnelling and redox tuning of the Cu centre while minimizing structural reorganization during Cu II /Cu I cycling 2 . Reproducing these design elements in an artificial protein scaffold is a considerable challenge. Here, we use a minimal design strategy (metal active sites through covalent tethering) 3 to construct two disulfide-linked, dimeric Cu proteins (Cu–SLA1 and Cu–SLA3), in which the placement of histidine-rich motifs relative to the disulfide controls the coordination geometry and conformational strain of interfacial Cu centres. Both Cu–SLA1 (square pyramidal) and Cu–SLA3 (distorted trigonal pyramidal) exhibit Cu II /Cu I reduction potentials ( E ° = 0.31–0.33 V versus standard hydrogen electrode (SHE)) poised for efficient superoxide dismutation 4 . Whereas the more flexible Cu–SLA1 exhibits moderately high SOD activity ( k SOD ≤ 10 8 M −1 s −1 ), the strained Cu–SLA3 achieves a k SOD of 1.6 × 10 9 M −1 s −1 at pH 6.0 (80% of k SOD for bovine SOD1), the highest rate reported for an artificial enzyme, to our knowledge. Our calculations attribute this efficiency, achieved without an electrostatic funnel, to the constraint of the Cu coordination in an entatic geometry that minimizes redox-dependent reorganization. Our findings illustrate how scaffold rigidity can be designed in a straightforward manner to control the coordination dynamics and reactivity of embedded metal centres, opening a route to diverse biological redox catalysts.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11414-6",
+    "checked_at": "2026-12-10T09:58:40.031774+00:00"
+  },
+  "10.1038/d41586-026-03962-8": {
+    "text": "Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03962-8",
+    "checked_at": "2026-12-10T09:58:40.601478+00:00"
+  },
+  "10.1038/d41586-026-03997-x": {
+    "text": "Massive cavities play a part in shaping our galaxy and dictating where stars form.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03997-x",
+    "checked_at": "2026-12-10T09:58:41.049221+00:00"
+  },
+  "10.1038/s41586-026-11377-8": {
+    "text": "Thin shells buckle and wrinkle when compressed 1 . Although this behaviour is generally detrimental in engineering 2 , it has been widely implicated in epithelial morphogenesis and patterning during development 3 , 4 , 5 , 6 . Yet the mechanisms governing buckling of active viscoelastic shells such as epithelia remain unclear. Here we delineate these mechanisms by combining an experimental system for controlled sculpting and deflation of epithelial shells with a three-dimensional computational model linking cytoskeletal dynamics to tissue mechanics. Experiments and simulations across several orders of magnitude in time and space reveal how cytoskeletal contractility and remodelling control whether compression is buffered by prestress, viscoelasticity or buckling. Furthermore, we show that the tissue develops fold patterns with different degrees of symmetry breaking that depend on its size, shape and viscous confinement. We find that epithelial buckling is a multiscale phenomenon involving long-lived supracellular folds, which form luminal conduits and exhibit altered mechanosignalling, as well as short-lived subcellular wrinkles in the actin cortex. Together, these results establish the mechanical basis of hierarchical epithelial wrinkling and folding, its cytoskeletal control and downstream biological responses. These results further provide a framework to engineer synthetic epithelial morphogenesis and to examine how folding contributes to epithelial architecture during development.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11377-8",
+    "checked_at": "2026-12-10T09:58:41.718372+00:00"
+  },
+  "10.1038/d41586-026-03460-x": {
+    "text": "Three people who made the move explain the benefits of a career change and how their scientific training carried over.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03460-x",
+    "checked_at": "2026-12-10T09:58:42.220524+00:00"
+  },
+  "10.1038/d41586-026-04004-z": {
+    "text": "A newfound enzyme snips open the mitochondrial genome in fruit-fly sperm, paving the way for dominance of maternal DNA.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04004-z",
+    "checked_at": "2026-12-10T09:58:42.854106+00:00"
+  },
+  "10.1038/d41586-026-03786-6": {
+    "text": "With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future uses.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03786-6",
+    "checked_at": "2026-12-10T09:58:43.522094+00:00"
+  },
+  "10.1038/s41586-026-11362-1": {
+    "text": "Ageing is the strongest risk factor for Alzheimer’s disease 1 , yet the mechanisms by which ageing promotes Alzheimer’s disease progression remain incompletely understood. Chronic neuroinflammation is a hallmark of Alzheimer’s disease 2 , with microglia undergoing progressive inflammatory and functional changes, but how these age-associated changes contribute to disease progression is unclear. Here, we profiled gene expression and chromatin accessibility in the hippocampus across ageing and amyloid-β pathology. We identified progressive and markedly accelerated activation of the cyclic GMP-AMP synthase (cGAS)–stimulator of interferon genes (STING) pathway and interferon-responsive microglial states. Pharmacological inhibition of STING in aged mice improved spatial memory, reduced amyloid-β plaque burden and shifted microglia from interferon-responsive states towards a phagocytic programme associated with enhanced amyloid-β clearance. Mechanistically, cGAS–STING activation reduced myocyte enhancer factor 2 (MEF2) activity and occupancy at enhancers of phagocytosis-associated genes, whereas its inhibition restored MEF2 activity. Hippocampal microglia from people with Alzheimer’s disease similarly exhibited elevated interferon regulatory factor 3 activity together with reduced myocyte enhancer factor 2C (MEF2C) activity and nuclear availability. Inhibition of STING did not preserve amyloid-β phagocytosis in MEF2C-deficient human induced pluripotent stem cell-derived microglia. Together, these findings identify a cGAS–STING–MEF2 regulatory axis through which ageing-associated innate immune signalling impairs microglial amyloid-β clearance and suggest that targeting cGAS–STING may restore protective microglial function in Alzheimer’s disease.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11362-1",
+    "checked_at": "2026-12-10T09:58:44.382313+00:00"
+  },
+  "10.1038/s41586-026-11400-y": {
+    "text": "Current understanding of T cell immunity largely focuses on protein factors that are responsible for immune surveillance and regulation, with limited exploration of the roles of other molecular types. Here we find that, while proteins such as perforin and granzymes are conventional mediators of CD8 + T cell cytotoxicity 1 , 2 , 3 , 4 , 5 , cone-shaped phosphatidylethanolamine (PE) lipids are a previously undescribed class of immune effectors with broad cytotoxic functions against tumour and infected cells. After activation, CD8 + T cells upregulated the de novo biosynthesis pathway to produce substantial amounts of PE lipids carrying polyunsaturated or monounsaturated fatty acid side chains. These PE lipids were packaged into REEP3 + vesicular compartments distinct from LAMP1 + cytotoxic granules, rapidly polarized to immunological synapse and secreted through membrane fusion mediated by MUNC13-4 (encoded by Unc13d ), generating PE + extracellular vesicles enriched in synaptic proteins and lipids. CD8 + T cell-derived PE lipids were efficiently taken up by target cells and transported to the endoplasmic reticulum through ESYT1, triggering the PERK–CHOP ER stress pathway to cause cell death. The PE killing pathway remained effective even when the conventional T cell killing pathways were absent. Manipulation of the PE–ESYT1–ER stress axis markedly altered T cell cytotoxicity, and pretreatment of T cells with ethanolamine enhanced the efficacy of adoptive cell therapy. These findings introduce a lipid-based mechanism of cytotoxic immunity and underscore the importance of non-protein molecules as immune effectors.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11400-y",
+    "checked_at": "2026-12-10T09:58:45.047690+00:00"
+  },
+  "10.1038/s41586-026-11374-x": {
+    "text": "Safety and scalability are fundamental requirements for artificial intelligence (AI) systems. Autonomous driving, long regarded as one of the most promising domains for physical AI deployment, has continuously advanced its technical capabilities while refining its guiding principles for achieving these goals since the 2004 DARPA Grand Challenge. Commercial deployments, including Waymo’s robotaxi services and Tesla’s Full Self-Driving (Supervised) in the USA, and Baidu’s robotaxi operations in China, have enabled increasingly low-supervision autonomous driving within constrained regions. Yet these systems continue to face challenges in reliability, long-tail generalization and sociotechnical integration, reflecting an unresolved tension between safety guarantees and real-world scalability. After two decades of development, the field now provides a mature case study from which to examine the pursuit of safe and scalable autonomy through technological concept shifts, debates, engineering practices and achievements. We highlight what has been attempted, what has succeeded and what has repeatedly failed, and discuss the lessons for the future of autonomous driving and, more broadly, physical AI agents that must operate safely and robustly at scale.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11374-x",
+    "checked_at": "2026-12-10T09:58:45.602971+00:00"
+  },
+  "10.1038/s41586-026-11397-4": {
+    "text": "Mutations in SHANK3 , which encodes a postsynaptic scaffolding protein, cause SHANK3 -associated disorders and are a monogenic cause of severe autism with intellectual disability 1 . Despite progress in understanding the molecular pathways and circuits involved, effective treatment remains lacking. Here we engineered a miniaturized SHANK3 transgene (miniSHANK3) that could be delivered systemically via an adeno-associated virus vector (AAV-miniSHANK3) and we evaluated its efficacy in mouse and marmoset models with SHANK3 mutations. In mice, gene therapy reduced a range of behavioural abnormalities, increased recruitment of postsynaptic proteins and improved corticostriatal synaptic transmission. In marmosets, a single systemic administration of AAV-miniSHANK3 improved multiple domains disrupted in SHANK3 +/– animals. Treated marmosets exhibited more typical behaviour in response to novel stimuli, social interactions and some aspects of touchscreen-based cognitive task performance. Furthermore, resting-state functional MRI analyses showed that treated animals displayed improved corticostriatal functional connectivity, which was disrupted in SHANK3 +/– animals. Across species, treated animals exhibited improvements in behavioural and neural dysfunction relative to untreated animals and were more similar to controls. This exploratory study provides a framework for joint efficacy testing in mouse models and nonhuman primate models for the preclinical evaluation of potential therapies for brain disorders and supports further translational evaluation of AAV-miniSHANK3 through independent replication studies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11397-4",
+    "checked_at": "2026-12-10T09:58:46.377265+00:00"
+  },
+  "10.1038/s41586-026-11412-8": {
+    "text": "The persistence of HIV-1 reservoirs in resting CD4 + T cells despite the administration of antiretroviral therapy (ART) remains a major barrier to achieving a cure 1 , 2 , 3 , 4 , 5 , 6 , 7 , 8 , 9 . Here we identify polo-like kinase 3 (PLK3) as a host antiviral factor with the ability to suppress HIV-1 translation by targeting rare host tRNAs—specifically, tRNA-Ile-TAT and tRNA-Leu-TAA—in resting CD4 + T cells. Genetic silencing or pharmacological inhibition of PLK3 enhanced HIV-1 infection in resting CD4 + T cells, whereas the expression of PLK3 suppressed the production of HIV-1, HIV-2 and SIV, but not murine leukaemia virus or hepatitis B virus, in producer cells. We also identify that nucleophosmin 1 (NPM1), a nucleocytoplasmic shuttling phosphoprotein, is a PLK3 substrate with the ability to bind to these rare tRNAs. The loss of NPM1 disrupts PLK3–tRNA interactions, abolishing the PLK3-mediated inhibition of viral protein synthesis. Notably, PLK3 suppresses HIV-1 protein synthesis in transcriptionally active reservoirs from ART-treated individuals ex vivo. The inhibition of PLK3 increases the production of viral proteins in active reservoirs without cellular stimulation, thereby rendering infected cells vulnerable to CAR-T-cell-mediated clearance. Moreover, the inhibition of PLK3 enhances the CAR-T-cell-mediated elimination of HIV-1 reservoirs in vivo. Together, these findings provide evidence that PLK3 is a key host regulator of HIV-1 translation in resting CD4 + T cells as well as a potential therapeutic target for reservoir eradication that may lead to a functional cure.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11412-8",
+    "checked_at": "2026-12-10T09:58:47.070463+00:00"
+  },
+  "10.1038/s41586-026-11296-8": {
+    "text": "Vehicle-integrated photovoltaics offer a transformative pathway to extend the range of electric vehicles, yet their deployment is constrained by the limited onboarding area and the intrinsic efficiency-to-weight ceilings of single-junction silicon. Perovskite/silicon tandem solar cells could overcome this bottleneck, but the instability of wide-bandgap perovskites remains a critical barrier 1 , 2 , 3 . Here we demonstrate a positional-selective molecular enrichment strategy that stabilizes wide-bandgap perovskites for high-performance tandems. By comparing structurally related additives, we identify 2-(2,6-dichlorophenylamino)-2-imidazoline as a transient kinetic growth modulator that promotes layered intermediate-phase formation and oriented crystallization, and subsequently redistributes to both interfaces to optimize energy-level alignment and suppress operational halide segregation. This dual-stage process enables certified perovskite/silicon tandem cells with efficiencies of 34.63% over 98.20 mm 2 and 30.13% over 19,625.74 mm 2 , as well as a certified 4,758.32-cm 2 tandem module with 28.01% efficiency (133.26 W). Encapsulated devices retain 86.8% after 1,622 hours under 85 °C and 85% relative humidity and withstand rigorous ISO 16750-3 mechanical random vibration testing with 98.8% retention. In on-vehicle field operations, a tandem micro-module retains 90.2% after 202 days (4,848 hours) and a full-scale module retains 91.5% after 51 days while delivering 1.19 kWh m −2 d −1 . Global simulations predict average range extensions of 20.2 km d −1 for sport utility vehicles and 38.5 km d −1 for heavy-duty vehicles, supporting standard-compliant tandem vehicle-integrated photovoltaics as an auxiliary energy route for global sustainable mobility.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11296-8",
+    "checked_at": "2026-12-10T09:58:47.758377+00:00"
+  },
+  "10.1038/d41586-026-03933-z": {
+    "text": "Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion and nearly lossless photodetection. Together, these building blocks could provide a route towards compact quantum-photonic technologies using a common manufacturing platform. Using silicon nitride and III–V semiconductor materials together achieves more photonic functions than either can alone.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03933-z",
+    "checked_at": "2026-12-10T09:58:48.344518+00:00"
+  },
+  "10.1038/s41586-026-11383-w": {
+    "text": "Most modern dog breeds emerged from intense selective breeding during the nineteenth century, a process that aimed to fix particular combinations of traits in each breed 1 . This selective breeding included severe genetic bottlenecks and crossbreeding events, obscuring the evolutionary history of dogs when inferred from modern genomes alone 2 , 3 , 4 . Although studies using ancient DNA have shed light on the early stages of genetic diversification in dogs 5 , 6 , 7 , much less is known about the key transitions that occurred in more recent historical periods. Here, by analysing 51 newly sequenced ancient European dog genomes, we identify a European population that exhibits genetic continuity from a dog lineage that stabilized 4,000 years ago through admixture between western and eastern Eurasian ancestries. We detect genetic differentiation in some dog lineages only 1,000 years ago, and show that these were the precursors of several contemporary breeds or breed groups, such as the galgo, greyhound-like sighthounds and the dachshund. By contrast, earlier European dogs, including the morphologically diverse Roman dogs, were not structured into the differentiated precursor lineages used in the construction of modern breeds. Our results reveal a hidden layer of canine history, and demonstrate that palaeogenomic analysis can uncover genetic structure that was present well before the formal establishment of dog breeds.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11383-w",
+    "checked_at": "2026-12-10T09:58:49.076882+00:00"
+  },
+  "10.1038/d41586-026-03956-6": {
+    "text": "Educators are testing ways to upskill students as new technology rattles the job market.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03956-6",
+    "checked_at": "2026-12-10T09:58:49.800282+00:00"
+  },
+  "10.1038/s41586-026-11408-4": {
+    "text": "How dynamic, multivalent protein assemblies generate specific cellular outputs remains a central question in biology. Here we show that Pyrin inflammasome activation is initiated by regulated condensate formation. Pyrin is linked to protection against plague and the autoinflammatory disorder familial Mediterranean fever 1 , 2 . However, the mechanisms that control Pyrin inflammasome assembly via phosphorylation and 14-3-3 binding 3 , 4 remain unknown. We find that Pyrin’s intrinsically disordered region enhances formation of Pyrin domain (PYD) filaments, which cryogenic electron microscopy reveals to have a conserved architecture for inflammasome assembly 5 . Pyrin assembles into condensates through cooperative multivalent interactions involving its PYD, intrinsically disordered region and C-terminal region—a process enhanced by two common mutations associated with familial Mediterranean fever. Pyrin condensates are metastable intermediates that promote PYD filament formation and selectively recruit the adaptor ASC and effector pro-caspase-1, enabling inflammasome assembly 5 , 6 . Phosphorylation-dependent 14-3-3 binding compacts Pyrin and inhibits intermolecular interactions, whereas 14-3-3 dissociation—the established Pyrin activation trigger—reorganizes Pyrin interdomain contacts, leading to condensate formation. Although all PYDs contribute to clustering, productive ASC nucleation depends on specific interactions mediated by the Pyrin PYD. In THP-1 macrophages, activated Pyrin first forms dynamic condensates that mature into solid complexes, and disrupting this initial condensate formation inhibits Pyrin signalling. Together, these findings demonstrate that, when unbound by 14-3-3, Pyrin organizes into condensates that seed the assembly of the ordered, functional inflammasome complex. Disordered assemblies can therefore give rise to ordered supramolecular immune-signalling platforms.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11408-4",
+    "checked_at": "2026-12-10T09:58:50.788767+00:00"
+  },
+  "10.1038/s41586-026-11415-5": {
+    "text": "Myelin-forming oligodendrocytes ensure rapid, energy-efficient signal conduction in the central nervous system, and their dysfunction is linked to neuroinflammatory and neurodegenerative disorders, including multiple sclerosis and Alzheimer’s disease 1 , 2 . In these settings, oligodendrocytes adopt conserved disease-associated transcriptional states, termed disease-associated oligodendrocytes (DAOs) 3 . How DAOs arise, the signals that drive their induction, and whether they actively contribute to pathology remain poorly understood. Here we show that fibroblast growth factor (FGF) signalling instructs mature oligodendrocytes to enter reversible disease-associated states that are sufficient to trigger myelin pathology. By screening disease-linked secreted factors, we identify FGF1 and FGF2 as potent inducers of a DAO-like state in purified oligodendrocyte cultures, characterized by transcriptional reprogramming and myelin-membrane shedding. In vivo, activating oligodendrocyte FGF signalling is sufficient to elicit DAO programs and myelin disruption, whereas inhibiting FGF signalling suppresses DAO induction in a mouse model of multiple sclerosis. Finally, analysis of post-mortem multiple sclerosis tissue reveals a concordant DAO-like state associated with increased engagement of the FGF–FGFR axis. Collectively, these studies identify FGF signalling as a regulated, targetable driver of DAO formation and myelin disruption, repositioning mature oligodendrocytes from passive bystanders to active participants in central nervous system disease. By showing that this disease state is reversible and can be pharmacologically suppressed, our findings suggest that targeting DAOs may offer a new therapeutic strategy for limiting or reversing myelin damage in multiple sclerosis and other demyelinating disorders.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11415-5",
+    "checked_at": "2026-12-10T09:58:51.547514+00:00"
+  },
+  "10.1038/d41586-026-03688-7": {
+    "text": "The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03688-7",
+    "checked_at": "2026-12-10T09:58:52.167052+00:00"
+  },
+  "10.1038/s41586-026-11307-8": {
+    "text": "Catalyst surfaces often restructure under reaction conditions, hindering the direct correlation of catalytic performance with the structure of operating active sites and rational catalyst optimization. This challenge is acute in methanol synthesis from carbon dioxide (CO 2 + 3H 2 → CH 3 OH + H 2 O) over industrial Cu–ZnO–Al 2 O 3 catalysts 1 , in which metallic CuZn alloys and ZnO–Cu interfaces interconvert with the gas environment 2 , 3 , 4 , 5 , leaving the origin of Cu–Zn synergy unresolved. Meanwhile, CO 2 activation requires elevated temperatures (>500 K), where CO formation via the reverse water–gas-shift reaction limits methanol selectivity 6 , 7 . Here we show that controlled water concentrations in CO 2 and H 2 feed generate and sustain Zn 3 (OH) 3 motifs on CuZn surfaces, enabling CO 2 -to-methanol conversion with no detectable CO at 473 K and a turnover frequency of 1.1 molecules per site per second. Operando microscopy and spectroscopy track mobile Zn 3 -based species, the structure of which is resolved by non-contact atomic force microscopy after quenching, and methanol formation scales linearly with their surface coverage. Theoretical modelling indicates that the fluxional Zn 3 (OH) 3 –Cu interface directs CO 2 hydrogenation to methanol through a formate intermediate while completely suppressing CO formation. Water concentration needs to be precisely controlled to form and maintain this active interface: insufficient water favours the less-active CuZn alloy, whereas excess water over-hydroxylates the Zn 3 (OH) 3 motifs and blocks the active interfacial sites.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11307-8",
+    "checked_at": "2026-12-10T09:58:52.748476+00:00"
+  },
+  "10.1038/s41586-026-11441-3": {
+    "text": "Limited access to specialized surgical care remains a principal barrier to equitable healthcare worldwide, particularly in regions lacking experts and advanced technology. Recent advances in surgical robotic systems and digital communication have enabled the possibility of performing surgery across long distances, providing pathways to extend surgical expertise beyond geographical boundaries 1 , 2 , 3 . However, the clinical feasibility and reliability of such approaches in real-world settings have not been well established 4 . To address this gap, we conducted a US Food and Drug Administration-Investigational Device Exemption (FDA IDE) clinical trial ( NCT07130708 ) evaluating whether robotic surgery could be performed safely between the USA and Angola. We tested surgical outcomes and the stability and consistency of the underlying communication systems required to support such procedures. Here we show that transcontinental telesurgery can be performed reproducibly in a prospectively defined clinical framework incorporating dedicated connectivity, continuous system monitoring, predefined contingency pathways and regulatory oversight. Across the prospective cohort, all procedures were completed without network-related interruptions or serious perioperative complications. These findings move telesurgery beyond isolated demonstrations of technical feasibility by prospectively evaluating the clinical, technical and safety conditions required for its implementation. More broadly, this framework provides a foundation for future studies evaluating whether remote surgical expertise can be extended safely to geographically underserved settings. ClinicalTrials.gov registration NCT07130708 .",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11441-3",
+    "checked_at": "2026-12-10T09:58:53.328109+00:00"
+  },
+  "10.1038/d41586-026-03996-y": {
+    "text": "Volunteer scientists in Canada and the United States recorded thousands of species, including insects, arachnids and even an alligator.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03996-y",
+    "checked_at": "2026-12-10T09:58:53.870057+00:00"
+  },
+  "10.1038/d41586-026-03698-5": {
+    "text": "A 2.6-million-year-old elephant carcass associated with stone tools shows how early hominins exploited large animals in landscapes they shared with carnivores and other competitors. The discovery provides a rare snapshot of the tool use, meat consumption and foraging activities of early humans. Hyena scat around the elephant indicates that hominins had to compete with large carnivores for the energy-rich resource.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03698-5",
+    "checked_at": "2026-12-10T09:58:54.505545+00:00"
+  },
+  "10.1038/s41586-026-11404-8": {
+    "text": "CRISPR screens offer a robust, unbiased method to identify new therapeutic targets in tumour immunity. However, genetic redundancy among paralogous genes frequently masks key regulatory pathways, as loss of a single gene is often insufficient to generate a phenotype 1 , 2 . Here we systematically interrogated paralogue redundancy in cancer immune evasion using large-scale in vivo multiplexed CRISPR screens targeting 2,147 paralogue pairs across syngeneic tumour models under immune checkpoint blockade. This combinatorial screen revealed paralogue pairs for which their simultaneous loss, but not individual deletion, markedly enhanced immune checkpoint blockade efficacy. We identified the E3 ubiquitin ligases RNF19A and RNF19B as previously unrecognized, functionally redundant tumour-intrinsic suppressors of antitumour immunity. Deletion of both ligases sensitized diverse tumours to immunotherapy. Mechanistically, RNF19A and RNF19B promote the lysosomal degradation of key cytokine receptors, including IFNGR1, IFNGR2, TNFR1 and lymphotoxin-β receptor. Moreover, their dual loss increased the surface abundance of these receptors, which enhanced tumour sensitivity to inflammatory cytokines and T cell-mediated killing. Notably, targeting RNF19A and RNF19B in immune cells further potentiated immunotherapy by increasing cell surface 4-1BB and IFNGR1 expression and boosting T cell effector function. Together, our study uncovers RNF19A and RNF19B as dual-acting negative regulators in both tumour and immune compartments. We also establish systematic paralogue co-deletion as a generalizable strategy to identify functional immune regulators hidden by genetic redundancy.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11404-8",
+    "checked_at": "2026-12-10T09:58:55.166380+00:00"
+  },
+  "10.1038/s41586-026-11385-8": {
+    "text": "Lattice compression has emerged as a fundamental tuning parameter for nickelate superconductivity. Pressure acts as a trigger to induce superconductivity in bulk Ruddlesden–Popper nickelates 1 , 2 . For infinite-layer nickelate thin films 3 , compressive epitaxial strain 4 , 5 and rare-earth ion chemical pressure 6 , 7 have been used to substantially enhance the superconducting transition temperature ( T c ). Efforts to go further have been constrained by the limits of epitaxial stability or the challenges of measuring thin films in high-pressure environments 8 , despite strong theoretical motivations 9 , 10 , 11 . Here, we overcome these limitations by developing a technique to incorporate freestanding infinite-layer Nd 0.85 Sr 0.15 NiO 2 membranes 12 into a diamond anvil cell. Using this platform, we observe a strong increase in T c up to our highest measurement pressure of about 90 GPa, at which the superconducting transition onset reaches 74.2 K (zero resistance at 27.5 K), close to the boiling point of liquid nitrogen. We find a simple linear enhancement of T c at a rate of 0.66 K GPa −1 , with no signs of saturation. This suggests that the pairing strength in infinite-layer nickelates can be raised to a large scale, using the mechanical flexibility of freestanding membranes 13 .",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11385-8",
+    "checked_at": "2026-12-10T09:58:55.800453+00:00"
+  },
+  "10.1038/s41586-026-11364-z": {
+    "text": "The large-scale spatial distributions and kinematic properties of stars in spiral galaxies are successfully explained by theories of density waves 1 , 2 and gravitational instabilities 3 . However, the extent to which stellar feedback— defined as the injection of energy and momentum by massive stars—regulates the structure and kinematics of the interstellar medium on kiloparsec scales remains a fundamental open problem 4 , 5 , 6 . Here we show that the interstellar medium of the Milky Way is fundamentally bubble-dominated, akin to the ‘Phantom Galaxy’ as observed by the James Webb Space Telescope 4 . Using a high-precision three-dimensional dust extinction map 7 , we present a census of 30 superbubbles breaking through the Galactic Disk, demonstrating that stellar feedback has fragmented the disk into a network of voids and shells. This new panorama provides a unified and natural framework for interpreting the origin of apparent kiloparsec-scale oscillating gas structures. The enigmatic Radcliffe Wave 8 , 9 is not a coherent galaxy-scale oscillation 10 but a projected composite of several superbubbles, whose alternating opening directions produce the observed undulating morphology and kinematics. Our results demonstrate that stellar feedback constitutes the dominant mechanism shaping the local gaseous structure of the Milky Way, regulating the organization of the interstellar medium and exerting a central influence on the dynamics and evolution of the Galactic ecosystem.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11364-z",
+    "checked_at": "2026-12-10T09:58:56.693569+00:00"
+  },
+  "10.1038/s41586-026-11444-0": {
+    "text": "The origin and delivery of Earth’s volatile elements remain central questions in planetary science 1 , 2 . Volatiles show substantial depletions in terrestrial planets relative to bulk Solar System composition, yet the relative importance of processes governing these patterns remains debated 1 , 3 , 4 , 5 . Isotopic anomalies of refractory elements define a non-carbonaceous–carbonaceous (NC–CC) dichotomy reflecting inner and outer Solar System reservoirs 6 , 7 , 8 , 9 , 10 , 11 . Determining NC–CC sources of volatile elements 12 , 13 is therefore essential for understanding the origin(s) of Earth’s volatiles. Mercury is highly volatile but its isotope signatures have been difficult to interpret owing to the lack of well-constrained Solar System references. Here we report Hg elemental and isotopic measurements of Ryugu and Bennu samples returned by the Hayabusa2 and OSIRIS-REx missions, combined with the most pristine CI1 chondrite, Oued Chebeika 002. Although sample filtering may not recover representative parent bodies, this study provides our best current estimate of the Solar System’s Hg concentration (200 ± 76 ng g −1 ). The Hg isotope compositions of selected chondritic materials reveal a difference between NC and CC-like meteorites, potentially extending this fundamental isotopic division to highly volatile elements. However, secondary processes on parent bodies, including Hg loss, redistribution and local enrichment, cannot be excluded. Earth’s mantle has an intermediary Hg isotopic composition relative to the selected meteorite groups, requiring a contribution of approximately 10% CC-like, volatile-rich material, consistent with similar constraints from zinc isotopes, although this estimate depends on the selected endmembers and their representativeness. Mercury isotopes bridge the gap between moderately and highly volatile elements and provide a basis for further investigating the processes governing their distribution during planet formation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11444-0",
+    "checked_at": "2026-12-10T09:58:57.383780+00:00"
+  },
+  "10.1038/d41586-026-03617-8": {
+    "text": "An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03617-8",
+    "checked_at": "2026-12-10T09:58:57.996695+00:00"
+  },
+  "10.1038/d41586-026-04029-4": {
+    "text": "Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of our early relatives — plus, mapping the Milky Way’s massive ‘superbubbles’. Hear the biggest stories from the world of science | 09 December 2026",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04029-4",
+    "checked_at": "2026-12-10T09:58:58.499450+00:00"
+  },
+  "10.1038/d41586-026-04017-8": {
+    "text": "AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04017-8",
+    "checked_at": "2026-12-10T09:59:37.901396+00:00"
+  },
+  "10.1038/d41586-026-03619-6": {
+    "text": "An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to identify the dog populations that were genetic precursors of modern breeds.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03619-6",
+    "checked_at": "2026-12-10T09:59:38.472754+00:00"
+  },
+  "10.1038/d41586-026-04027-6": {
+    "text": "Nature’s 10 celebrates the individuals who informed and inspired us this year. Plus, the first images from the Nancy Grace Roman Space Telescope and how to advance universal health coverage in the poorest countries.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04027-6",
+    "checked_at": "2026-12-10T10:00:34.234944+00:00"
+  },
+  "10.1038/s41467-026-79665-5": {
+    "text": "The grid impacts of emerging large electricity loads cannot be inferred from annual electricity use alone, because power-system operation and planning also depend on how electricity demand varies over time. This issue is particularly relevant for artificial intelligence (AI) data centers. Using a trace-calibrated model of graphics processing unit (GPU) power demand in a data center serving both batch and inference workloads, we find that as the inference share of total GPU work increases, the coefficient of variation of GPU power follows a U-shaped pattern, whereas the short-horizon ramp rate follows a hump-shaped pattern. At intermediate workload mixes, queued batch jobs use GPU capacity left idle by fluctuating inference demand, thereby smoothing aggregate GPU power. Short-horizon ramping, by contrast, initially increases with the inference share because inference workloads produce larger ramps than batch workloads for equivalent amounts of GPU work, while changes in batch and inference power only partially offset one another. At higher inference workload shares, however, finite GPU capacity can prevent all inference demand from being served, so the aggregate ramp rate peaks at an intermediate share and then declines. Changes in AI data center workload composition can therefore reduce one dimension of GPU power variability while increasing another.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79665-5",
+    "checked_at": "2026-12-10T10:03:49.593546+00:00"
+  },
+  "10.1038/s41467-026-80262-9": {
+    "text": "The study of molecular self-assembly is complicated by the inability to interrogate intermediates in their native state, poor observability due to insoluble products, and reaction conditions incompatible with real-time monitoring. These factors obscure mechanisms and impede reaction optimisation. We present a programmable platform combining aerosol chemistry with online mass spectrometry that radically simplifies the observation of molecular self-assembly. Reaction cascades are elucidated within a rapid feedback loop that facilitates exploration of diverse stoichiometries and reaction conditions. We demonstrate the versatility of our workflow via three case studies: macrocyclic Schiff base synthesis; anion-initiated cyanoacrylate polymerisation; and formation of imine-linked oligomers as early precursors of covalent organic frameworks. Real-time online mass spectrometry reveals distinct intermediates across all systems, allowing identification of the optimal monomer–initiator ratio for cyanoacrylate polymerisation and revealing the stepwise growth of imine-based condensates. Product distributions respond sensitively to the timing and sequence of reagent aerosol release, opening the possibility of programmable control over reaction outcomes and algorithmic optimisation for specific products. Operating in the aerosol phase, this workflow applies to small molecules as well as linear and networked macromolecules regardless of solubility. Its sub-second feedback loop and direct mass spectrometric readout make it a powerful tool for elucidating mechanisms and accelerating molecular discovery.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80262-9",
+    "checked_at": "2026-12-10T10:03:50.081735+00:00"
+  },
+  "10.1038/s41467-026-80312-2": {
+    "text": "Binary Li-rich alloy hosts often fail at high rates and areal capacities, yet their intrinsic limitations remain unclear. Here, using Li 21 Si 5 as a model, we identify a compositional constraint: full lithiation in contact with Li metal locks in a low Si fraction, limiting the density and connectivity of lithiophilic sites and creating a rugged Li migration landscape. To overcome this constraint, we use heteroatom substitution to tune the fraction and arrangement of lithiophilic atoms while retaining Li compatibility. The resulting thermodynamically stable ternary Li 12 Mg 3 Si 4 framework exhibits strengthened Li interfacial affinity and a flattened migration landscape, enabling two-Li cooperative diffusion and 30-fold higher apparent Li diffusivity compared to Li 21 Si 5 . The corresponding three-dimensional Li metal negative electrode sustains symmetric-cell Li plating/stripping for 1400 h at 10 mA cm −2 and 10 mAh cm −2 . A 1.25 Ah pouch cell with a LiNi 0.8 Co 0.1 Mn 0.1 O 2 positive electrode delivers a specific energy of 410 Wh kg −1 at 0.05 C based on total pouch-cell mass and operates for over 200 cycles. Mg-induced LiMg melting converts the nominal liquid-solid-solid Li-Mg-Si reaction into a liquid-solid process, removing diffusion-limited solid-solid conversion and enabling scalable batch production. This work provides an atomic-scale design principle and scalable route to stabilize Li metal negative electrodes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80312-2",
+    "checked_at": "2026-12-10T10:03:50.619459+00:00"
+  },
+  "10.1038/s41467-026-80060-3": {
+    "text": "Recruitment of mRNAs to the nuclear export machinery is a key step for eukaryotic gene expression. Like cellular mRNAs, influenza virus usurps the nuclear export pathway to translocate viral mRNAs from the nucleus to the cytoplasm for translation. Here we show that a key subset of influenza virus mRNAs requires the RNA-binding protein hnRNP H1 for nuclear export. These include mRNAs that encode the matrix proteins (M), neuraminidase (NA), polymerase acidic protein (PA), and hemagglutinin (HA). We find that hnRNP H1 forms a complex with the splicing factor SF3B1 and the mRNA export complex THO to mediate nuclear export of these viral mRNAs. Depletion of hnRNP H1 inhibits docking of a constituent of the THO complex (ALYREF) onto the viral M mRNA. While all viral mRNAs have similar number of putative hnRNP H1 binding sites, these sites are preferentially accessible for binding in mRNAs dependent on hnRNP H1 for nuclear export. Mutations of hnRNP H1 binding sites in the viral M mRNA prevent hnRNP H1 interaction and its export. These findings suggest that hnRNP H1 binding to viral mRNA and SF3B1 leads to recruitment of the THO complex for mRNA nuclear export, a process required for proper viral gene expression.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80060-3",
+    "checked_at": "2026-12-10T10:03:51.114757+00:00"
+  },
+  "10.1038/s41467-026-79868-w": {
+    "text": "The advantage of perovskite photovoltaics lies in its solution processability. Perovskite solutions are typical colloidal systems whose stability has traditionally relied on solvent coordination—a thermodynamic stabilization paradigm. Here, we break this convention by reporting a kinetic mechanism that enables stable perovskite precursor colloids in weakly-coordinating solvents. We discover that introducing a trace amount of polyvinylpyrrolidone (PVP) forms a class of anisotropic colloids through interaction with perovskite precursor ions. Their spatially extended conformation in solution establishes a physical barrier (>100 kJ mol −1 ) that kinetically prevent the perovskite precursor colloids from aggregation and precipitation. This kinetic stabilization overcomes traditional solvent limitations, allowing the use of more volatile or eco-friendly low-coordinating solvents while maintaining excellent storage stability up to months. We validate the industrial viability of this solution stabilization paradigm shift via the pilot-scale fabrication of 900 cm² modules with 23.0% efficiency and robust outdoor stability.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79868-w",
+    "checked_at": "2026-12-10T10:03:51.616166+00:00"
+  },
+  "10.1038/s41467-026-79902-x": {
+    "text": "Giredestrant is an oral selective estrogen receptor degrader under investigation in ER[ + ]/HER2[-] breast cancer. EMPRESS (NCT05659563) was a randomized phase 2 window-of-opportunity trial comparing 15 days of preoperative giredestrant (30 mg) vs tamoxifen (20 mg) in premenopausal women with untreated ER[ + ]/HER2[-] early breast cancer, without ovarian function suppression. Ninety-two patients with centrally assessed baseline Ki67 ≥ 10% were randomized. The primary endpoint was absolute change in centrally assessed Ki67 from baseline to day 15. Secondary endpoints included complete cell cycle arrest (CCCA), estrogen receptor (ER) and progesterone receptor (PgR) modulation, PAM50-like subtype changes, and safety. Giredestrant was associated with a greater absolute Ki67 reduction than tamoxifen ( − 14.5 vs −10.0; p = 0.002), meeting the prespecified primary endpoint. Median relative reduction were −72.0% vs −46.7% (p < 0.001). CCCA rates were 17.5% and 4.5%, respectively ( p = 0.074). ER and PgR expression decreased more with giredestrant (both p < 0.001). Ki67 ≤ 10% was assessed post hoc and exploratorily. Treatment-emergent adverse events occurred in 52.4% and 38.6% of patients, respectively; no serious treatment-emergent adverse events or treatment-related deaths occurred. These findings support further evaluation of giredestrant in this population.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79902-x",
+    "checked_at": "2026-12-10T10:03:52.247651+00:00"
+  },
+  "10.1038/s41467-026-80353-7": {
+    "text": "Subtype-selective targeting of hyperpolarization-activated cyclic nucleotide–gated (HCN1–4) channels is crucial for treating epilepsy, pain, and cardiac arrhythmias, yet existing agents lack isoform specificity. Here, we define the structural, functional, and selectivity mechanisms of RO-832, a first-in-class HCN1-selective modulator. Although apo HCN1 is fourfold symmetric, RO-832 binding breaks symmetry in the homotetramer, creating a single cryptic pore–fenestration pocket that spans the central vestibule and a lateral membrane fenestration. Selectivity arises from Val390 in HCN1, versus Ile in HCN2–4, which does not interact with the ligand, yet controls formation of the binding-competent pocket. Dynamic remodeling of this pocket accounts for the closed-state block of wild-type channels at depolarized potentials. Additionally, RO-832 restores wild-type-like currents in constitutively open epilepsy-associated HCN1 variants through depolarization-favored binding and hyperpolarization-favored unbinding. Together, our findings provide a framework for precision targeting of HCN1 channelopathies and reveal broader principles for selective modulation of conserved multimeric proteins.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80353-7",
+    "checked_at": "2026-12-10T10:03:52.763211+00:00"
+  },
+  "10.1038/s41467-026-80145-z": {
+    "text": "Relaxor ferroelectrics offer a promising compromise for energy-storage applications, yet achieving the ideal combination of large reversible polarization and high breakdown strength remains challenging. Herein, we propose a novel strategy of integrating polar-textured laminate nanodomains and cellular nanodomains containing antipolar clusters within 0.9Bi 0.5 Na 0.5 TiO 3 −0.1BiMg 0.67 Nb 0.33 O 3 ceramics by incorporating CaTiO 3 , thereby inducing antiferroelectric-like behavior distinct from conventional antiferroelectrics. The optimal composition comprises 51.41% tetragonal P 4 bm , 46.32% orthorhombic P 2 1 ma , and 2.27% MgTiO 3 ilmenite (R \\(\\bar{3}\\) ) phases. The laminate nanodomains feature abundant strong polarization vectors (>25 pm) with P 2 1 ma symmetry and locally aligned octahedral tilts, whereas cellular nanodomains exhibit smaller P 2 1 ma polarization vectors (~20 pm), antipolar P 4 bm clusters, and randomly oriented octahedral tilts. Consequently, the ceramic delivers a superb recoverable energy density of 11.20 J cm −3 and an ultrahigh efficiency of 94.5% at 640 kV cm −1 , alongside outstanding stability across temperature (20-200 °C), frequency (1-200 Hz), and cycling (10 5 cycles). This work provides new insights for designing advanced pulsed-power capacitors.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80145-z",
+    "checked_at": "2026-12-10T10:03:53.244461+00:00"
+  },
+  "10.1038/s41467-026-80295-0": {
+    "text": "Ultrasound underpins various applications, ranging from deep imaging to deep brain neuromodulation. While phased array transducers (PATs) are largely used for programmable wavefront control, their complex electronics severely constrain the element density. Acoustic holograms integrated with single-element transducers promise a simple, low-cost alternative, but their modulation profiles are either static or volatile, thereby limiting practical utilities. Here we report a reconfigurable, quasi-nonvolatile ultrasound metalens based on a polymer with programmable crystallization kinetics, exploiting the velocity contrast between crystalline and amorphous states. Holographic binary phase profiles are encoded via laser writing, which can be erased thereafter by recrystallization. Moreover, the persistence of phase patterns can be on-demand tuned from minutes to hours upon tailored crystallization kinetics. In this sense, the quasi-nonvolatile metalens enables comparable functionalities of PATs, such as varifocal ultrasound imaging and dynamic particle manipulations. This work broadens the capability of acoustic metalenses with reconfigurability over long-term control.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80295-0",
+    "checked_at": "2026-12-10T10:03:53.791680+00:00"
+  },
+  "10.1038/s41467-026-79884-w": {
+    "text": "Piezoelectric-magnetostrictive composites-based magnetoelectric (ME) antenna provides a compact route to ultra-low-frequency wireless communication, especially for cross-medium transmission. However, the scalable emission of ME antenna arrays deployment has been limited by the poor reproducibility of large-area composite fabrication. Here, we report a scalable, large-area, and partially automated fabrication strategy for piezoelectric-magnetostrictive composites with controlled interfacial coupling and highly reproducible antenna performance. This process enables composite volume scaling, giving over twofold increase in emitted magnetic field relative to conventional fabrication. Using the fabricated 25-element arrays, we achieve an emission magnetic flux density of 13 pT at 100 m, more than two orders of magnitude higher than previously reported ME antennas operating at similar frequencies, and demonstrate communication over distances up to 1.5 km. In a marine environment, we further demonstrate cross-medium air-sea communication over 23.6 m, at data rates up to 300 bps. These results identify scalable, large-area composite fabrication as a route from laboratory ME antenna prototypes to reproducible arrays for cross-medium communications.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79884-w",
+    "checked_at": "2026-12-10T10:03:54.328776+00:00"
+  },
+  "10.1038/s41467-026-80644-z": {
+    "text": "Recombination plays a key role in driving SARS-CoV-2 adaptation in the recent pandemic phase, contributing to the emergence of dominant variants with global public health importance. Here, we investigate the recombination hotspots of SARS‑CoV‑2 with large‑scale genomics using more than 8.4 million sequences, and identify that the peak recombination breakpoint encompasses 22895-22927 (S:445-455) of the receptor-binding motif (RBM). By dissecting the XFG recombinant, we provide an example of how template switching facilitates the assembly of a viral genome with enhanced survival fitness. In mechanistic studies using structural biology, functional virology, and reverse genetics approaches, we show that XFG acquired immune evasion from one parent (LP.8.1.2 via H445R, N487D) and enhanced infectivity from the other (LF.7 via K444R). These findings highlight the role of recombination in SARS-CoV-2 evolution, immune escape, and infectivity, underscoring the importance of recombination‑aware surveillance in predicting potential clinically important emerging variants.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80644-z",
+    "checked_at": "2026-12-10T10:03:54.833301+00:00"
+  },
+  "10.1038/s41467-026-79911-w": {
+    "text": "The mechanisms that control neuronal order during cortical radial migration remain incompletely understood. Here we report that migrating pyramidal neurons form radial queues within the upper cortical plate of the developing mouse neocortex. Live cell imaging revealed that trailing neurons slow upon approaching leading neurons, thereby preserving their relative positions. Loss of Down syndrome cell adhesion molecule (DSCAM) increases overtaking and causes neuronal accumulation near the cortical plate boundary. Moreover, DSCAM deficiency also reduces intercellular spacing and increases N-cadherin puncta, F-actin signal, and proximal leading process dilation. Dscam mosaic deletion and rescue experiments support a requirement for neuronal DSCAM, with its intracellular domain being dispensable for restoring proper neuronal distribution. UNC5c promotes progression of migrating neurons through the cortical plate, and DSCAM overexpression counteracts this effect. Together these findings support a model in which DSCAM-dependent neuronal spacing attenuates migration and preserves local migratory order during neocortical development.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79911-w",
+    "checked_at": "2026-12-10T10:03:55.507756+00:00"
+  },
+  "10.1038/s41467-026-79937-0": {
+    "text": "RNA polymerase III (Pol III) produces endogenous RNAs with immunostimulatory potential, yet these transcripts rarely activate innate immunity. Although RNA folding and ribonucleoprotein assembly limit their immunogenicity, how additional safeguards operate during transcription remains incompletely understood. Here, we identify a conserved mechanism in vertebrates whereby co-transcriptional N6-methyladenosine (m6A) modification establishes Pol III transcripts as immunological self. METTL3 associates with Pol III transcription factors TFIIIC and TFIIIB, promoting m6A deposition on nascent 7SL, 5S rRNA, 7SK, and vault RNAs. Loss of m6A enhances recognition of these transcripts by RIG-I and activates antiviral signaling, while MDA5 mediates recognition in RIG-I-deficient fish. Viral infection redistributes METTL3 from the nucleus to the cytoplasm, weakening its association with Pol III transcription machinery and reducing m6A deposition, thereby facilitating endogenous RNA recognition. Together, our findings reveal co-transcriptional m6A marking as an additional checkpoint for self–nonself discrimination, linking Pol III transcription to innate immune regulation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79937-0",
+    "checked_at": "2026-12-10T10:03:56.009781+00:00"
+  },
+  "10.1038/s41467-026-80215-2": {
+    "text": "Strains of the cyanobacterium Acaryochloris marina exhibit diverse far-red light-harvesting properties during chlorophyll d -based photosynthesis. Here, we show that differences in light absorption among A. marina strains are recapitulated by isolated Photosystem I (PSI) and reflect variation in multiple low-energy chlorophyll states. Time-resolved fluorescence reveals different combinations of low-energy states among strains, generating a continuum of spectral phenotypes. Cryo-EM structures of PSI at ~1.8 Å resolution suggest low-energy states arising from distinct pigment environments, demonstrating that red-shifted absorption is not governed by a single conserved motif. Phylogenetic analyses show that spectral tuning evolved through modular variation and reassortment of PSI components. These results indicate that distinct pigment configurations can converge on similar low-energy states, extending light harvesting near the energetic limit of oxygenic photosynthesis.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80215-2",
+    "checked_at": "2026-12-10T10:03:56.543846+00:00"
+  },
+  "10.1038/s41467-026-79866-y": {
+    "text": "Age-associated clonal hematopoiesis (CH) mutations may contribute to multiple myeloma (MM), but their roles remain unclear. Using whole-exome sequencing (WES) from 959 MM patients and single-cell RNA-seq from 315 patients, we distinguish tumor microenvironment CH (TME-CH) from myeloma somatic mutations in CH genes (MSM-CH). We identify 84 TME-CH and 224 MSM-CH mutations in 75 and 163 patients, respectively. Overlapping datasets yield 37 TME-CH and 76 MSM-CH samples for single-cell analyses, with 25 mutation-negative controls. TET2 TME-CH mutations are enriched in granulocyte-monocyte progenitors (GMPs) and monocytes, whereas DNMT3A TME-CH mutations span myeloid and lymphoid lineages. DNMT3A and TET2 TME-CH are associated with increased NF-κB, APRIL, and BAFF signaling. Patients with TET2 TME-CH or truncated CREBBP MSM-CH mutations have shorter progression-free survival. Collectively, these findings demonstrate that both TME-CH and MSM-CH are associated with the development and progression of multiple myeloma.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79866-y",
+    "checked_at": "2026-12-10T10:03:57.108798+00:00"
+  },
+  "10.1038/s41467-026-80123-5": {
+    "text": "The isomerization of ligand-protected metal clusters is a fundamentally critical but poorly elucidated process, primarily hindered by synthetic barriers to obtain structurally well-defined isomers with subtle configurational differences. Here, we report a multistep, fully reversible isomerization process in the prototypical cluster [Au 9 (PPh 3 ) 8 ] 3+ (Au 9 ), for which we establish a complete, atomically resolved trajectory. Two metastable intermediates—a propeller-like configuration and a (7 + 2) kernel-type structure—are isolated and crystallographically resolved, bridging the reversible interconversion between the crown- and butterfly-kernel Au 9 isomers. Three elementary dynamic behaviors—kernel stretching, wiggling, and rotation—drive the transformation sequence: crown ↔ (7 + 2) ↔ propeller ↔ butterfly. DFT calculations rationalize the relative stability hierarchy and stepwise pathway. Configuration-dependent catalytic performance in methanol photo-oxidation and distinct reactivity toward metal precursors quantitatively demonstrate that atomic configuration governs catalytic properties and validate Au 9 as an atomically precise seed for synthesizing larger clusters. Our findings provide a complete atomic-level roadmap for multistep reversible isomerization in gold clusters.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80123-5",
+    "checked_at": "2026-12-10T10:03:57.582520+00:00"
+  },
+  "10.1038/s41467-026-80105-7": {
+    "text": "Cells encountering stresses often become vacuolated, but the role of these vacuoles in cell death remains unclear. In this study, we find that resveratrol (RSV), a natural polyphenol triggers formation of lysosomal vacuoles. Through a CRISPR-Cas9 knockout (KO) library screening, we identify that Tweety Homolog 3 (TTYH3), a lysosomal-resident protein, is essential for RSV-induced lysosomal vacuolation and the residues Y373, H370 and R367 of TTYH3 are crucial for its lysosomal localization. Lysosomal enlargement by TTYH3 overexpression is reversed by removal of lysosomal ammonium, which dissipates its pH gradient. While genetic inhibition of TTYH3 significantly increases the apoptotic cell death upon high dose of RSV, TTYH3 re-expression rescues the loss of cell survival, which is highly correlated with lysosomal vacuolation capacity. Hence, lysosomal TTYH3 as a critical regulator of lysosomal volume acts as the cell’s “reservoir” to maintain cytosolic homeostasis. Targeting such mechanism may be a useful strategy to curtail the survival stress in specific pathophysiological conditions.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80105-7",
+    "checked_at": "2026-12-10T10:03:58.059280+00:00"
+  },
+  "10.1038/s41467-026-80769-1": {
+    "text": "Multi-phase eutectic alloys face a strength–ductility trade-off inherent to conventional sharp interfaces. Here we overcome this by engineering graded interfaces in eutectic complex concentrated alloys (ECCAs), identified via a dual-stage generative machine learning framework. A variational autoencoder explores vast compositional spaces to propose candidates, which a neural network screens for predicted compositional segregation behavior. Applying this to a model Cr-based system yields an ECCA that, after targeted thermomechanical processing, develops architected graded interfaces enabling simultaneous strengthening and ductilization. The material achieves an exceptional room-temperature strength–ductility synergy, exceeding all reported Cr-based alloys. This dual-stage framework thus provides a composition-to-microstructure design pathway for multi-phase alloys, proving that generative exploration with segregation-aware screening can deliver compositions primed for interfacial engineering.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80769-1",
+    "checked_at": "2026-12-10T10:03:58.595522+00:00"
+  },
+  "10.1038/s41467-026-79469-7": {
+    "text": "Epigenetic alterations co-evolve with genetic mutations to drive carcinogenesis and treatment response. Resolving genome-epigenome coevolution requires accurate multi-omic single-cell measurement. Here we develop a new technology called “double ATAC” (dATAC) for high-throughput, high-quality, concurrent whole genome sequencing and chromatin accessibility profiling of individual somatic cells. dATAC is a “one pot” method that uses two rounds of tagmentation to sequentially label open chromatin regions and then the whole genome, and produces data of the same quality as current leading single-omic methods. Using colorectal cancer as a model system, we apply dATAC to reveal convergent reorganisation of the epigenome across expanding drug-resistant clones during 5-FU chemotherapy exposure, remarkable stoichiometry of chromatin accessibility at somatic copy number alterations, and the clonal expansion of copy-number altered T cells in the stroma of metastatic disease. dATAC is a robust single-cell technology to accurately profile genome-epigenome coevolution across tissues, diseases and species.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79469-7",
+    "checked_at": "2026-12-10T10:03:59.112577+00:00"
+  },
+  "10.1038/s41467-026-80100-y": {
+    "text": "Diatomic catalysts exhibit promising activity for the acidic oxygen reduction reaction through a dissociation pathway. However, the synthesis inevitably co-generates single atoms, which trigger the Fenton reaction that produces reactive radicals and compromises durability. Here we show that depositing FeO x clusters near FeCo diatomic sites and Fe/Co single atoms dually inhibits radical generation: suppressing H 2 O 2 production and restraining Fenton activity of Fe/Co single atoms. Our method prevents radical formation at its origin, endowing the catalyst with high stability: a 11 mV loss in half-wave potential ( E 1/2 ) after 50,000 cycles in half-cell tests and 83% power retention in membrane electrode assemblies after 30,000 voltage cycles. FeO x clusters also weaken oxygen adsorption on FeCo diatomic sites, thereby enhancing intrinsic oxygen reduction activity, achieving an E 1/2 of 0.835 V and a peak power density of 1.13 W cm −2 under H 2 -O 2 at 2 bar, surpassing the FeCo benchmark ( E 1/2 = 0.796 V, 0.76 W cm −2 ). This work shifts the stabilization strategy from radical scavenging to dual-inhibition of radical generation while simultaneously enhancing activity for practical fuel cells.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80100-y",
+    "checked_at": "2026-12-10T10:03:59.571870+00:00"
+  },
+  "10.1038/s41467-026-79848-0": {
+    "text": "More than two million deaths annually are attributed to liver-related conditions, making primary human hepatocytes (PHH) an invaluable in vitro model for studying liver pathophysiology and the molecular mechanisms underlying hepatic diseases. However, because PHH do not proliferate in culture, CRISPR gene editing has been highly inefficient. Here, we report lipofection- and lentivirus-mediated protocols for CRISPR-Cas9 delivery in mouse-passaged primary human hepatocytes (mpPHH), a system that enables PHH expansion in liver-humanized mice. We achieve robust gene editing efficiencies exceeding 90% in mpPHH while maintaining cell viability. We demonstrate the utility of these protocols by disrupting CYP3A4 to impair xenobiotic metabolism and by showing that edited mpPHH efficiently engraft and expand in mice, generating liver-humanized animals. We establish the feasibility of arrayed CRISPR screening in mpPHH using an 85-gene screen to identify host factors influencing hepatitis B virus (HBV) infection, and validate key findings in humanized mice by targeting the HBV entry receptor SLC10A1 (NTCP), which reduced viral infection in vivo. Our methodology enables scalable genetic manipulation of mpPHH, opening new avenues for HBV research and liver disease modeling.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79848-0",
+    "checked_at": "2026-12-10T10:04:00.252521+00:00"
+  },
+  "10.1038/s41467-026-80012-x": {
+    "text": "Angular multiplexing, which uses the incidence angle of light as an independent information channel, is an effective approach for expanding the capacity of optical systems. Metasurfaces offer a compact platform for this purpose, but they suffer from poor angular selectivity (typically >10°, or 175 mrad) and are limited to only a few channels. Here we show that a cascaded bilayer metasurface enables milliradian-resolved angular multiplexing. Our design achieves a theoretical angular step of 0.57 mrad for two channels and an experimentally validated interval of 1.8 mrad for up to eight channels, a > 100-fold enhancement over existing technologies that approaches the divergence of a typical laser beam (1–2 mrad). We further encode 121 distinct holographic images at an adjacent interval of 12 mrad, an order of magnitude more channels than the previous state of the art, within a solid angle of ~0.014 sr, or 0.23% of the forward hemisphere. This work establishes a new benchmark for angular multiplexing, with potential applications in high-capacity holography and optical encryption.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80012-x",
+    "checked_at": "2026-12-10T10:04:00.716699+00:00"
+  },
+  "10.1038/s41467-026-80110-w": {
+    "text": "Integrative mobilizable elements (IMEs) are mobile genetic elements that reside stably integrated into chromosomes and rely on helper conjugative elements for horizontal transfer. Here, we identify and characterize a widespread group of IMEs, named Pseudomonadota Integrative Mobilizable Elements (PIMEs), which are distributed exclusively in the Pseudomonadota phylum. Genomic analyses reveal ∼3,000 putative PIMEs, which cluster into distinct subgroups based on their distinctive genomic organizations and similarity of their mobility components. Characterized PIMEs depend on helper conjugative plasmids of the incompatibility group P (IncP) and, upon induction, PIMEs excise, replicate and mobilize intra- and inter-species. Remarkably, the representative PIME and its helper conjugative plasmid engage in cross-complementation, revealing an unrecognized level of functional interplay between hijacker and helper element. We also demonstrate that PIMEs act as reservoirs of known and novel prokaryotic immune systems. Overall, our findings uncover an overlooked and disseminated group of IMEs, which likely plays an important role in bacterial ecology and evolution.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80110-w",
+    "checked_at": "2026-12-10T10:04:01.242602+00:00"
+  },
+  "10.1038/s41467-026-79827-5": {
+    "text": "Visualizing microscale airflow remains challenging because the associated shear stresses are too weak to deform most solids and liquids. Here we report a liquid crystal (LC)-based sensing platform that overcomes this limitation by coupling homeotropic interfacial anchoring with micropillar confinement. The homeotropic interface converts millipascal-level shear into a reversible interfacial anchoring tilt, and the micropillar array partitions the LC into a 2D lattice of microdomains that act as intrinsic optical sensing units. In static air, each micropillar generates a symmetric defect ring. Airflow distorts these rings into asymmetric structures and directional point defects whose orientation and geometry encode both airflow direction and magnitude. This pixelated architecture allows real-time visualization of airflow over centimeter-scale areas without tracer particles, embedded sensors, or surface deformation. Machine learning analysis further enhances the robustness and throughput of airflow-state classification. Overall, these results establish a simple, label-free, and highly sensitive approach for mapping weak airflow fields, opening avenues for LC-based sensing in microfluidics, diagnostics, and environmental monitoring.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79827-5",
+    "checked_at": "2026-12-10T10:04:01.729905+00:00"
+  },
+  "10.1038/s41467-026-79905-8": {
+    "text": "Chalcogen bonding (ChB) is emerging as a powerful noncovalent interaction due to its σ-hole effect. The positive charge on the pole of the chalcogen atom can be utilized in supramolecular chemistry, anion sensing, and organocatalysis. However, its various applications are limited due to the weak bonding strength and the challenge of creating macroscopic effects. Here, we develop push-pull type photoredox-switchable chalcogen bonding-dyes (ChB-dyes) incorporating oxygen, sulfur, or selenium atoms. These ChB-dyes can spatiotemporally modulate ChB strength through photoinduced redox reactions with iodine species (I − or I 3 − ). The mechanism of photoredox-switchable ChB is thoroughly investigated through spectroscopic and electrochemical methods. Among the ChB-dyes, the selenium-based ChB-dye shows the strongest on/off ChB property with brownish iodine species. Using this dye, we successfully develop photovoltachromic cells with a high contrast of 48% in the visible range (380–780 nm), without requiring a conventional electrochromic layer. This demonstrates their potential as smart solar windows and opens avenues for the application of ChB in materials science.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79905-8",
+    "checked_at": "2026-12-10T10:04:02.255638+00:00"
+  },
+  "10.1038/s41467-026-80077-8": {
+    "text": "Acute myeloid leukemia (AML) remains challenging to cure, largely because leukemia stem cells (LSCs) resist conventional treatment and continuously replenish the malignant blast population. Eradicating LSCs is therefore essential for achieving durable remission, but no therapy currently does so without harming normal blood formation. Here we show that the lysosomal protein LAPTM4B is specifically required for maintaining LSC stemness, whereas its deletion leaves normal hematopoiesis intact. Mechanistically, LAPTM4B sustains arginine uptake—a critical nutrient for LSCs—by stabilizing the SLC7A1 transporter; it achieves this by blocking UBE2L3-mediated ubiquitination and subsequent proteasomal degradation of SLC7A1. Using structure-based virtual screening, we identify a small molecule, AG-5010, that triggers lysosomal degradation of LAPTM4B and selectively eliminates primary human LSCs without affecting normal blood progenitors. These findings reveal LAPTM4B as a key regulator of LSC function and a promising, selectively targetable vulnerability in AML, providing a rationale for developing LSC-directed therapies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80077-8",
+    "checked_at": "2026-12-10T10:04:02.927550+00:00"
+  },
+  "10.1038/s41467-026-79983-8": {
+    "text": "P -Chiral phosphonates constitute a class of highly valuable structural motifs in bioactive molecules. However, efficient synthetic methodologies for their construction via catalytic C-P bond formation remain limited. Herein, we report a copper(I)-catalyzed allylation of phosphoramidite with a broad range of allyl bromides in THF, which affords P -chiral phosphonamidates with high to excellent linear/branched selectivity and diastereoselectivity. Mechanistic investigations demonstrate that residual H₂O in THF is indispensable for product generation. Furthermore, two intermediates—identified as a chiral phosphonium ion and its hydrate—have been detected by both high-resolution mass spectrometry (HRMS) and 31 P NMR spectroscopy. Based on these experimental results and relevant literature precedents, a reaction mechanism is proposed herein, which involves the oxidative addition of copper(I)-phosphoramidite complexes to allyl bromides, the reductive elimination of the resulting copper(III) intermediates, the hydration of the generated phosphonium species, and their subsequent collapse to the product. Both the chiral phosphonium ion and its hydrate act as pivotal intermediates in this process. Finally, one representative phosphonamidate was successfully converted into various P -chiral phosphonates through straightforward transformations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79983-8",
+    "checked_at": "2026-12-10T10:04:03.422387+00:00"
+  },
+  "10.1038/s41467-026-80227-y": {
+    "text": "Lactylation is a newly identified post-translational modification (PTM) that regulates various biological processes, and as lactate could be abundant in tumors, it is important to investigate how it regulates the anti-tumor function of T cells. Here, we identify PD-1 as a functional lactylation substrate and reveal a metabolic mechanism linking lactate to immune evasion. Mechanistically, AARS1 catalyzes PD-1 lactylation at K131, which promotes recruitment of the deubiquitinase USP38, suppressing PD-1 ubiquitination and stabilizing PD-1 protein in T cells. T cell-specific deletion of Usp38 reduces PD-1 abundance, alleviates CD8⁺ T-cell exhaustion, enhances effector cytokine production, and suppresses tumor growth in mouse models. Furthermore, pharmacological inhibition of LDHA or AARS1, as well as selective blockade of PD-1 K131 lactylation using a cell-penetrating peptide, potentiates the therapeutic efficacy of CTLA-4 blockade. Collectively, our study establishes a direct link between tumor metabolic reprogramming, protein lactylation, and immune checkpoint regulation, and identifies PD-1 K131 lactylation as a targetable vulnerability for enhancing cancer immunotherapy.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80227-y",
+    "checked_at": "2026-12-10T10:04:03.941500+00:00"
+  },
+  "10.1038/s41467-026-79777-y": {
+    "text": "Classical antidepressants act on human monoamine transporters (SERT, NET, and DAT), inhibiting neurotransmitter reuptake and thereby prolonging monoaminergic signaling. The molecular mechanisms underlying the actions of diverse antidepressants remain incompletely understood. Here, we present multiple cryo-EM structures of human monoamine transporters in complex with three clinically relevant inhibitors: desvenlafaxine, ansofaxine, and lumateperone. Desvenlafaxine occupies the central S1 site of the outward-facing SERT, exhibiting a binding mode distinct from that in the bacterial LeuBAT and defining key residues for its SERT preference. By contrast, ansofaxine and lumateperone stabilize the inward-facing conformation, revealing an uncharacterized S4 sub-pocket adjacent to the S1 site. Ansofaxine-bound structures show transporter-specific binding poses in SERT, NET, and DAT. Lumateperone engages both S1 and S4 in SERT, whereas volume difference in S1 pocket determines its strong SERT preference. Together, these findings provide mechanistic insights into antidepressant actions and establish a framework for the precise design of next-generation antidepressants.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79777-y",
+    "checked_at": "2026-12-10T10:04:14.781708+00:00"
+  },
+  "10.1038/s41467-026-80268-3": {
+    "text": "Chemical mechanical polishing faces the inherent challenge of increasing the material removal rate while maintaining a low surface roughness. In this work, we report a slurry containing a dual-functional CeO 2 abrasive for photochemical-co-mechanical polishing of Si wafers. It achieves a material removal rate of 585.8 ± 7.8 nm/min while maintaining a minimum root-mean-square roughness of 0.043 nm and a peak-to-valley value of 0.173 nm, approaching the monatomic step height of Si(100) ( ~ 0.136 nm). The CeO 2 abrasive acts as both a semiconductor photocatalyst and a mechanical abrasive. Under ultraviolet illumination, it promotes a long-lived superoxide-radical-dominated oxidation pathway, thereby accelerating Si oxidation. Meanwhile, Ce 3+ sites facilitate interfacial Ce–O–Si bond formation, strengthening abrasive–surface coupling and promoting the mechanical removal of the oxidized Si layer. This study establishes a photocatalysis-assisted polishing strategy by elucidating the coupling between photoinduced surface oxidation and mechanical removal.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80268-3",
+    "checked_at": "2026-12-10T10:04:15.274715+00:00"
+  },
+  "10.1038/s43247-026-04112-8": {
+    "text": "Tropical cities are becoming increasingly hotter as regional climate change and rapid urbanization intensify surface warming through mutual interactions among form, function, fabric and flow, threatening public health, human comfort and reliable energy use. Because space for large-scale cooling interventions is limited, rooftops offer an immediate opportunity to reduce urban heat while improving building performance. Here we show that climatic roofs, which combine reflective materials, vegetation, solar panels and hybrid rooftop designs, transform buildings into climate-responsive infrastructure that cools cities and strengthens energy resilience. Across 14 urban cooling strategies evaluated in Kolkata, hybrid climatic roofs achieve up to 8.4 °C lower surface temperatures, 4.5 °C lower ambient temperatures and 74% lower cooling energy demand. Extending the analysis to Mombasa, Singapore, Rio de Janeiro, Miami and Darwin reveals similar climatic and energy benefits despite substantial differences in climate and urban form. These findings advance the physical understanding of rooftop atmosphere interactions and establish climatic roofs as a scalable framework for urban cooling and heat adaptation in rapidly warming tropical cities.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04112-8",
+    "checked_at": "2026-12-10T10:07:05.154615+00:00"
+  },
+  "10.1038/s43247-026-04299-w": {
+    "text": "Machine learning supports groundwater contamination mapping, groundwater-level forecasting and management decisions, but skill is interpretable only when validation and comparators match deployment. Here we show this gap in 532 scientific papers applying machine learning to groundwater targets. Spatial holdout is reported in only 6/68 (8.8%) studies using predictors available or mappable at unsampled locations, and last-observation persistence in only 2/91 (2.2%) local autoregressive or explicit multi-horizon groundwater-level studies. In paired re-analyses of open datasets, performance falls under spatial holdout for all six water-quality targets, while persistence recovers 90.5% to 95.9% of fitted-model skill across three groundwater-level datasets on identical folds. A further 96/267 (36.0%) water-quality studies predict indices from their component measurements; two open datasets show near-exact reconstruction. These gaps can overstate model reliability when predictions inform exposure screening and drought warning. Studies should state deployment conditions, match validation to them and report model skill alongside the comparator and resulting increment.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04299-w",
+    "checked_at": "2026-12-10T10:07:05.580437+00:00"
+  },
+  "10.1038/s43247-026-04224-1": {
+    "text": "Assisted migration is increasingly considered as an option for adapting forest ecosystems to climate change. If species projected to become unsuitable are replaced with climatically suitable alternatives and large-scale reforestation is undertaken, Europe would require more than 130 billion seedlings by the end of the century under a mild climate-change scenario and at least 178.2 billion under a more pessimistic one. The use of natural regeneration could reduce pressure on seedling production by approximately 33–37%, depending on the climate scenario and reforestation strategy. Reforestation strategies that prioritize broadleaf species would require 3–4% more seedlings compared with a conifer-preferred strategy. However, under a broadleaf-preferred approach, a substantially larger share of seedlings could be produced domestically, using species already present and provenances sourced within national borders, than under a conifer-preferred strategy. If implemented, assisted migration would depend on substantial cross-border movement of forest reproductive material within Europe, making facilitated transnational transfer essential for operational viability.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04224-1",
+    "checked_at": "2026-12-10T10:07:06.312611+00:00"
+  },
+  "10.1038/s44221-026-00766-y": {
+    "text": "Intermittent water supply systems can lead to water contamination, disease risk, and the disruption of lives and livelihoods of more than one billion people across the globe. Detailed information about when water will be available could have important implications for the health of people who rely on these intermittent systems.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s44221-026-00766-y",
+    "checked_at": "2026-12-10T10:07:15.390230+00:00"
   }
 }
