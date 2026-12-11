@@ -11751,5 +11751,306 @@
     "kind": "publisher_summary",
     "url": "https://www.nature.com/articles/s44221-026-00766-y",
     "checked_at": "2026-12-10T10:07:15.390230+00:00"
+  },
+  "10.1038/d41586-026-03758-w": {
+    "text": "As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03758-w",
+    "checked_at": "2026-12-11T11:07:59.556107+00:00"
+  },
+  "10.1038/d41586-026-04041-8": {
+    "text": "A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04041-8",
+    "checked_at": "2026-12-11T11:08:00.232702+00:00"
+  },
+  "10.1038/d41586-026-04030-x": {
+    "text": "Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04030-x",
+    "checked_at": "2026-12-11T11:08:00.836074+00:00"
+  },
+  "10.1038/d41586-026-04063-2": {
+    "text": "At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04063-2",
+    "checked_at": "2026-12-11T11:08:03.637832+00:00"
+  },
+  "10.1038/d41586-026-03850-1": {
+    "text": "Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03850-1",
+    "checked_at": "2026-12-11T11:08:04.078978+00:00"
+  },
+  "10.1038/d41586-026-03991-3": {
+    "text": "Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03991-3",
+    "checked_at": "2026-12-11T11:08:06.062195+00:00"
+  },
+  "10.1038/d41586-026-04034-7": {
+    "text": "Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04034-7",
+    "checked_at": "2026-12-11T11:08:09.895671+00:00"
+  },
+  "10.1038/d41586-026-03855-w": {
+    "text": "Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03855-w",
+    "checked_at": "2026-12-11T11:08:10.339190+00:00"
+  },
+  "10.1038/d41586-026-04042-7": {
+    "text": "The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04042-7",
+    "checked_at": "2026-12-11T11:08:10.778856+00:00"
+  },
+  "10.1038/d41586-026-04049-0": {
+    "text": "Measuring the technology’s water footprint is no mean feat. Plus, a rescued report card reveals climate chaos in the Arctic and the researcher who solved a naked-mole-rat mystery.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04049-0",
+    "checked_at": "2026-12-11T11:08:22.358287+00:00"
+  },
+  "10.1038/s41558-026-02827-2": {
+    "text": "Emissions scenarios are published without probabilities, but the people who use them to make decisions often implicitly assign likelihoods to them regardless. Statistical methods are available that provide such probabilistic assessments, and the IPCC’s scenarios should be routinely paired with them.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41558-026-02827-2",
+    "checked_at": "2026-12-11T11:09:14.483375+00:00"
+  },
+  "10.1038/s41558-026-02811-w": {
+    "text": "Cash rebates can improve public acceptance of carbon pricing but reduce revenues for green investment. Here we test rebate lotteries by examining consumption and carbon emission choices under guaranteed and probabilistic cash rebates in an online incentivized experiment ( N = 2,111). Although guaranteed rebates reduced purchases more than the 10%, 25% and 50% rebate lotteries, the 50% lottery preserves much of the guaranteed rebate’s behavioural effect and reduces expected rebate expenditure by 53.4%.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41558-026-02811-w",
+    "checked_at": "2026-12-11T11:09:43.146411+00:00"
+  },
+  "10.1038/s41467-026-78663-x": {
+    "text": "Cortical dysfunction is increasingly recognized as a major contributor to non-motor symptoms of Parkinson’s disease (PD) and related synucleinopathies. Although preclinical PD models show functional alterations in cortical circuits, the underlying molecular mechanisms remain unclear. Here, we present results from a multi-omics study of tissue-level changes in the cortex of rats and mice treated with alpha-synuclein (aSyn) seeds. Our data reveal significant phosphoproteomic changes, but not global proteomic or lipidomic changes, in rat sensorimotor cortex 3 months after intrastriatal injection of aSyn preformed fibrils (PFFs). Gene ontology analysis highlights pathways related to synaptic transmission and cytoskeletal organization. Similar phosphoproteomic perturbations are evident in the sensorimotor cortex of mice injected intrastriatally or intracortically with aSyn PFFs. Functional analyses demonstrate increased neuronal firing rates and enhanced spike-spike coherence, indicating cortical circuit dysfunction. Bioinformatics analysis implicates several kinases, including casein kinase 2 and protein kinase A. Enrichment of MAPK (ERK) phosphosites associated with ERK activation indicates engagement of the ERK signaling cascade, further supported by our identification of pERK1/2-positive granulovacuolar body-like structures in aggregate-bearing neurons. Collectively, these findings highlight phosphorylation-mediated signaling pathways as important components of the cortical response to aSyn pathology spread.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-78663-x",
+    "checked_at": "2026-12-11T11:09:44.969414+00:00"
+  },
+  "10.1038/s41467-026-80286-1": {
+    "text": "Advances in targeted protein degradation have driven the development of proteolysis-targeting chimera (PROTAC) prodrugs to improve tissue selectivity. However, the potential biological consequences of PROTAC molecules that are released from dying cells following treatment with conventional PROTACs, or their prodrugs remain largely unexplored. Herein, we demonstrate that the released PROTAC molecules can diffuse into neighboring healthy cells, eliciting a “bystander effect”, analogous to that known for antibody-drug conjugates (ADCs), leading to off-tissue toxicity. To address potential safety concerns, we develop a class of PROTACs termed fully life cycle-regulated PROTACs (FLCR-PROTACs), which are precisely regulated by dual stimuli before and after tumor cells death, enabling control over their entire pharmacological life cycle—from activation, targeted action to cleavage deactivation—thereby achieving spatiotemporal precision in therapeutic action. The target compound P4-1, a VHL-recruiting BRD4 degrader incorporating a nitroreductase (NTR)-responsive moiety and a cathepsin B (CTB)-cleavable dipeptide sequence, is identified as a highly potent FLCR-PROTAC, exhibiting high tumor selectivity and minimal off-tissue toxicity. This work provides a potential approach for developing safer and more precisely controlled PROTACs.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80286-1",
+    "checked_at": "2026-12-11T11:09:45.596205+00:00"
+  },
+  "10.1038/s41467-026-80373-3": {
+    "text": "The high prevalence of Human T-cell lymphotropic virus type-1 subtype-C (HTLV-1c) infection and HTLV-1-associated pulmonary disease (HAPD) in Central Australia, coupled with poorer overall health and early mortality for people living with HTLV-1c, prompted an investigation surrounding the immunological response and factors contributing to these outcomes. To date, studies on the adaptive immune response to HTLV-1 have focused on subtype-A and associated diseases adult T-cell leukemia (ATL) and HTLV-1-associated myelopathy (HAM). We characterised HTLV-1c-specific T-cell responses that may correlate with protection against HAPD. We identified high TIM-3 expression on T-cells as a promising therapeutic opportunity to prevent pulmonary disease progression in this lifelong and under-recognised infection. Strikingly, we found chronic T-cell activation was prominent in HTLV-1c infection and HAPD, and displayed hallmarks of exhaustion, likely contributing to early all-cause mortality experienced by people living with HTLV-1c in Central Australia.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80373-3",
+    "checked_at": "2026-12-11T11:09:46.235082+00:00"
+  },
+  "10.1038/s41467-026-79976-7": {
+    "text": "Cell fate conversions (CFC) rely on pioneer transcription factors (TF) that remodel cellular identity, yet how resident somatic TFs are repurposed during these processes remains poorly understood. Here, we identify the paralogous TFs Bcl11a and Bcl11b as antagonistic regulators of pluripotent reprogramming, neuronal transdifferentiation and oncogenic transformation in vitro. Bcl11a and Bcl11b segregate into cellular intermediates that are respectively permissive or refractory to CFC. Functional perturbation demonstrates that Bcl11a promotes, whereas Bcl11b restricts, progression through cell fate transitions. Bcl11a facilitates efficient exit from intermediate states by promoting loss of fibroblast identity, limiting senescence, supporting epithelial transition during reprogramming and enabling late neuronal program activation during transdifferentiation. Mechanistically, we show that, unlike Bcl11b, Bcl11a is extensively repurposed by Oct4 during reprogramming. Oct4 redistributes Bcl11a away from fibroblast enhancers and transiently recruits it to regulatory elements controlling the expression of ubiquitin ligase Pja1, thereby restraining Smad signalling, promoting mesenchymal-to-epithelial transition and preventing senescence. Together, our findings reveal that closely related somatic TFs are differentially co-opted by pioneer TFs to acquire opposing functions during CFC, establishing TF versatility as a general mechanism regulating cellular plasticity.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79976-7",
+    "checked_at": "2026-12-11T11:09:46.699027+00:00"
+  },
+  "10.1038/s41467-026-80269-2": {
+    "text": "Carbon-based feedstocks, including coal, oil, and natural gas, are essential raw materials for the chemical industry. This makes the transition away from fossil resources challenging compared to energy and transportation sectors. Renewable methanol has emerged as a promising liquid C1 platform that could provide a drop-in route to synthesis gas (syngas), a central intermediate in large-scale chemical production. However, homogeneous methanol-to-syngas reforming is typically performed in closed batch reactors, where accumulation of gaseous products rapidly suppresses catalytic turnover. Herein, we report a continuous flow system for homogeneous methanol-to-syngas reforming using Ru-MACHO-based catalysts that overcomes these limitations through continuous separation of gaseous products from the catalytic phase. Systematic optimisation using a Design-of-Experiments strategy identifies the key operational parameters governing productivity, while ligand design improves catalyst stability under flow conditions. The resulting system enables sustained syngas generation over extended operation and delivers substantially enhanced catalytic performance relative to batch operation. These findings demonstrate how combining a continuous-flow reactor with molecular catalyst design can unlock new operating regimes for equilibrium-limited homogeneous catalytic transformations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80269-2",
+    "checked_at": "2026-12-11T11:09:47.257508+00:00"
+  },
+  "10.1038/s41467-026-79684-2": {
+    "text": "Genetic studies on idiopathic nephrotic syndrome (INS) have predominantly focused on Europeans with drug-resistant response without addressing the genetic predisposition to complications. We study 2004 INS cases and 54,119 controls by performing exome-based multi-tier clinical genetic testing, and polygenic risk scores (PRS) calculations for thromboembolic and cardiovascular complications. Analysis for focal segmental glomerulosclerosis genes provides a diagnostic rate of 13.0%, 5.3% have high-risk APOL1 genotypes. Mendelian variant burden is higher in non-African ancestries, and COL4A3-5 variants are predominant, especially in adults. High-risk APOL1 genotypes are linked to steroid resistance but also to progression to kidney failure in steroid-sensitive cases. PRS analyses show potential for improving risk prediction for venous thromboembolism and coronary artery disease. Overall, potentially meaningful genetic findings are identified in 28.1% of cases. This study describes a roadmap for individual-level genetic-driven precision medicine approaches and highlights the need for efforts in generating sequencing data for African nephrotic individuals.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79684-2",
+    "checked_at": "2026-12-11T11:09:48.198523+00:00"
+  },
+  "10.1038/s41467-026-80142-2": {
+    "text": "How the morphological dynamics of the endoplasmic reticulum (ER) are linked to its functions is unclear. Atlastins (ATLs), a class of GTPases, mediate ER fusion, and human mutations in ATL1 cause hereditary spastic paraplegia (HSP). Here, we show that ATL2-knockout mice are embryonic lethal with compromised development, particularly of the cerebellum. ATL2 is dominantly expressed in neuroglia, though ATL1 is abundant in the brain. Lack of ATL2 disorganizes the positioning of Bergmann glia, which in turn interferes with granule cell migration. These cells have significant shrinkage in the intracellular membrane area, which is associated with decreased phosphatidylcholine and cholesterol synthesis. When tested in calyx-type synapses in ATL-deleted mice, a reduced membrane reservoir, represented by fewer presynaptic vesicles, leads to defective synaptic function and hearing impairment. Collectively, these findings suggest that ER-shaping activity by ATL is essential for sustained lipid synthesis, and boosted lipid uptake is potentially beneficial for HSP patients.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80142-2",
+    "checked_at": "2026-12-11T11:09:48.717162+00:00"
+  },
+  "10.1038/s41467-026-80287-0": {
+    "text": "Circulating proteins are common targets for occupancy-based inhibitors, but blocking approaches can be limited by insufficient occupancy and/or incomplete pharmacology from single-site binding. Extracellular targeted protein degradation approaches, such as lysosomal targeting chimeras (LYTACs), address these limitations through an event-driven mechanism that selectively and irreversibly eliminates disease drivers. First-generation LYTACs show limited durability because the therapeutic is degraded with its target. Here we describe cataLYTAC™ degraders, which overcome this by combining stabilized asialoglycoprotein receptor (ASGPR) ligands, pH-sensitive target binding, and recycling via the neonatal Fc receptor (FcRn). CataLYTAC degraders eliminate superstoichiometric levels of IgE in vitro and drive deep, sustained clearance of human IgE and C2 in mice. In non-human primates, a ligelizumab-based cataLYTAC degrader clears >98% of endogenous IgE for two weeks, outperforming omalizumab (Xolair®) in free IgE elimination, duration, and functional effect. CataLYTAC degraders represent a differentiated therapeutic modality for diseases driven by circulating factors.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80287-0",
+    "checked_at": "2026-12-11T11:09:49.183835+00:00"
+  },
+  "10.1038/s41467-026-79762-5": {
+    "text": "Hepatic ischemia-reperfusion injury contributes to early graft dysfunction after liver transplantation. Here, we investigate the role of SERPINE2 in this process. In 50 liver-transplant recipients, lower pre-transplant graft SERPINE2 expression is associated with greater early hepatocellular injury and more frequent early allograft dysfunction. Single-cell and tissue analyses support predominant hepatocellular SERPINE2 expression and reduced abundance after ischemia-reperfusion. In male mice, hepatocyte-specific Serpine2 deletion aggravates liver injury and inflammation, whereas AAV8-mediated hepatic SERPINE2 overexpression attenuates these phenotypes. Mechanistically, SERPINE2 promotes E2F1 nuclear accumulation and E2F1-dependent TRIM28 transcription. TRIM28 associates with NRF2, and increased TRIM28 expression is accompanied by greater NRF2 SUMOylation, reduced K48-linked ubiquitination and increased NRF2 stability. TRIM28 reconstitution alleviates injury in Serpine2-deficient mice. In the SERPINE2-overexpression and TRIM28-reconstitution settings, pharmacological NRF2 inhibition reduces antioxidant effectors and is associated with greater injury. These findings support a SERPINE2-E2F1-TRIM28 pathway that contributes to NRF2 proteostasis during hepatic ischemia-reperfusion.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79762-5",
+    "checked_at": "2026-12-11T11:09:49.623530+00:00"
+  },
+  "10.1038/s41467-026-80018-5": {
+    "text": "Azeotropic separations are difficult since they are not amenable to conventional distillation processes as exemplified by methanol, MeOH, and toluene, PhMe, commodity chemicals which form a 0.728:0.272 weight ratio azeotrope (boiling point 337.02 K). Flexible coordination networks, CNs, that undergo guest-induced “switching” from closed to open pore structures are of growing interest for their separations performance, but their open pore structures often suffer from coadsorption. Herein, we report the profoundly different sorption behavior of the flexible CNs [Cu(SiF 6 )(L) 2 ] n (L = 1,4-bis(1-imidazolyl)benzene), SIFSIX-23-Cu, and its methylated variant, SIFSIX-23-Cu Me (L Me =2,5-bis(1-imidazolyl)toluene). Whereas SIFSIX-23-Cu exhibits guest-induced switching for MeOH and PhMe with poor selectivity, SIFSIX-23-Cu Me only switches for MeOH and sieves PhMe with calculated MeOH/PhMe selectivity >1000. Subsequent multi-component sorption measurements reveal that high-purity MeOH ( > 99.8%) and PhMe ( > 99.5%) are obtained from the azeotrope in a single adsorption/desorption cycle. Insight into the cooperative pore-opening/sieving mechanism of SIFSIX-23-Cu Me is afforded by in situ structural and modeling studies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80018-5",
+    "checked_at": "2026-12-11T11:09:50.176102+00:00"
+  },
+  "10.1038/s41467-026-80089-4": {
+    "text": "DNA has emerged as a promising medium for information storage due to its ultrahigh density and longevity, yet current platforms typically trade molecular accessibility for protection. Protective solid-state systems hinder repeated access, while fluidic systems suffer from low density and instability. This limitation is particularly problematic for archives that remain dormant for long periods but require intermittent retrieval, correction, or updating. Here, we develop a reconfigurable DNA memory architecture driven by programmable liquid-liquid phase separation (LLPS). We use sequence-based encoding to achieve an ultrahigh storage density of 7×10 10 GB/g, approaching the theoretical limit for DNA accessibility. In its fluidic state, DNA droplets enable rapid data loading ( ~ 83.8% in 5 min) and support addressable strand-level operations, including selective erasure ( ~ 65.1%), rewriting and replacement ( > 99%) via strand displacement. We further trigger the assembly of a rigid tetrahedral DNA framework (TDF) armor that enhances resistance to enzymatic and physical degradation and supports projects of multi-millennial stability. We subsequently unlock the same dataset and return it to the editable fluidic state without destroying the storage medium. These reversible transitions between an accessible, editable hot state and a physically protected cold state establish a hierarchical molecular memory framework integrating accessibility, programmability, and long-term preservation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80089-4",
+    "checked_at": "2026-12-11T11:09:50.594713+00:00"
+  },
+  "10.1038/s41467-026-79927-2": {
+    "text": "Across their proximal and distal dendritic domains, pyramidal neurons (PNs) integrate inputs that differ in morphology and function. Hippocampal CA1 PNs are among the earliest affected neurons in Alzheimer’s disease (AD), but the molecular composition and disease vulnerability of their inputs remain poorly defined. We develop an intrabody-guided proximity-labeling strategy that targets the biotin ligase TurboID to endogenous postsynaptic scaffolds for cell-autonomous mapping of postsynaptic proteomes. Targeting PSD95 or Homer1 enables selective labeling of excitatory postsynaptic proteins in mouse CA1 PNs and resolves subsynaptic organization by comparing the two probes. Mapping the proteomes of major CA1 inputs uncovers a proximal-distal molecular logic that underlies their distinct properties. Applying this approach in the App NL-G-F AD mouse model reveals early signaling-driven synaptic remodeling and compensation, followed by a later translation-linked phase accompanied by downregulation of glutamatergic components. These results provide a molecular atlas of CA1 PN inputs and identify mechanisms of synaptic vulnerability in early AD.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79927-2",
+    "checked_at": "2026-12-11T11:09:55.191584+00:00"
+  },
+  "10.1038/s41467-026-79945-0": {
+    "text": "While sulfonylhydrazones have emerged as safer and more operationally practical alternatives to diazo compounds in carbene-transfer chemistry, their utility as α-diazo ester surrogates in transition-metal-catalyzed asymmetric carbene transfer remains largely underexplored. Herein, we report the development of the asymmetric carbene-transfer synthetic platform enabled by α-ketoester-derived triftosylhydrazones. These bench-stable, readily activatable surrogates serve as competent and safer alternatives to traditional α-diazoesters in asymmetric [2 + 1] cycloadditions. By integrating the synthetic versatility of triftosylhydrazones with the high stereocontrol offered by chiral dirhodium catalysis, this system enables efficient, enantioselective carbene transfer toward three distinct classes of unsaturated coupling partners, including allenes, terminal alkynes, and methylene oxazolidinones. This strategy provides divergent access to a range of enantioenriched strained cyclic architectures, namely alkylidenecyclopropanes, cyclopropenes, and spirocyclopropyl oxazolidinones, with generally high enantiocontrol. The synthetic robustness and practicality of the protocol are further corroborated by gram-scale synthesis, late-stage functionalization of complex bioactive scaffolds, and stereoretentive downstream transformations. Density functional theory calculations elucidate the reaction mechanism and stereochemical origin of the high enantioselectivity observed in this asymmetric carbene-transfer process.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79945-0",
+    "checked_at": "2026-12-11T11:09:55.660757+00:00"
+  },
+  "10.1038/s41467-026-79539-w": {
+    "text": "Valency distribution of nanomaterials strongly influences their chemical and physical properties. The three-dimensional (3D) valency reconstruction at the nano and atomic scales can intuitively and accurately convey the complexity of spatial distribution and facilitate better material design. However, conventional reconstruction techniques face several challenges, including sample damage from prolonged data collection, difficulties in extracting precise valency maps in batches, and reconstruction inaccuracies due to elongation and artifacts. To address these limitations, this study proposes a full-angle fitting ( − 90° to 90°) high-resolution reconstruction method. By combining quasi-3D conditional generative adversarial network (cGAN) models and a spatial-voxel-expansion algorithm, this method achieves 3D valency imaging of various nanomaterials via only three electron energy-loss spectrum images. The performance of the proposed method is validated through 3D valency reconstructions of a partially oxidized nickel-cobalt alloy nanoparticle and a cuprous oxide nanocube. Results indicate that the cGAN models transformed heavily distorted three-image valency reconstructions into high-resolution volumes, bolstering the average two-dimensional slice correlation coefficient and 3D structural similarity index values from initial maxima of 0.67 and 0.71 to over 0.90 and 0.94, respectively, compared to twenty-one-image reconstructions. This work provides an efficient pathway toward high-quality 3D valency imaging of nanomaterials.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79539-w",
+    "checked_at": "2026-12-11T11:09:56.085280+00:00"
+  },
+  "10.1038/s41467-026-80617-2": {
+    "text": "Adaptation to local environmental conditions plays a key role in the generation of biodiversity. Nonetheless, quantifying local adaptation during the nonbreeding season remains challenging in migratory species, which experience heterogeneous environments throughout the year. Theory predicts that strong migratory connectivity should promote local adaptation to the nonbreeding environment via reduced gene flow between individuals overwintering in ecologically distinct regions; however, this prediction has not been tested. Using genomic data spanning the breeding and nonbreeding ranges of three migratory songbirds, we demonstrate that stronger migratory connectivity and more distinct nonbreeding climatic niches are linked to stronger signals of local adaptation during the nonbreeding period. Additionally, we identify numerous climate-associated loci located near genes repeatedly detected across comparisons, highlighting candidate genes for climate adaptation in birds. This study provides strong evidence that seasonal migration can shape adaptive divergence during the nonbreeding season.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80617-2",
+    "checked_at": "2026-12-11T11:09:56.682666+00:00"
+  },
+  "10.1038/s41467-026-80671-w": {
+    "text": "Here we conducted a prospective, single-center, single-arm phase II trial (FDZL-GC001; ClinicalTrials.gov NCT04510064) evaluating anti-PD1 Camrelizumab plus Nab-POF as conversion therapy for patients with initially unresectable locally advanced or limited metastatic gastric or gastroesophageal junction (G/GEJ) adenocarcinoma. Eligible patients received Camrelizumab 200 mg, nab-paclitaxel 125 mg/m², oxaliplatin 85 mg/m², and fluorouracil 2400 mg/m² by 48-hour continuous infusion every 2 weeks; trastuzumab was added for HER2-positive disease. Tumor response and surgical feasibility were assessed every 3 cycles. If confirmed feasible for surgical resection after 6 cycles, patients would undergo surgery. The primary endpoint was the R0 resection rate. Of 53 enrolled patients, 52 were evaluable. The R0 resection rate was 75.0% (39/52), meeting the prespecified primary endpoint. As secondary endpoints, the objective response rate was 88.5% (46/52), and the total complete response rate was 23.1% (12/52); median progression-free survival and overall survival were not reached. The 3-year progression-free and overall survival rates were 59.3% (95% CI, 46.8–75.1%) and 66.6% (95% CI, 53.1–83.4%), respectively. Grade 3-4 treatment-related adverse events occurred in 42.3% of patients (22/52) and neutrophil decrease was the most common at 36.5%. These findings support camrelizumab plus Nab-POF as a feasible conversion strategy in selected patients with unresectable G/GEJ adenocarcinoma.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80671-w",
+    "checked_at": "2026-12-11T11:09:57.128419+00:00"
+  },
+  "10.1038/s41467-026-79913-8": {
+    "text": "Metal hydrides offer a compelling platform not only for hydrogen storage, but also for purification and compression. However, their practical deployment is hindered by susceptibility to gaseous impurities in real hydrogen streams. Here, we report a rapid surface nitridation strategy that produces an in situ titanium nitride (TiN x ) protective layer on an AB-type alloy (TiFe 0.8 Cr 0.2 ), dramatically improving poisoning resistance. Rapid heating and cooling in nitrogen generate a thin and tunable TiN x layer that preserves bulk hydride properties while enabling selective hydrogen transport. In the presence of 10 mol% of CO 2 , the TiN x -coated alloy exhibits hydrogen absorption kinetics nearly two orders of magnitude faster than the pristine alloy, retaining 97% of its storage capacity. Mechanistic analyses reveal that the TiN x layer suppresses CO 2 adsorption and dissociation, which otherwise drive deleterious oxide growth, while maintaining efficient H 2 uptake. This simple and scalable surface-engineering approach enables robust hydrogen storage under impurity-rich, real-world chemical streams.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79913-8",
+    "checked_at": "2026-12-11T11:09:57.774815+00:00"
+  },
+  "10.1038/s41467-026-79681-5": {
+    "text": "The growing availability of open-source pre-trained polygenic risk score models supports their use in real-world settings without extensive data labeling, model training, or calibration. Choosing an appropriate model for a target population is difficult because of limited transferability, population heterogeneity, and the scarcity of observed disease outcomes. Existing ensemble methods often rely on observed outcomes or additional genetic association data from the target population to estimate ensemble weights, limiting their use in real-world implementation. Here we present UNSemblePRS (UNsupervised enSemble Polygenic Risk Score), an unsupervised framework that combines pre-trained polygenic risk score models without requiring observed outcomes or target-population genetic association data. Instead, UNSemblePRS aggregates models based on prediction concordance across candidate models. Analyses of continuous and binary traits in the All of Us Research Program demonstrate robust performance across diverse populations. UNSemblePRS supports the integration of polygenic risk score models into real-world settings when outcome data are unavailable.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79681-5",
+    "checked_at": "2026-12-11T11:09:58.346257+00:00"
+  },
+  "10.1038/s41467-026-80107-5": {
+    "text": "Heterogeneous Fenton-like catalysis has traditionally been optimized by accelerating electron transfer via metal valence cycling. Recently, dynamic structural flexibility has emerged as an intriguing yet underexplored dimension for boosting catalytic performance. Here we report a flexible two-dimensional cobalt-organic framework (BUC-99) that can be produced at a rate of 1.5 g min −1 with a space-time yield of 387.8 kg m −3 day −1 via continuous-flow microwave-assisted synthesis. The framework exhibits reversible interlayer stretching that synergizes with angstrom-scale confinement to achieve enhanced peroxymonosulfate (PMS) activation. PMS adsorption induces reversible interlayer expansion, modulating the cobalt coordination environment and promoting electron transfer through a dynamic tugging mechanism, collectively lowering the activation barrier for PMS decomposition. Simultaneously, the confined interlayer space enriches reactants and stabilizes singlet oxygen ( 1 O 2 ) as the dominant reactive species. Using microcrystal electron diffraction, we directly visualize guest-induced reversible structural transitions at atomic resolution, providing crystallographic evidence for the framework’s dynamic breathing behavior. The BUC-99/PMS system exhibits robust durability in continuous-flow operation, maintaining near-complete pollutant degradation for over 100.0 h under UV light. This work suggests dynamic structural adaptation as a potential design principle for next-generation advanced oxidation catalysts.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80107-5",
+    "checked_at": "2026-12-11T11:09:58.824705+00:00"
+  },
+  "10.1038/s41467-026-80225-0": {
+    "text": "Type IV pili (T4P) are widespread prokaryotic surface filaments that mediate adhesion, motility, DNA exchange, and interactions with the environment. Although many archaeal genomes encode multiple closely related major pilins, all structurally characterized archaeal T4P have been homopolymers assembled from a single major pilin. Here, we identify and determine the cryo-EM structure of a heteropolymeric T4P from the recently isolated thermoacidophilic archaeon Sulfurisphaera ohwakuensis . The filament is assembled from two closely related major pilins that co-assemble stochastically within a shared helical lattice. Unlike previously described heteromeric archaeal flagellar filaments, the pilus lacks an enlarged asymmetric unit, generating an irregular surface architecture and heterogeneous inter-subunit interfaces while preserving the conserved helical core. Both pilins are extensively O-glycosylated, forming a dense glycan layer that shields the filament from extreme environmental conditions. Together, these findings uncover an atypical mode of archaeal T4P assembly and suggest that stochastic co-assembly of closely related pilins provides an evolutionary strategy for diversifying filament surface properties while preserving a conserved assembly framework.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80225-0",
+    "checked_at": "2026-12-11T11:09:59.279344+00:00"
+  },
+  "10.1038/s41467-026-80053-2": {
+    "text": "Two-dimensional semiconducting overlayers can improve the optical and interfacial properties of photoelectrochemical photoanodes, but their practical benefit is limited by inefficient charge extraction across stacked 2D atomic sheets. We address this by constructing a boron-doped C 3 N 5 overlayer with nitrogen vacancies on Mo-doped BiVO 4 photoanodes. Boron incorporation strengthens interlayer electronic coupling and improves through-thickness charge transport, while post-deposition thermal treatment induces a vertical gradient of boron-related and nitrogen-deficient sites, creating electrostatic asymmetry that assists directional hole migration. Electronic coupling at the photoanode-overlayer interface further modifies the interfacial electrostatic landscape governing carrier separation and extraction. After cocatalyst loading, the resulting photoanode delivers 6.25 mA cm −2 at 1.23 V versus RHE and an applied bias photon-to-current efficiency up to 2.89%; integration with a perovskite solar cell enables bias-free water splitting with a solar-to-hydrogen efficiency of 8.5%. Here, we show how layered two-dimensional coatings can be integrated into photoelectrochemical photoanodes without compromising charge extraction.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80053-2",
+    "checked_at": "2026-12-11T11:09:59.978471+00:00"
+  },
+  "10.1038/s41467-026-80360-8": {
+    "text": "Oxygen evolution reaction in harsh acidic operating environment suffers significantly the demetallation of active sites on account of continuous anodic oxidation and the constrained linear scaling relationship in adsorbate evolution mechanism. Here, we report the orbital coupling of Ir-O-Co motifs in Co 3 O 4 electron-pool anchored nanometric IrO x clusters with reinforced Ir-O hybridization, which exhibits industrial current density stability and a reaction pathway transition from the adsorbate evolution mechanism to the oxide path mechanism. Co 3 O 4 , acting as an electron pool, facilitates directional electron transfer from the Co 3 d xy /d yz /d xz orbitals to Ir 5 d xy / d yz / d xz orbitals through oxygen-bridge interaction, which contributing to mitigate Ir overoxidation and enhance interfacial stability. The asymmetric oxygen adsorbate coupling between Ir and Co sites bypasses the *OH-*OOH scaling relationship. Consequently, the IrO x /Co 3 O 4 -based proton exchange membrane water electrolyzer achieves 4.0 A cm −2 at 1.99 V with an Ir loading of 0.35 mg Ir cm −2 , sustaining 500 h at 1.0 A cm −2 and over 450 h under current densities from 0.5 to 4.0 A cm −2 , demonstrating competitive performance among low-Ir-based proton exchange membrane water electrolyzers.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80360-8",
+    "checked_at": "2026-12-11T11:10:00.538889+00:00"
+  },
+  "10.1038/s41467-026-79858-y": {
+    "text": "Molecules containing oligoquinane structural motifs are prepared by connecting azulene units, resulting in a ladder-type structure of fused azulene oligomers also embedding sequences of oligofulvene units with cross-conjugated character. Furthermore, in the 2-position of the central azulene, one carbazole is appended. Synthesis, solid-state, disclosing porous solids, and spectroscopic characterization as a function of the temperature in steady-state mode and by transient absorption are carried out. The study is rationalized by quantum chemical calculations. The hybridization of azulene and carbazole in oligoquinanes confers the dual capacity of anti-Kasha fluorescence (azulene-like) and intersystem crossing (carbazole-like), enabling the synergistic emergence of anti-Kasha phosphorescence at 80 K. The observation of anti-Kasha phosphorescence is particularly notable in nearly pure hydrocarbons, i.e., heavy-atom-free organic chromophores, and very appealing in organic photonics. Here, we show the discovery of modes of fluorescence and phosphorescence actuating from high energy excited states with potential interest in photochemistry, catalysis and photovoltaics.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79858-y",
+    "checked_at": "2026-12-11T11:10:00.966123+00:00"
+  },
+  "10.1038/s41467-026-80173-9": {
+    "text": "Acoustic signals offer a rich yet largely untapped physical medium for secure information encoding, anti-counterfeiting, and authentication. Here, we introduce an acoustic physical unclonable function that leverage ubiquitous sound as an unpredictable excitation to generate high-entropy physical signatures. This device is based on a composite magnetic medium comprising chromium dioxide microparticles embedded within a silk fibroin matrix, in which stochastic acoustic fluctuations interact with microscale magnetic-domain disorder to produce responses that are intrinsically unclonable and irreproducible. The resulting platforms uniquely integrate human-accessible audio outputs with hardware-based security, achieving a convergence of usability and protection. Meanwhile, this implementation demonstrates excellent reconfigurability and strong resistance to machine-learning attacks, while remaining fully compatible with standard playback technologies. We demonstrate multi-channel anti-counterfeiting via frequency-domain encoding and implement multi-dimensional security by constructing hybrid acoustic-optical labels. This work establishes acoustic physical unclonable functions as a scalable and practical paradigm for advanced anti-counterfeiting and information protection technologies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80173-9",
+    "checked_at": "2026-12-11T11:10:01.441315+00:00"
+  },
+  "10.1038/s41467-026-80773-5": {
+    "text": "Hypertranscription, a state of globally amplified gene expression, supports cell growth and proliferation and is considered a hallmark of stem cells and cancer. However, its role in nonmalignant disease remains unknown. Here, we identify hypertranscription as a defining feature of endothelial cells (ECs) in sporadic arteriovenous malformations (AVMs), which are caused primarily by somatic activating KRAS mutations in ECs. We demonstrate that expression of mutant KRAS in ECs results in MEK-dependent elevations in rRNA synthesis, ribosome biogenesis, and global transcription and translation. Importantly, human brain AVM ECs display hypertranscriptional signatures with elevated ribosomal protein gene expression and global transcriptional output. Mechanistically, our data position MYC downstream of hyperactive KRAS/MEK signaling and reveal that MYC inhibition is sufficient to dampen hypertranscription, migration and cell growth in ECs. Notably, suppressing MYC activity also rescues vascular enlargement and arteriovenous shunts in a zebrafish model of KRAS-dependent AVMs. Our findings uncover a KRAS–MEK–MYC–hypertranscription axis in ECs that drives pathological vascular remodeling in AVMs, revealing that hypertranscription contributes to nonmalignant pathology and offering a potential therapeutic target.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80773-5",
+    "checked_at": "2026-12-11T11:10:01.865254+00:00"
+  },
+  "10.1038/s41467-026-80153-z": {
+    "text": "Silicon nitride (Si 3 N 4 ) has become a premier platform for integrated photonic frequency metrology in the near-infrared. However, a native interface mechanism is needed to bridge mature near-infrared technology with the visible atomic transitions that underpin high-precision frequency references. Bridging this spectral gap requires efficient on-chip frequency conversion. Here, we realize an atomic-photonic interface on a monolithic Si 3 N 4 chip, enabling native frequency conversion and atomic referencing within the same platform via a broadband-tunable photogalvanic process. We demonstrate frequency stabilization of both a Kerr microcomb and an integrated reference resonator by locking them to a rubidium (Rb) atomic transition. This approach leverages a CMOS-compatible material and operates without external nonlinear crystals or bulk optics, enabling new levels of precision and environmental robustness in integrated photonics.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80153-z",
+    "checked_at": "2026-12-11T11:10:02.306076+00:00"
+  },
+  "10.1038/s41467-026-80055-0": {
+    "text": "Targeting membrane receptors underlies the success of antibody-drug conjugates (ADCs), yet single-receptor formats can be limited by heterogeneous expression, compensatory signaling, and variable internalization. Here, we present the Multivalent Interchangeable Nanobody Degradation System (MINDS), a modular nanobody-Fc chassis that co-engages multiple membrane receptors, promotes their lysosomal co-depletion, and enables delivery of diverse intracellular payloads. Tritazumab, a lead MINDS construct based on an Fc-fused trispecific nanobody-against EGFR, cMET, and TfR1, incorporates a non-transferrin-competing anti-TfR1 nanobody to drive efficient lysosomal depletion of all three receptors. Across non-small cell lung cancer and breast cancer models, Tritazumab displays rapid and sustained multi-receptor surface loss with picomolar degradation potency. VC-MMAE conjugates of Tritazumab display broader antiproliferative activity relative to clinical ADC comparators, together with potent in vivo tumor growth inhibition and favorable tolerability in xenograft models. Extending MINDS beyond traditional payloads, a BRD4-targeting molecular glue conjugate improves the cellular selectivity index by ~730-fold while an EZH2-targeting PROTAC conjugate increases intracellular degradation potency by approximately 1,000-fold. These findings support the potential of MINDS as a modular multispecific degrader-payload platform combining receptor co-depletion with targeted delivery of mechanistically diverse intracellular payloads.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80055-0",
+    "checked_at": "2026-12-11T11:10:02.816881+00:00"
+  },
+  "10.1038/s41467-026-79806-w": {
+    "text": "One-dimensional nuclear magnetic resonance (NMR) spectroscopy is widely used to determine organic molecular structures, but interpreting spectra requires expertise and is difficult to automate. Existing machine learning methods often address spectrum prediction, database searching and structure generation separately, and models trained on simulated spectra can perform poorly on experimental data. Here we present NMRPeak, a system that learns relationships between molecular structures and NMR spectra and integrates these three tasks to improve experimental structure elucidation. Using a benchmark of approximately 1.8 million experimental and simulated spectra, we develop an adaptive representation of spectral peaks and a method for comparing spectra without assigning peaks to individual atoms. NMRPeak overcomes the longstanding simulation-to-experiment gap in spectrum prediction while achieving over 95% top-1 accuracy in molecular retrieval and approximately 75% top-1 accuracy in stereochemistry-aware de novo structure generation with carbon and proton spectra and molecular formulas, substantially outperforming prior methods under experimental conditions. These results support the integration of complementary learning tasks as a practical approach to automated molecular structure elucidation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79806-w",
+    "checked_at": "2026-12-11T11:10:03.413506+00:00"
+  },
+  "10.1038/s41467-026-80266-5": {
+    "text": "Deep earthquakes occurring within subducting slabs into the mantle transition zone (MTZ) exhibit along-strike variations, but their source remains poorly understood. Here, we investigate spatial co-variations between the boron isotope ratios of mantle-derived basalts and deep earthquake distribution in Northeast Asia. Arc basalts from the northern segment show largely high and variable δ 11 B values (−14.6‰ to +6.5‰), whereas the corresponding intraplate basalts have low δ 11 B values (−10.4‰ to −5.2‰). In contrast, southern arc basalts display homogeneous and lower δ 11 B values (−4.7‰ to −3.1‰), against variable intraplate ranges ( − 8. 4 ‰ to +7.7‰). These contrasts reflect distinct mechanisms of water transport into the MTZ. In the north, dehydration of hydrous minerals leaves minimal water carried by nominally anhydrous minerals, corresponding to the absence of earthquakes in the MTZ. In the south, dense hydrous magnesium silicates transport substantial water, consistent with clustered deep-focus earthquakes. We conclude that water transport mechanisms control along-strike earthquake clustering.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80266-5",
+    "checked_at": "2026-12-11T11:10:03.833667+00:00"
+  },
+  "10.1038/s41893-026-01995-5": {
+    "text": "Biodiversity is an important component of ecosystems, providing crucial services from supporting human health and food security goals to regulating zoonotic pathogen transmission dynamics. It thus forms a critical component of One Health initiatives seeking to promote the collective health of animals, humans, plants and the environment. While much is known about Africa’s biodiversity, the role and extent of biodiversity genomics and bioinformatics initiatives in supporting One Health plans across the continent is still unclear. This Review explores the contributions of biodiversity genomics across Africa in building and strengthening integrated One Health plans to help convert biological and molecular insights into lasting public environmental and economic benefit.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41893-026-01995-5",
+    "checked_at": "2026-12-11T11:10:14.847454+00:00"
+  },
+  "10.1038/s44221-026-00771-1": {
+    "text": "The proposed publication of ‘Statements of Relevance for People and Planet’ is a critical step toward translating scientific findings into solutions to water challenges.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s44221-026-00771-1",
+    "checked_at": "2026-12-11T11:10:15.756393+00:00"
   }
 }
