@@ -12052,5 +12052,229 @@
     "kind": "publisher_summary",
     "url": "https://www.nature.com/articles/s44221-026-00771-1",
     "checked_at": "2026-12-11T11:10:15.756393+00:00"
+  },
+  "10.1038/d41586-026-04068-x": {
+    "text": "The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04068-x",
+    "checked_at": "2026-12-12T11:29:28.765749+00:00"
+  },
+  "10.1038/d41586-026-04062-3": {
+    "text": "Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04062-3",
+    "checked_at": "2026-12-12T11:29:29.221623+00:00"
+  },
+  "10.1038/d41586-026-04061-4": {
+    "text": "Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04061-4",
+    "checked_at": "2026-12-12T11:29:40.289612+00:00"
+  },
+  "10.1038/d41586-026-03914-2": {
+    "text": "Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03914-2",
+    "checked_at": "2026-12-12T11:29:41.465266+00:00"
+  },
+  "10.1038/d41586-026-03691-y": {
+    "text": "Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global environmental processes.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03691-y",
+    "checked_at": "2026-12-12T11:29:42.074573+00:00"
+  },
+  "10.1038/d41586-026-04071-2": {
+    "text": "We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research. Hear the biggest stories from the world of science | 11 December 2026",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04071-2",
+    "checked_at": "2026-12-12T11:29:54.856169+00:00"
+  },
+  "10.1126/science.aek8712": {
+    "text": "Historically Black Colleges and Universities (HBCUs) in the US generate millions in annual federal research funding and include 13 R2- and one R1-classified programs (1). HBCUs provide the undergraduate foundation for 30% of first-generation Black recipients of science, technology, engineering, and mathematics (STEM) PhDs at predominantly white institutions (2, 3). Yet in 2025, HBCUs received less than 1% of federal research and development expenditures, despite constituting 3.2% of 4-year degree–granting institutions (4). Two pending bills—the HBCU Research Capacity Act (S. 4167) and the IGNITE HBCU Excellence Act (S. 4528)—address HBCU funding shortfalls and infrastructure needs, respectively (5, 6). Neither, however, resolves the administrative bottleneck that prevents HBCUs from converting new funding into research output.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-12T11:30:06.838534+00:00"
+  },
+  "10.1126/science.aem8406": {
+    "text": "Arctic conservation is now a global priority as warming transforms northern ecosystems (1). Amphibians are the only vertebrate group almost entirely absent from this agenda (2). Although only five amphibian species occur north of the Arctic Circle, all five are rare and declining in at least some parts of their range. Given the high risk of extinction of the amphibian class (3), these species are important to science and conservation. The Arctic Council’s Conservation of Arctic Flora and Fauna (CAFF) framework and the Circumpolar Biodiversity Monitoring Program (CBMP) should include these species in conservation efforts.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-12T11:30:09.766988+00:00"
+  },
+  "10.1038/s41467-026-80140-4": {
+    "text": "Reconstructive spectrometers combine complex optical encoding with computational inference, yet their physical limits remain unclear. We establish a fundamental relationship between spectral reconstruction accuracy and Fisher information (FI), revealing inherent super-resolution capability under high signal-to-noise conditions. Guided by this principle, we develop a metafiber spectrometer with four layers of volumetric freeform disordered metasurfaces fabricated by two-photon polymerization directly on a fiber end-face. Cascaded diffraction from randomized meta-atoms enhances spatial-field disorder and spectral distinguishability. An analytical framework based on FI and transmission-matrix statistics enables rapid structural screening without exhaustive full-wave simulation or inverse design. The 120-μm-diameter encoder achieves 15-pm resolution over the 1480–1640 nm telecom band, enabling high-precision fiber Bragg grating thermometry and Fabry–Pérot cavity demodulation. Here, we show that FI-guided disorder engineering provides a robust route to ultracompact, super-resolving lab-on-fiber spectrometers for portable sensing and biochemical analysis and quantitative insight into the fundamental performance limits of reconstructive spectroscopy.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80140-4",
+    "checked_at": "2026-12-12T11:31:04.524986+00:00"
+  },
+  "10.1038/s41467-026-80331-z": {
+    "text": "Natural environments present complex, multidimensional visual stimuli that demand efficient, robust perception. The human visual system interprets complex scenes through hierarchical, multilevel processing, yet existing neuromorphic vision devices struggle to handle multidimensional stimuli and multiple objects. Here, we report a multilevel visual filter based on a MoS 2 -HZO ferroelectric field-effect transistor (FeFET), enabling decoupling of wavelength, intensity, and semantic (ferroelectric state) dimensions within a single device. Co-designed with a visual filter-bank algorithm, we construct a multidimensional, multi-object perception system using an all-homogeneous FeFET array. It emulates retinal-to-cortical hierarchical filtering through low-level color clustering, mid-level image segmentation, and high-level similarity-based recognition. The system achieves 91.0% accuracy on noisy colored digits and 93.5% on overlapping, noisy mixed-colored digits, outperforming single-dimensional systems by 56.4% and 9.8%, respectively. With microwatt-level power consumption, the system achieves over three orders of magnitude lower power consumption and a more compact hardware architecture than state-of-the-art systems capable of full hierarchical processing.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80331-z",
+    "checked_at": "2026-12-12T11:31:05.022869+00:00"
+  },
+  "10.1038/s41467-026-79879-7": {
+    "text": "Deploying computing-in-memory (CIM) systems for artificial intelligence applications can improve computational throughput and energy efficiency. Two-dimensional (2D) materials are being explored for such systems because of their electronic properties and compatibility with heterogeneous integration. However, existing implementations often face a trade-off between switching speed and endurance, which can reduce write throughput and reliability, offsetting the latency and energy benefits of CIM architectures. Here, we demonstrate a MoS 2 based 1T1R memristive cell that simultaneously achieves high-speed switching (20 ns) with robust endurance (>10 5 cycles), and low programming energy (0.27 pJ per bit). Central to this performance is a comprehensive theory of transistor-driven mechanism that enhances switching kinetics and stability. We also fabricated a 10×10 1T1R array and evaluated its use in a hybrid hardware–software scheme that compensates for hard-error-induced accuracy loss, supporting progress toward scalable and robust neural network deployment.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79879-7",
+    "checked_at": "2026-12-12T11:31:31.785652+00:00"
+  },
+  "10.1038/s41467-026-80813-0": {
+    "text": "Vetiver ( Chrysopogon zizanioides ) is an aromatic grass whose root essential oil is widely used in perfumery, with sesquiterpenoids as the main aroma contributors. Here, we assemble its haplotype-resolved genome and identify six sesquiterpene synthases (TPSs) and eight CYP450s responsible for key aroma determinants. The combination of CzTPS3 and CYP71Z86/87 produces diverse sesquiterpenoids, including vetiselinenol, ( E )-isovalencenol, and α-vetivone. A biosynthetic gene cluster containing CzTPS4/5 and CYP71Z83/84/85 is also identified. In vitro combinatorial biosynthesis yields ziza-6(13)-en-3α-ol, khusimol, isodaucen-12-ol and 11,13-epoxy-isodaucene. A tandem cluster of CYP71W70/71/72 enabled efficient de novo production of ziza-6(13)-en-3-one, which can be further converted to 2‑ epi ‑ziza‑6(13)‑en‑3‑one upon heating. Mechanistic studies identify the key residues governing the regiospecificity and catalytic efficiency of these CYP450s, while evolutionary analyses show that the TPS and CYP450 families collectively shape vetiver’s characteristic fragrance. Our findings resolve the mystery of vetiver’s scent and establish a synthetic biology platform for producing these high-value compounds.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80813-0",
+    "checked_at": "2026-12-12T11:31:32.269025+00:00"
+  },
+  "10.1038/s41467-026-80319-9": {
+    "text": "Probiotics have emerged as promising strategies against enteric pathogens such as Salmonella Enteritidis, a leading cause of foodborne gastroenteritis. However, live bacteria face inherent limitations. Probiotic extracellular vesicles represent a cell-free alternative, but whether they confer comparable protection through microbiota-dependent or host-directed mechanisms remains unclear. Here, we demonstrate that oral administration of Akkermansia muciniphila extracellular vesicles (A-EV) confers robust protection against S . Enteritidis infection in mice by reducing bacterial colonization, maintaining intestinal barrier integrity, and restoring immune homeostasis through modulation of CD4⁺ T helper cells, neutrophils, and macrophages. Notably, A-EV retained protective activity in microbiota-depleted mice, whereas live A. muciniphila lost its protective capacity. Mechanistically, A-EV enhance conversion of retinol to retinoic acid and RARα signaling, which suppressed NF-κB pathway activation, upregulated tight junction proteins, and reduced bacterial translocation. These findings establish A-EV as a postbiotic strategy against enteric infections and reveal RARα signaling as a potential target for Salmonella prevention.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80319-9",
+    "checked_at": "2026-12-12T11:31:32.731939+00:00"
+  },
+  "10.1038/s41467-026-80827-8": {
+    "text": "Upconversion nanoparticles are attractive emitters for information security, biophotonics, and optoelectronics, but suffer from low quantum yield and a lack of intrinsic chirality. Metasurfaces can enhance their luminescence and control its polarization. Conventional approaches place the nanoparticles on prefabricated metasurfaces, where insufficient spatial overlap between the emitters and photonic modes leaves the full potential of metasurfaces unexploited. Here, we print upconversion luminescent metasurfaces in a single nanoimprinting step, embedding the emitters directly within the resonators. Owing to broken in-plane twofold rotational symmetry, our metasurfaces simultaneously emit enhanced left- and right-handed circularly polarized luminescence in opposite directions. Coupling to quasi-bound states in the continuum enhances the luminescence up to 53-fold. Two such modes within the same metasurface exhibit different optimal radiative quality factors, suggesting that non-radiative loss depends on the modal field distribution and is an important consideration alongside the radiative quality factor when designing light-emitting metasurfaces. Our printable platform offers a scalable route toward multifunctional nanophotonic devices.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80827-8",
+    "checked_at": "2026-12-12T11:31:33.172494+00:00"
+  },
+  "10.1038/s41467-026-80776-2": {
+    "text": "Lead-free multilayer ceramic capacitors (MLCCs) with high energy density are highly desired for pulsed power technology in electrical and electronic systems. Herein, we propose an innovative confined homogenization strategy to achieve excellent energy storage performance by synergistically improving breakdown strength and tailoring relaxor behavior. Based on multi-ion cooperative occupation, chemical disorder replaces conventional heterogeneous phase boundaries, reconstructing the (0.7−x)BiFeO 3 −0.3BaTiO 3 -x(Ca 1/7 Na 5/7 )NbO 3 ceramics into a confined homogenization characterized by macroscopic statistical homogeneity and microscopic constraint. The macroscopic homogeneity effectively eliminates defects arising from phase boundary incompatibility and weakened atomic bonding, which fundamentally reshapes the electrical conduction behavior, leading to a significantly enhanced breakdown electric field. Simultaneously, the microscopic constraint inherent to the confined homogenization profoundly frustrates the long-range dipole interaction, drastically restricting the correlation length to form short-range uncorrelated polar clusters, ultimately minimizing hysteresis and resulting in superior relaxor characteristics. Consequently, the optimized MLCCs deliver an exceptional energy storage density of 20.38 J cm −3 together with a high energy efficiency of 84.74% at 1220 kV cm −1 . This work opens a novel route for high-performance energy storage materials, thereby advancing the development of miniaturized lead-free dielectrics for next generation high-power-density electronics.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80776-2",
+    "checked_at": "2026-12-12T11:31:33.619605+00:00"
+  },
+  "10.1038/s41467-026-80435-6": {
+    "text": "Over recent decades, body weight has been rising among Chinese young people, but the extent to which this rise relates to muscle strength remains unclear. Here, we show that across five national school health surveys of 1.33 million participants from 2000 to 2019, body weight increases substantially while standing broad jump distance, a measure of lower-body strength, falls in almost every age group. Handgrip strength, a measure of upper-body strength, rises before declining after 2014. These declines are most apparent from age 18 onward. If current trends continue, body weight is projected to rise further by 2035, and this rise is associated with a 2.2% decrease in handgrip strength and a 12.8% decrease in standing broad jump distance among males, and a 1.6% decrease in handgrip strength and a 9.9% decrease in standing broad jump distance among females. Projected declines are larger for lower-body strength than for upper-body strength. Declines vary across provinces, with the largest weight-associated decreases in lower-body strength in northeastern China. Our findings indicate that rising body weight accompanies declining muscle strength in Chinese youth. China and other regions with rapidly increasing obesity should include muscle-strengthening activities in obesity prevention to protect young people’s healthy development.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80435-6",
+    "checked_at": "2026-12-12T11:31:34.079167+00:00"
+  },
+  "10.1038/s41467-026-80032-7": {
+    "text": "Nitrous oxide (N 2 O) is a potent greenhouse gas and the main ozone-depleting substance, with oceanic emissions contributing ~20% of global N 2 O budgets. Oceanic N 2 O emissions are traditionally attributed to biological processes, while the sunlight-driven abiotic pathway, termed photochemodenitrification, is largely overlooked in global budget assessments. Here, we develop a remote-sensing based photochemical framework integrating nitrite and nitrate distribution models, satellite ocean color data, solar irradiance simulations, and laboratory-derived empirical relationships to reconstruct spatiotemporal patterns of global oceanic N 2 O emissions from photochemodenitrification and quantify their budget contribution over 1997 ~ 2022. Our results reveal that photochemodenitrification in the global ocean contributes 1.51 ± 0.11 Tg N yr −1 of N 2 O emissions, accounting for 25.2 ~ 64.3% of existing oceanic N 2 O budget estimates. Our findings suggest that this previously unrecognized abiotic pathway may substantially narrow discrepancies in oceanic N 2 O budgets, highlighting the need to incorporate photochemodenitrification into oceanic N 2 O assessments and its broader importance for global nitrogen cycling.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80032-7",
+    "checked_at": "2026-12-12T11:31:34.611622+00:00"
+  },
+  "10.1038/s41467-026-80149-9": {
+    "text": "Hysteresis behavior is a hallmark in magnetic and (anti)ferroelectric materials at multiple external fields, which can play either positive or negative role in sensors, actuators, and other precise devices. Here, we report previously unrecognized thermal hysteresis, namely capacitive hysteresis, over a wide temperature in Bi 0.5 Na 0.5 TiO 3 (BNT)-based relaxor ferroelectric ceramics. The capacitive hysteresis endows defected BNT ceramics with good temperature stability: the temperature window where the dielectric permittivity changes within ±15% expands from 232 o C to 354 o C. Atomic STEM, in-situ characterization, and theoretical analysis reveal that the capacitive hysteresis originates from defect-induced phase competition, which evolves differently during the heating and cooling process. Furthermore, the electric field behavior of thermal hysteresis in defected BNT-based ceramics exhibits an enhanced stability compared to pure ones. Our findings provide new insights into hysteresis engineering for other perovskite functional oxides and open avenues for broadening the researches and applications of hysteresis behavior in high‑precision devices.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80149-9",
+    "checked_at": "2026-12-12T11:31:35.037689+00:00"
+  },
+  "10.1038/s41467-026-79974-9": {
+    "text": "High-harmonic generation (HHG) is a powerful probe of ultrafast electron dynamics, electronic structure, and lattice motion in solids. In the terahertz (THz) regime, this nonlinear process offers a promising route to upconvert signals into frequency bands relevant to wireless communication. In centrosymmetric materials, HHG is typically confined to odd-order harmonics. The generation of even-order harmonics requires a deliberate breaking of inversion symmetry, either through intrinsic structural features or via external fields or interfaces. Here we report the generation of THz high harmonics in graphene oxide (GO) films, including coherent even-like harmonics, without invoking any symmetry-breaking mechanisms. Using a table-top high-field THz source combined with time-resolved detection, we demonstrate that a distinctive double-plateau saturable transmission response in GO reshapes the HHG spectrum through multi-wave mixing, enabling the emergence of a coherent fourth harmonic. Supported by a phenomenological two-level model, our results identify multi-step saturable transmission as an unconventional non-perturbative pathway for even-like harmonic generation in disordered 2D graphitic materials, extending the current picture of THz HHG beyond symmetry-based constraints. More broadly, this mechanism points toward reconfigurable THz photonic components capable of bridging GHz electronics and THz photonics through compact frequency conversion.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79974-9",
+    "checked_at": "2026-12-12T11:31:35.486154+00:00"
+  },
+  "10.1038/s41467-026-80021-w": {
+    "text": "The cause why macrobiological complexity first appeared during the Paleoproterozoic Great Oxidation Event but didn’t become widespread until the Neoproterozoic remains debated. Here we present direct mercury concentration and isotope evidence linking two pulses of volcanism to the emergence and disappearance of Gabon Francevillian macrobiota 2.1 billion years ago. The biota developed in relatively oxygenated water-column conditions during the waning phase of submarine volcanism that provided nutrients, but disappeared with the onset of subaerial volcanism that triggered the development of euxinic seawater. A compilation of Precambrian records indicates that the volcanic activities would remain relatively quiescent during the mid-Proterozoic, and rebound in the Neoproterozoic, coinciding with the macrobiological diversification and expansion. Hg systematics thus reveal a direct mechanistic link of Precambrian volcanism to redox change, nutrient supply and early biological evolution, placing volcanism as a key regulator of Earth’s habitability and helping explain the delayed explosion of Neoproterozoic complex life.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80021-w",
+    "checked_at": "2026-12-12T11:31:35.983076+00:00"
+  },
+  "10.1038/s41467-026-80651-0": {
+    "text": "The apolipoprotein E ε4 ( APOE4 ) allele is the strongest genetic risk factor for late-onset Alzheimer’s disease, but how it alters human microglial function remains unclear. Here we show, using CRISPR/Cas9-engineered isogenic human iPSC-derived microglia cells, that APOE4 reshapes microglial and extracellular vesicle (EV) proteomes under basal and fibrillar amyloid-β conditions. APOE4 microglia showed impaired phagocytosis, increased NF-κB-associated inflammatory signaling, and enhanced neuronal apoptosis and tau pathology in 2D and 3D co-cultures. APOE4 microglia also released more EVs enriched in proteasomal components and other cargo linked to inflammation, proteostasis, and neuron-glia communication. These EVs were preferentially internalized by neurons and disrupted neuronal proteostasis, firing activity, and tau phosphorylation, particularly under pathological stress. Pharmacological NF-κB inhibition in APOE4 microglia reduced proteasomal EV cargo loading and attenuated EV-associated neuronal dysfunction and tau pathology. Together, these findings link APOE4 -dependent microglial remodeling and altered EV signaling to neuronal dysfunction relevant to Alzheimer’s disease.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80651-0",
+    "checked_at": "2026-12-12T11:31:36.511805+00:00"
+  },
+  "10.1038/s41467-026-80446-3": {
+    "text": "Mature pollen harbors a vegetative nucleus (VN) with decondensed chromatin and two sperm. Chromatin decondensation usually results from decreased heterochromatin, accompanied by reactivation of a small set of transposable elements (TEs). However, it remains elusive why most TEs remain silenced despite extensive chromatin relaxation, and why heterochromatin-silencing factors, including the H3K9 methyltransferases and their interacting protein ARID1, preferentially accumulate in the VN. Here, we uncover a reciprocal dependence between ARID1 and histone deacetylase HDA6 that maintains basal H3K9me2 levels in the VN and promotes pollen germination under heat stress. We show that HDA6 stabilizes ARID1 by inhibiting its ubiquitin-mediated degradation, whereas ARID1 facilitates HDA6 localization to nuclear bodies and enhances its chromatin occupancy. Consequently, arid1 and hda6 mutants exhibit reduced H3K9me2 enrichment and TE reactivation. Biologically, under heat stress, ARID1 and HDA6 nuclear bodies dissociate, accompanied by a marked reduction in H3K9me2 enrichment in the VN. Moreover, H3K9me2 deficiency is associated with reduced pollen germination under heat stress, and ARID1 and HDA6 are required for the expression of a subset of heat-responsive, pollen germination-related genes. Thus, our findings suggest a heterochromatin regulatory loop that may buffer the shock of global chromatin decondensation and support pollen germination under heat stress, with potential relevance to adaptive responses to climate change.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80446-3",
+    "checked_at": "2026-12-12T11:31:36.984783+00:00"
+  },
+  "10.1038/s41467-026-80063-0": {
+    "text": "Vascular stiffening driven by age-dependent changes in the extracellular matrix (ECM) compromises health in the elderly, yet the molecular drivers linking ageing to ECM dynamics remain elusive. Senescent cell accumulation, a hallmark of ageing, induces age-related disorders via the senescence-associated secretory phenotype (SASP). While the inflammatory arm of SASP is highlighted in ageing, its numerous non-inflammatory components are largely unexplored. Here, we exploited C. elegans , a model lacking canonical inflammatory pathways, to screen for critical non-inflammatory regulators of ageing. We identified the conserved SASP component PLOD3 as a critical regulator of collagen homeostasis in ECM. We found that in aged mice, the accumulated senescent cells in the aortic wall secrete PLOD3, stabilizing collagen, driving arterial stiffness, and consequently impairing exercise capacity. Notably, senolytic treatment or specific suppression of PLOD3 in vascular smooth muscle cells rejuvenates ECM in the aortic wall, reduces arterial stiffness, and revitalizes exercise performance of aged mice. Moreover, circulating PLOD3 is increased in aged humans and strongly correlates with arterial stiffness. Collectively, our findings uncover an anabolic dimension of SASP in vascular ageing that is distinct from canonical inflammatory and degradation pathways, positing PLOD3 as a therapeutic target to improve vascular health in the elderly.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80063-0",
+    "checked_at": "2026-12-12T11:31:37.434412+00:00"
+  },
+  "10.1038/s41467-026-80056-z": {
+    "text": "Machine learning has markedly advanced de novo peptide sequencing (DNS) for mass spectrometry-based proteomics, enabling peptide identification directly from spectra without reliance on reference databases and expanding coverage into less-charted regions of the proteome. However, DNS tools lack principled methods for estimating false discovery rates (FDR), instead relying on model-specific confidence scores that are often miscalibrated. This limits trust in results, hinders cross-model comparisons and reduces validation success. We present Winnow, a model-agnostic framework for peptide-spectrum match (PSM) rescoring, calibration and FDR estimation. Winnow maps raw model scores to calibrated probabilities using a neural network trained on PSM-derived features. From these probabilities, Winnow estimates experiment-wide FDR using a decoy-free estimator and provides standard PSM-specific error metrics typically absent in DNS. Our open-source tool supports flexible deployment via zero-shot inference with a pre-trained calibrator, fine-tuning to new datasets or full retraining, with extensible built-in feature computation. Applied to DNS model predictions, Winnow improves recall at fixed FDR thresholds and recovers accurate FDR estimates when evaluated against database search and proteome-grounded benchmarks. Winnow provides an easily integrable calibration layer and trustworthy error control beyond the database space, paving the way for broader adoption of DNS.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80056-z",
+    "checked_at": "2026-12-12T11:31:37.871433+00:00"
+  },
+  "10.1038/s41467-026-80208-1": {
+    "text": "Perovskite quantum dots (QDs) are promising in light-emitting diode (LED) applications, yet suffer from a chief weakness of structural instability. Under external stimuli, they tend to degrade at undercoordinated lattice surfaces. Here, we demonstrate a bio-inspired molecular design strategy for synthesising high-stability formamidinium lead bromide perovskite QDs. Inspired by the role of proline in stabilising β-turns in natural proteins, we design and synthesise 5-imidino-4-azaproline with a rigid five-membered ring and a zwitterionic structure to strengthen the susceptible lattice surfaces. The modified QDs show excellent structural stability, enabling the air-processed QD films and the resulting LEDs with performance comparable to that of their N 2 -processed counterparts. The air-processed LEDs achieve a record-high external quantum efficiency of 24.7%, with a low efficiency roll-off and an ultrahigh luminance. This work has elucidated a bio-inspired stabilisation strategy for perovskite QDs, advancing their applications in commercial optoelectronic devices.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80208-1",
+    "checked_at": "2026-12-12T11:31:38.348920+00:00"
+  },
+  "10.1038/s41467-026-80028-3": {
+    "text": "Adaptive learning relies on exploration to discover better strategies, yet exploration often declines with age. Here we identify the posterior parietal cortex (PPC) as a regulator of exploratory choice and the age-related decline. In a state–action association task, older mice switched away from rewarded actions (win-switch) less often during early training and subsequently learned more slowly. In vivo two-photon calcium and voltage imaging revealed higher PPC activity during the inter-trial interval before switches than before repeated choices. This prospective signal, together with overall PPC activity, was markedly attenuated in aged mice. Optogenetic manipulation of PPC during the same interval selectively and bidirectionally modulated win-switch choices: inactivation reduced win-switching and impaired learning in young mice, whereas activation increased win-switching and improved learning in aged mice. These findings establish a causal role for PPC in exploratory learning and show that enhancing its activity can mitigate age-related learning deficits.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80028-3",
+    "checked_at": "2026-12-12T11:31:38.795822+00:00"
+  },
+  "10.1038/s41467-026-80449-0": {
+    "text": "Equilibrium limitations, water-induced deactivation of catalysts, and side reactions in conventional catalytic reactors constrain the efficiency of direct CO 2 hydrogenation to methanol. Overcoming these barriers requires seamless coupling of reaction and separation under demanding high-pressure conditions while maintaining high throughput and stability. Here, we demonstrate a polymeric membrane reactor that integrates thermally stabilized polybenzimidazole hollow fiber membranes to achieve effective CO 2 -to-methanol conversion at steady state. This scalable membrane reactor configuration exhibited a methanol space-time yield of up to 219 g MeOH kg cat –1 h –1 compared with 126 g MeOH kg cat –1 h –1 for a conventional packed-bed reactor, by selectively removing water throughout the reaction. This productivity originates from the efficient in situ water removal combined with controlled hydrogen permeation, which optimizes the reaction and transport balance toward favoring methanol production. Continuous reaction-separation over 600 hours on stream with a decrease in CO 2 conversion of less than 5% demonstrates the thermal robustness of the polymeric membrane reactor. Process simulations show that a polymeric membrane reactor can reduce the methanol cost by up to 7.2% and CO 2 emissions by up to 16% compared to well-established conventional reactor systems. Our findings highlight the potential of polymeric membranes as a foundation for scalable, membrane-integrated sustainable chemical processes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80449-0",
+    "checked_at": "2026-12-12T11:31:39.229775+00:00"
+  },
+  "10.1038/s41467-026-79929-0": {
+    "text": "Structure relaxation is important for the discovery of new materials, yet conventional ab initio optimization remains a major bottleneck in high-throughput screening workflows. Machine learning potentials have accelerated relaxation, but still rely on iterative optimization and DFT force labels. Here we present HotRelax, a high-order tensor message-passing neural network for one-shot, end-to-end prediction of relaxed structures. Trained directly on paired unrelaxed and relaxed structures, HotRelax requires no DFT force labels and predicts relaxed structures in a single forward pass, without iterative inference or post-processing. Across five diverse datasets spanning 3D bulk crystals, 2D materials and catalysts, HotRelax achieves accuracy comparable to state-of-the-art models while maintaining a compact model size and efficient inference. DFT calculations show that its predictions are close in energy to DFT-relaxed structures. In catalytic workflows, HotRelax also improves the accuracy and generalization of relaxed-state energy prediction models. These results support HotRelax as an efficient framework to accelerate high-throughput materials discovery.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79929-0",
+    "checked_at": "2026-12-12T11:31:39.887792+00:00"
+  },
+  "10.1038/s41467-026-80159-7": {
+    "text": "Optimal first-line treatment for unresectable locally advanced or metastatic soft tissue sarcoma (STS) remains unclear. The multicenter, single-arm phase I/II ALTER-S007 study (ChiCTR2100048014) evaluated penpulimab (anti-PD-1 inhibitor) plus anlotinib (multi-target antiangiogenic agent) and epirubicin based on potential synergy. In phase I, the maximum tolerated dose was determined to be 10 mg for anlotinib and 60 mg/m 2 for epirubicin and 200 mg for penpulimab. Phase II met the primary endpoint, with median progression-free survival (PFS) of 11.2 months exceeding the pre-specified target of 7.5 months. Among the 50 evaluable patients across phase I and phase II, median PFS and overall survival (OS) were 10.6 months (95% CI, 8.0–15.4) and 28.6 months (95% CI, 15.3–not estimable), respectively. The confirmed objective response rate (ORR) was 26.0%, with a median duration of response of 19.0 months. In a post-hoc subgroup analysis, median PFS and OS in dedifferentiated liposarcoma (DDLPS) ( n = 25) were 10.5 and 27.8 months, respectively. Of the 51 patients evaluable for safety, grade ≥3 treatment-related adverse events occurred in 47.1%, most commonly hypertriglyceridemia (13.7%). No treatment-related deaths occurred. Exploratory analyses suggested that higher intratumoral lymphocyte infiltration may be associated with prolonged PFS in DDLPS, requiring validation in larger cohorts. Penpulimab plus anlotinib and epirubicin may represent a potential first-line treatment for unresectable locally advanced or metastatic STS.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80159-7",
+    "checked_at": "2026-12-12T11:31:40.444208+00:00"
+  },
+  "10.1038/s41467-026-80244-x": {
+    "text": "The original version of this article contained errors in Fig. 1 and in Supplementary Fig. 11, which occurred during final preparation of the figures and do not affect the conclusions. In Fig. 1e, the image of TRAP staining in the Mir182 inhibitor/RANKL(-) condition (top right panel) was inadvertently duplicated from the images Control/RANKL(-) condition (top left panel). In Supplementary Fig. 11, the image in the right middle panel was a duplication of the left middle panel. The corrected Fig. 1e and Supplementary Fig. 11 are presented here as Figs. 1, 2, respectively. Due the age of the article, the figures cannot be updated directly. This notice serves to correct the article.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-12T11:32:11.009695+00:00"
+  },
+  "10.1038/s43247-026-04289-y": {
+    "text": "The 15-minute city framework promotes local accessibility but struggles when residents travel further for better choice of amenities. We propose a 15-minute electric micromobility city model powered by rooftop photovoltaics. Evaluating 52 global cities, we find the spatial range of this model is 157% to 242% larger than traditional physical 15-minute city. A rooftop photovoltaic installation ratio of less than 12% is sufficient to satisfy net-zero energy demand, yielding a maximum annual carbon abatement potential of 2.3×10 7 kilograms per square kilometer. This model promotes spatial equity of energy resources by using surplus electricity from single-family houses to offset high-density apartment demand. Furthermore, achieving monthly self-sufficient in high-latitude cities generates a substantial annual energy surplus of up to 12.9 gigawatt-hours per square kilometer, which can be used for other green transport. Our findings have significant policy implications for building a new type of green, affordable and equal 15-minute city.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04289-y",
+    "checked_at": "2026-12-12T11:32:12.407449+00:00"
+  },
+  "10.1038/s43247-026-04231-2": {
+    "text": "Environmental variability during the Middle to Late Pleistocene on South Africa’s Cape south coast shaped ecosystem structure and the resources available to human foragers in a region that preserves long archeological records and a diverse flora. Here we integrate precipitation data, sea-level reconstructions, geological substrates and soils, and an expert rule-based model to map vegetation at 1,000-year intervals over the past ~424,000 years for the present-day coast and now-submerged Palaeo-Agulhas Plain. Spanning multiple glacial-interglacial cycles, our reconstructions highlight recurrent patterns of ecological stability and land exposure, with extensive arid vegetation during glacial periods, frequent turnover between summer and winter rainfall-driven vegetation, and relative stability of fynbos, a fire-prone shrubland endemic to the Cape. Vegetation dynamics are driven largely by rainfall seasonality and amount, with the effects differing on nutrient rich versus poor soils. Modeled vegetation trajectories over time broadly agree with isotope records from cave formations at the Pinnacle Point Site Complex. These temporally continuous, spatially explicit reconstructions offer a basis for examining how alternating phases of ecological stability and variability structured habitats for human foragers and influenced present-day plant distributions.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04231-2",
+    "checked_at": "2026-12-12T11:32:12.860711+00:00"
   }
 }
