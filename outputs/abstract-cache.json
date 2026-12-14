@@ -12465,5 +12465,152 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s41467-026-80267-4",
     "checked_at": "2026-12-13T09:21:28.809008+00:00"
+  },
+  "10.1038/s41467-026-80282-5": {
+    "text": "Multifunctional materials can exhibit emergent behavior from the coupling of two or more different properties. For example, coupling between magnetic and ferroelectric order enables electrical control of the magnetic state, enabling magnetoelectric memory or logic devices that combine the nonvolatility of magnetic order with the energy efficiency of voltage control. Magnetic iron garnets have outstanding magnonic and magnetooptical properties making them valuable in a range of technologies, but they have not been successfully incorporated into thin film two-phase magnetoelectric nanocomposites. Taking advantage of heterogeneously patterned substrates, this work demonstrates the engineering of garnet-perovskite composites in which both phases are polymorphs with the same composition but dramatically different structures and properties. Applying an electric field to the perovskite phase modulates the magnon dispersion and magnetooptical response of the garnet, opening a path to voltage-controlled garnet devices.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80282-5",
+    "checked_at": "2026-12-14T09:41:08.129749+00:00"
+  },
+  "10.1038/s41467-026-80909-7": {
+    "text": "Precise intraoperative localization and quantitative characterization of occult subsurface lesions remain challenging in minimally invasive surgery, particularly when lesions lack distinctive visual signatures and reside beyond the tissue surface. Here we introduce MANTIS, a bio-inspired Multimodal Autonomous Navigation and Tactile Interrogation System that unifies 120° wide-angle imaging, high-fidelity angle sensing, sub-millimeter 3D reconstruction and quantitative mechanical mapping within a single visio-tactile framework. These capabilities provide the geometric and mechanical basis for autonomous region-of-interest selection and targeted palpation, enabling non-destructive tissue interrogation and quantitative soft-tissue assessment. In vivo validation in a large-animal model showed that MANTIS can capture physiologically relevant respiratory motion, reconstruct vascularized gastric surfaces and localize an 8 mm subsurface liver lesion mimic through spatial force mapping. Together, these results establish a closed-loop visio-tactile strategy for three-dimensional tissue sensing and support more autonomous and intelligent MIS.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80909-7",
+    "checked_at": "2026-12-14T09:41:08.618136+00:00"
+  },
+  "10.1038/s41467-026-80665-8": {
+    "text": "Near-infrared (NIR) emitters have emerged as a promising candidate for night vision, telecommunications, and biomedical imaging. The employment of hybrid tandem light-emitting diodes that integrate quantum-dot and organic emissive subunits offers a promising route to achieve an external quantum efficiency (EQE) beyond 30%. However, the intrinsic difference of the different subunits prevents ideal voltage and efficiency additivity in series-connected hybrid tandem devices, arising from mismatched charge-transport characteristics and efficiency roll-off behaviors under identical current drive conditions. Here, we report a hybrid NIR tandem LED in which this challenge is addressed by selectively enhancing carrier injection and transport in the performance-limiting QLED subunit. Through molecular-level engineering of the electron-transporting layer and rational design of the charge-generation interface, the electrical characteristics of the QLED are tuned to achieve balanced current driving with an efficient NIR OLED subunit. As a result, the hybrid NIR tandem device exhibits near-ideal voltage addition and markedly enhanced electroluminescent performance, achieving a peak external quantum efficiency of 35% with highly stable NIR emission at 780 nm. This work establishes an effective design principle for overcoming current-driving imbalance in hybrid tandem architectures and advances the development of high-performance NIR light sources enabled by tandem integration.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80665-8",
+    "checked_at": "2026-12-14T09:41:09.159166+00:00"
+  },
+  "10.1038/s41467-026-79854-2": {
+    "text": "Potency determines the extent to which stem cells contribute to the generation of new tissue. In axolotls, muscle stem cells (MuSCs) display context-dependent lineage potential. Limb MuSCs remain strictly myogenic, whereas tail MuSCs expand potency during regeneration. Yet, the basis of this difference is unclear. Here, we show that ERK signaling governs the plasticity of MuSCs. We observe a sustained ERK activation in the tail MuSC lineage, but not in limb MuSCs. Prolonged ERK activity suppresses PAX7 and induces both tail and limb MuSCs towards fibroblast lineages. However, subsequent inhibition of ERK activity is essential for muscle generation and the transition of MuSCs-derived progenitors to fin fibroblast in the tail. In addition, we identify that the TGF-β/SMAD2 cascade acts as a downstream effector guiding MuSCs-derived progenitors towards trunk fibroblasts and chondrocytes during tail regeneration. These findings link injury-induced signaling dynamics to stem cell potency and help explain why axolotl limbs and tails regenerate differently.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79854-2",
+    "checked_at": "2026-12-14T09:41:09.646563+00:00"
+  },
+  "10.1038/s41467-026-81135-x": {
+    "text": "Deforestation and forest fires increased across Brazil in 2022 and 2023, but official emissions for these years will only be reported in the next Biennial Update Report. Here we independently replicate Brazil’s National Forest Reference Emission Level (FREL) and combine this accounting-based assessment with probabilistic inference, based on bootstrap resampling and Bayesian structural time series, to evaluate REDD+ performance before official reporting. Emissions exceeded the FREL by 246 million tons of CO 2 eq (37%) in 2022, reversing the reductions reported since 2006, and exceeded the range expected from 2017–2021 dynamics. In 2023, emissions fell 17 million tons of CO 2 eq below the FREL, about 23 times less than Brazil’s 2006–2020 average result. Simulating a modified FREL that includes fires outside managed forest lands and geometric selective logging (used as a proxy for legal logging) raises the baseline by 8.3% and indicates that only 39% of degradation emissions are currently reported.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81135-x",
+    "checked_at": "2026-12-14T09:41:10.168720+00:00"
+  },
+  "10.1038/s41467-026-79895-7": {
+    "text": "Photocatalytic CO 2 reduction to C 2 H 4 remains challenging due to inefficient multielectron transfer and C-C coupling. Here, we establish inter-site proximity as a key geometric descriptor governing product selectivity by integrating Cu single atoms and Pd nanoclusters on crystalline red phosphorus nanosheets. At Cu-Pd separations below approximately 3 Å, Cu 1 promotes CO 2 activation and hydrogenation, while Pd NC supplies reactive hydrogen and facilitates C-C coupling. Larger separations favor CO formation. This proximity-driven synergy enables a C 2 H 4 production rate of 525.8 μmol g −1 h −1 , evaluations against state-of-the-art systems reveal a turnover frequency of 2.54 h −1 , 81.8% product selectivity, and 94.6% electron selectivity without sacrificial agents. An outdoor prototype (0.25 m 2 ) further achieves 370 μmol C 2 H 4 within 5 h under natural sunlight. These results establish atomic-scale proximity engineering as a promising strategy for selective solar-driven CO 2 conversion to multicarbon products.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79895-7",
+    "checked_at": "2026-12-14T09:41:10.639941+00:00"
+  },
+  "10.1038/s41467-026-80234-z": {
+    "text": "Core-shell heterostructures have emerged as a promising strategy for enhancing the stability and tailoring the optoelectronic properties of halide perovskites. However, achieving stable epitaxial core-shell interfaces without extensive halide interdiffusion remains a major challenge, particularly for ionically immiscible and strongly lattice-mismatched perovskites. Here, we report the epitaxial synthesis of core-shell CsPbCl 3 @CsPbI 3 heterostructures that overcome a lattice mismatch exceeding 10% via a synergistic vapor-solid anion exchange process, which couples rapid vapor-driven surface exchange and thermally activated solid-state halide transport. We reveal an epitaxial nanoscale interface with a small twist angle that minimizes interfacial energy arising from lattice mismatch. Interfacial strain is further accommodated by anisotropic [PbI 6 ] 4− octahedral tilting in the CsPbI 3 shell. The resulting core-shell heterostructures exhibit modified band structures, suppressed exciton-phonon coupling, reduced exciton binding energy, and prolonged carrier lifetime compared to CsPbI 3 . Importantly, the CsPbCl 3 @CsPbI 3 heterostructures deliver improved thermal, photo-, and environmental stability, overcoming the intrinsic phase instability of CsPbI 3 . Our findings establish epitaxy in highly lattice-mismatched perovskites and strain engineering as effective strategies for constructing stable high-performance core-shell semiconductor heterostructures.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80234-z",
+    "checked_at": "2026-12-14T09:41:11.207902+00:00"
+  },
+  "10.1038/s41467-026-80842-9": {
+    "text": "Heterogeneous integration with two-dimensional materials offers a compelling route towards efficient opto-to-electric conversion in lithium niobate (LiNbO 3 ). However, scalable implementations are still hindered by process-induced contamination and limited integration scalability. Here, we achieve 4-inch LiNbO 3 /Bi 2 Se 3 heterostructures via van der Waals epitaxy, and subsequently fabricate a wafer-scale 256 × 256 device array using conventional alignment ultraviolet photolithography. The resulting high-quality interfaces enable efficient light–matter interaction, leading to a 242.9-fold enhancement in pyroelectric charge transport owing to the high conductivity of Bi 2 Se 3 . Concurrently, pyroelectric doping from LiNbO 3 modulates the Seebeck coefficient of Bi 2 Se 3 and boosts the bias-sensitive photoresponse by 122.8-fold. This complementary integration allows room-temperature broadband detection from solar-blind ultraviolet to long-wave infrared (255 nm – 9.7 μm) and thermally reversible photocurrent polarity, with detectivity surpassing that of state-of-the-art thermal detectors, resulting in robust imaging capabilities against adverse weather conditions, as well as vector in sensor logic operations. Based on the broadband detection and position sensitive logic functions, an intelligent emergency warning and obstacle-avoidance system was innovated. This work establishes a wafer-scale complementary integration paradigm for LiNbO 3 and intelligent optoelectronics.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80842-9",
+    "checked_at": "2026-12-14T09:41:11.676171+00:00"
+  },
+  "10.1038/s41467-026-80593-7": {
+    "text": "Pathogen entry and intracellular survival within host cells critically require breaching host membranes. Here, we identify the conserved fungal protein HscA as a cross-kingdom effector in human and plant pathogens. This function depends on a single tyrosine residue in the C-terminal domain. This residue is predicted to stabilize a conformation that contributes to phagosomal damage. The human host protein p11, a negative regulator of the degradative phagosome function, is anchored by HscA to phagosomes, thereby facilitating engagement of the ESCRT- and annexin-mediated repair machinery. Functional analyses combined with phylogenetic re.construction reveal that, although HscA is broadly conserved across fungi, effector activity evolved independently in multiple pathogenic lineages. We demonstrate this activity in the human pathogens Aspergillus fumigatus , Candida albicans , and Candida glabrata , as well as the plant pathogen Ustilago maydis . These findings suggest the convergent evolution of pathogenic HscA variants driven by similar host-derived selective pressures. They reveal a shared molecular strategy underlying fungal pathogenicity and identify HscA as a potential target for broad-spectrum antifungal interventions.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80593-7",
+    "checked_at": "2026-12-14T09:41:12.718113+00:00"
+  },
+  "10.1038/s41467-026-81134-y": {
+    "text": "Coastal reclamation converts marine areas into artificial land to accommodate urbanization, posing serious threats to fragile coastal ecosystems. However, the global pattern, temporal trajectory, and ecological consequences of these reclamation activities remain poorly understood. Here, we map high-resolution dynamics of global coastal reclamation from 1985 to 2020 and assess their impacts on biodiversity and carbon stocks using long-term satellite observations. We show a total reclaimed area of 14,902 km 2 (95% CI: 14,192-15,612), widespread across 103 coastal countries and showing a consistent increasing trend over the past 35 years. Port development (33%) and aquaculture (32%) are identified as the dominant drivers. Coastal reclamation has overlapped the habitat of 11% (8%–13%) of globally threatened species and cause an estimated loss of 109 (89-128) Tg C in carbon stocks. Our findings reveal the fingerprint of human expansion into the ocean and provide valuable guidance for biodiversity conservation and blue carbon management.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81134-y",
+    "checked_at": "2026-12-14T09:41:13.378729+00:00"
+  },
+  "10.1038/s41467-026-79894-8": {
+    "text": "Dopaminergic neurons have extensive neuritic arbors therefore local protein synthesis is required. Familial PD risk gene PARK 7 (DJ-1) is a key regulator of ATP synthase and of dopaminergic growth and survival. We now find that inhibition of ATP synthase function abrogates protein synthesis in dopaminergic (mesDA) neuronal processes, and that DJ-1 is a mRNA binding protein (RBP) for F1FO ATP synthase β subunit (ATP β) mRNA. DJ-1 localizes ATP β mRNA to neuronal processes both in vitro and in the striatum, therefore lack of DJ-1 causes a low amount of neuritic ATP β mRNA and protein, signifying loss of ATP synthase. DJ-1-/- cells enter a senescent-like state characterized by downregulation of electron transport, re-organization of the mitochondrial inner membrane, and low protein synthesis rate. Protein synthesis rate is also reduced in the DJ-1-/- mouse striatum. DJ-1-/- mesDA mouse neurons show reduced mitochondrial membrane potential and ATP levels, reduced axonal arborization, low releasable dopaminergic synaptic vesicle numbers and reduced neuronal growth. Over-expression of ATP β rescues these defects. We conclude that the RBP function of DJ-1 for ATP β mRNA and the amount of ATP β itself create a metabolic environment that optimizes local signal-induced protein synthesis and neuritic arborization.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79894-8",
+    "checked_at": "2026-12-14T09:41:13.871161+00:00"
+  },
+  "10.1038/s41467-026-80323-z": {
+    "text": "The m aintenance of c arboxysome d istribution (Mcd) system comprises McdA and McdB, which organize carboxysomes to ensure their inheritance and promote efficient carbon fixation. McdA, a ParA/MinD-family ATPase, forms dynamic nucleoid gradients that position McdB-bound carboxysomes. Although interactions between ParA/MinD ATPases and their partner proteins are generally attributed to N-terminal basic residues, the molecular basis of McdA–McdB interaction remains unknown. Here, we show that the N-terminal 20 residues of Halothiobacillus neapolitanus McdB are important for McdA interaction and identify residues whose substitution produces distinct carboxysome organization phenotypes. Notably, the hydrophobic residue leucine 8 was critical for McdA binding; its substitution phenocopied an mcdB deletion, causing carboxysomes to cluster and become nucleoid-excluded at the cell poles. Lysine 7 of McdB was also critical for McdA interaction, but substitutions at this site or at the interacting McdA residue E188 produced dynamic positioning of a single carboxysome cluster at mid-nucleoid. This “positioning without partitioning” phenotype also resulted from substituting hydrophobic residues predicted to interact weakly with McdA or from decreasing cellular McdAB levels. The data suggest that reducing McdA–McdB interaction strength and/or frequency permits positioning of a carboxysome cluster on the nucleoid but not partitioning of individual carboxysomes. We propose that cargo positioning and partitioning are separable functions within the ParA/MinD family: weak or infrequent partner interactions can support positioning, whereas effective partitioning requires interactions sufficient to overcome cargo self-association.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80323-z",
+    "checked_at": "2026-12-14T09:41:14.361033+00:00"
+  },
+  "10.1038/s41467-026-80398-8": {
+    "text": "Aberrant activation of macrophages is crucial for driving inflammatory and immune disorders. Previously, we uncovered 17β-hydroxysteroid dehydrogenase 7 (17β-HSD7) as a regulator of macrophage lipid metabolism. Here, we further explore the molecular function of 17β-HSD7 in response to lipopolysaccharide stimulation. We show that 17β-HSD7 localizes to the mitochondria and favors the recruitment of Cullin5 (CUL5) to promote K48-linked NADH dehydrogenase ubiquinone Fe-S protein1 (NDUFS1) ubiquitination at K289/K311, ultimately impairing oxidative phosphorylation (OXPHOS) and enhancing macrophage proinflammatory activation. To confirm the role of macrophage 17β-HSD7 in vivo, we establish LPS/D-GalN-induced inflammatory acute liver injury as well as high-fat and high-cholesterol diet-induced chronic metabolic dysfunction-associated steatohepatitis in male mice, and show that macrophage 17β-HSD7-deficiency ameliorates the inflammatory profile by improving OXPHOS. Thus, we describe a 17β-HSD7-dependent mechanism of macrophage proinflammatory activation, and propose 17β-HSD7 as a possible target for macrophage-mediated inflammatory diseases.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80398-8",
+    "checked_at": "2026-12-14T09:41:14.846264+00:00"
+  },
+  "10.1038/s41467-026-80157-9": {
+    "text": "Functional adipose tissue is critical to metabolic homeostasis, the development of which occurs through combined hyperplastic expansion of adipocyte number and adipocyte hypertrophy. Here, we merge stable isotope tracer measurements of adipogenesis with cell cycle analyses of murine adipocyte progenitor (AP) cells, demonstrating an early postnatal hyperplastic-to-hypertrophic growth transition. Through integrated bulk and single-cell transcriptomics, we identify insulin-like growth factor 2 (IGF2) as a lead candidate regulator of AP cells in the early postnatal period. AP-targeted Igf2 genetic loss of function in mice impairs postnatal AP proliferation and adipose growth leading to adipose dysfunction that persists into adulthood and with diet-induced obesity. Conversely, AP-targeted gain of Igf2 preserves systemic metabolic function despite increased diet-induced weight gain and adiposity in male mice. This study suggests that AP cells early in life integrate genetic and metabolic cues through IGF2 to regulate their proliferation and functional adipose development, critical for long-term metabolic resilience.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80157-9",
+    "checked_at": "2026-12-14T09:41:15.272113+00:00"
+  },
+  "10.1038/s41467-026-79567-6": {
+    "text": "Prostate cancer remains a leading cause of cancer-related death in men, largely due to the immunosuppressive tumor microenvironment (TME) that limits effective therapy. Here, we identify a population of specific tumor-associated non-classical monocytes (staNC-Mo) that drives immune suppression in metastatic prostate adenocarcinoma with MYC amplification and PTEN loss. Tumor-intrinsic mitochondrial stress promotes heat shock protein 60 (HSP60)-dependent activation and expansion of staNC-Mo through a feed-forward inflammatory circuit involving Toll-like receptor 4 (TLR4), granulocyte colony-stimulating factor (G-CSF), and transforming growth factor-β1 (TGF-β1). Phagocytosis of apoptotic tumor cells induces a senescent, immunosuppressive staNC-Mo state that impairs both innate and adaptive antitumor immunity while sustaining tumor progression. Genetic and pharmacologic disruption of this pathway reduces staNC-Mo accumulation, alleviates immune suppression, and inhibits tumor growth. These findings identify staNC-Mo as key regulators of the prostate cancer TME and reveal therapeutic opportunities for advanced prostate cancer.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79567-6",
+    "checked_at": "2026-12-14T09:41:15.696617+00:00"
+  },
+  "10.1038/s41467-026-79926-3": {
+    "text": "Widespread failure of dihydroartemisinin–piperaquine in Cambodia, driven by multidrug-resistant Plasmodium falciparum KEL1/PLA1, prompts a nationwide switch to artesunate–mefloquine (ASMQ) plus a single low-dose of primaquine (SLDPQ). Here, we evaluate the impact of this policy using therapeutic efficacy studies, cross-sectional surveys, phenotypic drug susceptibility assays, resistance genotyping and whole-genome sequencing of parasites collected in 2016–2022. Among 539 patients, ASMQ maintains high efficacy, with day-42 cure rates of 98.2–100% and three recrudescences associated with pfk13 mutations and pfmdr1 amplification. Following ASMQ + SLDPQ deployment, piperaquine (PPQ) resistance declines rapidly, pfpm2/3 amplifications disappear, and PPQ survival rates decrease markedly. Although mefloquine susceptibility initially declines, pfmdr1 -multicopy parasites fail to persist and susceptibility subsequently improves. Genomic analyses show collapse of the KEL1/PLA1 lineage after 2018, with only a few, drug-susceptible, lineages persisting. These findings are consistent with a contribution of ASMQ + SLDPQ to the decline of multidrug-resistant P. falciparum .",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79926-3",
+    "checked_at": "2026-12-14T09:41:16.290329+00:00"
+  },
+  "10.1038/s41467-026-80186-4": {
+    "text": "Purkinje cells are specialized cardiomyocytes coordinating rapid electrical propagation for synchronized heart contraction. Although these cells were described over a century ago, their molecular and cellular features under physiological conditions and after myocardial infarction are not fully understood. Here we show that single nucleus transcriptome sequencing identifies three types of Purkinje cells in adult male mice, including standard, transitional, and lymphatic endothelial cell-like Purkinje cells. Importantly, Purkinje cells are equipped with submembranous vesicles and exhibit potential functions, particularly after myocardial infarction, including regulating cardiomyocyte survival, extracellular matrix formation, cell migration and angiogenesis. Reelin, a secreted protein, is identified as a marker of lymphatic endothelial cell-like Purkinje cells. Reelin derived from induced Purkinje-like cells not only promotes cardiomyocyte survival but also suppresses hypoxia-induced fibrosis-related gene expression in fibroblasts. These findings suggest that beyond their known modulation of electrical properties, Purkinje cells play a multifaceted role and participate in cardiac remodeling after myocardial infarction.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80186-4",
+    "checked_at": "2026-12-14T09:41:17.030582+00:00"
+  },
+  "10.1038/s41467-026-79931-6": {
+    "text": "A long-standing perception holds that inherent losses in plasmonic platforms prevent their sensitivity and resolution from being fully exploited for robust quantum technologies. We overturn this paradigm by presenting a scalable protocol for quantum plasmonic sensing with up to thirty particles, achieving exponential quantum enhancements that grow with the number of particles extracted from classical plasmonic fields. This approach is experimentally realized on a plasmonic gas sensor, achieving a more than two-order-of-magnitude reduction in the time required to detect hydrogen, even under substantial noise and loss. Such performance is critical for safety and energy applications, given hydrogen’s flammability and its role as a clean energy carrier. Our protocol enables quantum enhancements across plasmonic platforms, laying the foundation for scalable and robust quantum technologies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79931-6",
+    "checked_at": "2026-12-14T09:41:17.478272+00:00"
+  },
+  "10.1038/s41467-026-80560-2": {
+    "text": "Carbonate melts have been proposed as a plausible origin for high conductivity anomalies in the oceanic asthenosphere. However, previous estimates of carbonate melt fractions from electrical conductivity were largely based on simplified olivine–carbonate melt models without considering orthopyroxene (Opx). Here we experimentally measured the electrical conductivity of olivine–carbonate melt and olivine–Opx–carbonate melt systems under asthenospheric temperature–pressure conditions. Our results show that the presence of Opx significantly reduces the electrical conductivity of carbonate melt–bearing systems. Consequently, a carbonate melt fraction range of ~ 0.41–0.59 vol%, higher than previous results of ~ 0.10–0.30 vol%, is estimated to explain the anomalously high conductivity of ~ 10 –1 S/m observed at depths < 120 km in the oceanic asthenosphere. At greater depths (~150–250 km), the moderate conductivity of ~ 10 –1.5 S/m can be explained by ~ 0.10–0.14 vol% carbonate melt, broadly consistent with independent petrological and geochemical constraints.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80560-2",
+    "checked_at": "2026-12-14T09:41:17.911697+00:00"
+  },
+  "10.1038/s41467-026-80130-6": {
+    "text": "The Integrated Stress Response (ISR) couples cellular stress sensing to translational control, playing a critical role in the homeostatic regulation of cell health. However, prolonged and unmitigated ISR activation becomes maladaptive and drives the progression of a wide range of pathologies, including cognitive decline. Pharmacological inhibition of the ISR with the small, drug-like molecule ISRIB has proven remarkably effective in reversing cognitive deficits and pathology in animal models, highlighting its potential for therapeutic intervention in humans. We engineered an allele-specific ISRIB analog (mISRIB) that selectively targets a cognate, mutant form of eIF2B, the molecular target of ISRIB, without affecting wild-type eIF2B. Notably, mISRIB treatment in mice homozygous for the eIF2B mutant allele enhances synaptic plasticity and long-term memory. Together, our results confirm the on-target mechanism underlying ISRIB’s cognitive benefits and establish a chemical-genetic system designed to dissect the ISR’s contributions in complex cellular networks, such as those governing brain function, with precise temporal and cellular resolution.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80130-6",
+    "checked_at": "2026-12-14T09:41:18.379801+00:00"
+  },
+  "10.1038/s41467-026-80236-x": {
+    "text": "Meeting the food demands of a growing global population remains a critical challenge. Diversified cropping systems (here, intercropping or rotation of multiple crops) are widely proposed as a pathway toward sustainable intensification, yet their global yield benefits and environmental suitability remain uncertain. Here, through a global meta-analysis synthesizing 5822 field-based paired yield comparisons from 747 studies, we show that diversified cropping increased yields of major staple crops by 12% (intercropping) and 11% (rotation) compared to monocultures. The dominant drivers differ between the two strategies: for intercropping, yield benefits are primarily driven by mean annual temperature, whereas duration is the dominant predictor for rotation. Intercropping and rotation show divergent yield responses under the same environmental conditions, highlighting the need to select the optimal strategy based on local contexts. Machine learning models project that, under optimal conditions, locally tailored implementation of intercropping and crop rotation could achieve global average yield gains of 18% for maize, 34% for wheat, and 38% for rice. Our synthesis reveals the substantial potential of context-specific diversification strategies to advance food security, delivering actionable insights for policy and practice.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80236-x",
+    "checked_at": "2026-12-14T09:41:18.856293+00:00"
   }
 }
