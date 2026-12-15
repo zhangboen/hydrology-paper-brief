@@ -12612,5 +12612,383 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s41467-026-80236-x",
     "checked_at": "2026-12-14T09:41:18.856293+00:00"
+  },
+  "10.1038/d41586-026-04040-9": {
+    "text": "A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04040-9",
+    "checked_at": "2026-12-15T15:44:01.635283+00:00"
+  },
+  "10.1038/d41586-026-04036-5": {
+    "text": "Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04036-5",
+    "checked_at": "2026-12-15T15:44:02.154177+00:00"
+  },
+  "10.1038/d41586-026-04069-w": {
+    "text": "We asked scientists at the world’s biggest AI research conference for their predictions.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04069-w",
+    "checked_at": "2026-12-15T15:44:13.820432+00:00"
+  },
+  "10.1038/d41586-026-03728-2": {
+    "text": "Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week’s pick from the Nature archive. Snippets from Nature’s past.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03728-2",
+    "checked_at": "2026-12-15T15:44:29.464475+00:00"
+  },
+  "10.1038/d41586-026-04079-8": {
+    "text": "The firm's latest papers claim to solve famous problems in number theory using connections to computer science.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04079-8",
+    "checked_at": "2026-12-15T15:44:58.527215+00:00"
+  },
+  "10.1038/d41586-026-04108-6": {
+    "text": "Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS, the biggest conference in probably the most influential field of science right now — artificial intelligence.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04108-6",
+    "checked_at": "2026-12-15T15:46:38.032607+00:00"
+  },
+  "10.1038/d41586-026-04037-4": {
+    "text": "Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04037-4",
+    "checked_at": "2026-12-15T15:46:39.022917+00:00"
+  },
+  "10.1038/d41586-026-04039-2": {
+    "text": "Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to protect communities.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04039-2",
+    "checked_at": "2026-12-15T15:47:04.863971+00:00"
+  },
+  "10.1038/d41586-026-04038-3": {
+    "text": "An impassioned, provocative and wide-ranging account asks how increasingly smart machines are threatening democracy.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04038-3",
+    "checked_at": "2026-12-15T15:47:05.323361+00:00"
+  },
+  "10.1038/d41586-026-03458-5": {
+    "text": "The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03458-5",
+    "checked_at": "2026-12-15T15:47:13.754992+00:00"
+  },
+  "10.1038/d41586-026-04033-8": {
+    "text": "Loss of the measles-free status for the United States must be a turning point for global conversations that aim higher.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04033-8",
+    "checked_at": "2026-12-15T15:47:14.294406+00:00"
+  },
+  "10.1038/s41467-026-79873-z": {
+    "text": "Cellular signal processing performs reliably despite molecular noise. Mutual information (MI) is widely used to quantify signaling fidelity, capturing how well outputs discriminate input states. However, it fails to capture whether the output preserves the statistical structure of the input, a property crucial in morphogen patterning and dose-dependent signaling. To address this gap, we introduce the 2-Wasserstein distance (2-WD), which provides a geometric basis for comparing input and output distributions. We define MI as informational fidelity (INF) and the inverse of the 2-WD as geometric fidelity (GMF). Applying this dual-fidelity framework to canonical regulatory motifs under a Gaussian channel approximation reveals topology-dependent trade-offs: coherent feed-forward loops can perform well in both dimensions, whereas feedback architectures reduce INF to enhance GMF. Experimental analysis of tumor necrosis factor signaling reveals dual-fidelity behavior qualitatively consistent with feedback regulation. RAS-MAPK data analysis further shows that jointly considering INF and GMF better characterizes intracellular signal relay than INF alone. Our results thus indicate that these signaling behaviors are not fully characterized by MI alone; instead, distributional correspondence provides a complementary dimension of signaling fidelity. Our study provides a practical framework for analyzing natural networks and guiding the design of task-specific synthetic circuits.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79873-z",
+    "checked_at": "2026-12-15T15:49:52.500671+00:00"
+  },
+  "10.1038/s41467-026-80413-y": {
+    "text": "Precise control of crystallographic orientation across length scales remains a central challenge in materials synthesis and processing. Here we report a bottom-up cryochemical strategy that marries directional solvent crystallization with reticular chemistry to guide crystallographic orientation in centimeter-scale, free-standing two-dimensional covalent organic frameworks (2D COFs) monoliths. Directional freezing organizes amorphous oligomeric precursors into an anisotropic scaffold. Subsequent in situ crystallization, facilitated by dynamic covalent bond exchange and layer reorganization, develops crystalline order within this inherited architecture, yielding COF layer planes preferentially parallel to the freezing axis. Steering the freezing direction guides both framework orientation and micrometer-scale channel alignment, while varying cooling conditions tunes microchannels dimension. These controls enable spatially organized hierarchical architectures within a single monolith. This work establishes solvent freezing as a macroscopically controllable organizing field for guiding the emergence of crystallographic orientation from amorphous molecular building blocks in synthetic materials manufacturing.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80413-y",
+    "checked_at": "2026-12-15T15:49:53.232661+00:00"
+  },
+  "10.1038/s41467-026-80484-x": {
+    "text": "The spread of antimicrobial resistance is commonly associated with the dissemination of antibiotic resistance genes (ARGs) via horizontal gene transfer. However, whether resistance is organized, mobilized and selected as higher-order genetic units in phage-mediated contexts remains unclear. We developed ARG-DPLM, a dual protein language model framework enabling sensitive identification of divergent ARGs. Applying this framework to 1722 human gut metagenomic samples spanning the Human Development Index (HDI) gradient, we constructed a global atlas of phage-associated resistance determinants. Our analyses reveal that temperate phages, especially prophages, represent the predominant genomic contexts harbouring phage-associated ARGs, with increased representation of prophage-associated viral genomes in high-HDI populations. ARGs are not randomly distributed but are organized into modular resistance islands tightly coupled with mobile genetic elements (MGEs), forming composite units with a division of functional roles. Across the HDI gradient, phage-associated resistance islands exhibited distinct compositional profiles, with multidrug resistance remaining predominant, but significant variation emerged in phage-related MGE modules, glycopeptide resistance, and several lower-abundance resistance genes. Together, these findings support a modular framework for understanding phage-associated resistance organization and highlight the importance of incorporating mobile genetic contexts into global antimicrobial resistance surveillance.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80484-x",
+    "checked_at": "2026-12-15T15:49:53.616223+00:00"
+  },
+  "10.1038/s41467-026-80392-0": {
+    "text": "Utility-scale photovoltaics (USPV) are expanding rapidly, but their evolution remains poorly resolved because existing inventories lack panel-level spatial and temporal detail. Here we combine deep learning with sub-meter remote sensing imagery to revisit their development across China from 2000 to 2021 by delineating individual panels, classifying panel types and estimating construction dates. We find that land use efficiency (LUE) has increased by 29.9%, primarily owing to improvements in panel efficiency. By contrast, the power generation potential of newly built plants declines across most regions after 2011, consistent with the shrinking availability of high-solar-resource sites. We quantify this divergence between technological performance and resource quality using a performance-resource index to inform future deployment. Moreover, conventional unrefined inventories can overestimate LUE by 25.8%. These findings reveal how technological gains and resource constraints have jointly shaped USPV development and highlight the importance of panel-level observations for future planning.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80392-0",
+    "checked_at": "2026-12-15T15:49:54.042870+00:00"
+  },
+  "10.1038/s41467-026-80385-z": {
+    "text": "Natural Killer cell function is mediated by paired activating and inhibitory Killer cell Immunoglobulin-like Receptor (KIR) binding to their cognate ligands. However, the molecular rules of activating KIR recognition of peptide-HLA remain unclear. By undertaking binding and cellular activity assays across a broad panel of peptide-HLAs, we show five KIR2DS receptors to possess a variable degree of peptide selectivity in the context of hierarchical HLA-C allomorph recognition. Ten ternary crystal structures of KIR2DS1, KIR2DS2 and KIR2DS4 with peptide-HLA-C complexes reveal two distinct molecular mechanisms underpinning KIR2DS reactivity. Firstly, peptide reactivity is dictated by the extent and nature of interactions with any given HLA-C allomorph. Secondly, peptides harbouring a P8-Trp are recognised by a distinct ‘ball-and socket’ interaction that perturbs the KIRD2S-HLA-C interface, resulting in altered conventional HLA-C1/C2 group specificity. Accordingly, we provide a structural basis of KIR2DS reactivity towards peptide-HLA-C ligands.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80385-z",
+    "checked_at": "2026-12-15T15:49:54.483120+00:00"
+  },
+  "10.1038/s41467-026-80657-8": {
+    "text": "The amygdala contributes to threat evaluation within human defensive circuitry, but whether modulating its activity alters decision-making under threat remains unclear. We use amygdala-targeted, low-intensity transcranial focused ultrasound stimulation in two experiments. In a resting-state functional magnetic resonance imaging experiment involving 20 participants, stimulation reduces amygdala connectivity with the affective network and increases connectivity with lateral prefrontal regions. In a double-blind, randomised, sham-controlled virtual reality experiment involving 111 participants, stimulation reduces premature escape and promotes goal-directed foraging when an approaching threat diverts, while preserving escape during a direct attack. These behavioural changes are accompanied by lower momentary anxiety in divert trials and greater heart-rate deceleration across conditions. Reduced momentary anxiety statistically mediates the improvement in behaviour. Individuals with higher baseline anxiety show greater benefit from stimulation. These findings provide evidence that non-invasive amygdala neuromodulation promotes calmer affective states and context-sensitive defensive decisions in humans, clarifying the causal role of the amygdala under threat.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80657-8",
+    "checked_at": "2026-12-15T15:49:54.884229+00:00"
+  },
+  "10.1038/s41467-026-80242-z": {
+    "text": "Impaired alveolar bone regeneration following injury severely compromises oral function, yet the underlying mechanisms remain incompletely understood. This study focuses on how natural killer (NK) cells regulate fibroblast fate during this process. Using single-cell RNA sequencing, pseudotime analysis, cell–cell interaction analysis, and genetic mouse models, we constructed a dynamic cellular atlas of alveolar bone repair. NK cells exert temporally distinct inhibitory effects on fibroblast differentiation across repair phases. In the early callus formation stage, infiltrating NK cells secrete interferon-gamma (IFN-γ), which acts on Sfrp2 + fibroblasts to promote their differentiation into Inhba + fibroblasts. The resulting Inhba + fibroblasts secrete fibroblast growth factor 7 (FGF7) and suppress osteogenic differentiation, fostering a pro-fibrotic environment. In the late remodeling stage, NK cells suppress bone formation by inducing pre-osteoblast apoptosis through Fas ligand (FasL). Experimental validation confirmed that Ifng knockout reduced the emergence of Inhba + fibroblasts and promoted bone formation, while treatment with the Fas/FasL antagonist Kp7-6 increased new bone volume. Clinical samples revealed INHBA + fibroblasts in inflammatory alveolar bone lesions. These findings suggest that temporally targeted modulation of NK cells or blockade of IFN-γ/FasL signaling may promote alveolar bone regeneration.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80242-z",
+    "checked_at": "2026-12-15T15:49:56.479292+00:00"
+  },
+  "10.1038/s41467-026-80120-8": {
+    "text": "With global population aging, cognitive impairment has become a major public health challenge. Current assessment approaches provide important information on cognitive function and disease-related pathology, but offer limited characterization of task-evoked physiological and behavioral responses associated with cognitive impairment. Here, we investigated task-evoked physiological and behavioral responses using a wearable sensing system that synchronously records electroencephalography, electrocardiography, speech, and video signals during structured cognitive tasks. A total of 1,385 community-dwelling adults aged 60 years or older were recruited from five administrative districts in Nanjing, China, and divided into an internal development cohort (n=831) and an external validation cohort (n=554). The system distinguished normal cognition from cognitive impairment, with areas under the receiver operating characteristic curve of 0.93 and 0.90 in the internal and external cohorts, respectively. These findings demonstrate the utility of wearable multimodal signals for accurate assessment of cognitive impairment. Importantly, different cognitive tasks elicit distinct physiological-behavioral features that contribute to cognitive impairment assessment and reflect distinct, complementary cognitive functions. These findings suggest that task-evoked wearable multimodal signals can provide process-level functional phenotyping information for cognitive impairment assessment, complementing conventional cognitive assessment.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80120-8",
+    "checked_at": "2026-12-15T15:49:56.866138+00:00"
+  },
+  "10.1038/s41467-026-81048-9": {
+    "text": "The clinical translation of resorbable medical devices fabricated using photochemical 3D printing has been limited by a lack of resorbable resins and a framework that is able to predict changes in mechanical properties during network degradation. Measurements of mechanical property loss over time under simulated physiological conditions reveal that the incorporation of silyl ether-based crosslinks affords rapid, generalizable, and highly tunable degradation across three distinct 3D printed copolyester networks. We present a model that relates resin chemistry to network degradation kinetics, decouples diffusion- and hydrolysis-limited network changes and enables the prediction of mechanical properties during degradation. Collectively, this work outlines a versatile strategy for tuning degradation timelines in 3D printed networks and introduces a predictive framework for the design of next-generation resorbable medical devices.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81048-9",
+    "checked_at": "2026-12-15T15:49:58.015800+00:00"
+  },
+  "10.1038/s41467-026-81093-4": {
+    "text": "Interfacial water critically shapes electrochemical processes, yet limited structural understanding sustains debate over its reaction-favorable features. A key gap is routinely treating interfacial water as spatially homogeneous and independent of local electrode composition, an oversimplification arising from the difficulty of spatially resolving its intrinsically weak signals. Here, we spatially map interfacial water structures and reveal that multicomponent electrodes generate heterogeneous interfacial water structures, which shape local hydrogen evolution activity. This framework refines the conventional homogeneous-interface picture into water-poor and water-rich regions governed by contrasts in the potential of zero charge among local electrode components. Crucially, the water-poor regions simultaneously enable H-down water reorientation and enhanced Grotthuss-type OH − transport, thereby integrating two reaction-favorable interfacial features previously considered difficult to reconcile. Overall, the heterogeneous interfacial water framework advances a more realistic picture of interfacial structure and establishes a design principle for optimizing the hydrogen evolution reaction and broader aqueous electrochemical processes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81093-4",
+    "checked_at": "2026-12-15T15:49:58.617653+00:00"
+  },
+  "10.1038/s41467-026-81121-3": {
+    "text": "Leading theories of episodic memory argue that when events from the past are remembered, temporally-adjacent events are also reinstated (‘temporal context reinstatement’). However, direct evidence for temporal context reinstatement is surprisingly limited. Here, we tested for temporal context reinstatement in a human functional magnetic resonance imaging (fMRI) continuous recognition memory experiment in which natural scene images were repeatedly encountered. For the original encounter with each scene, we defined its temporal context as the visual content of temporally-adjacent scenes. Using voxelwise encoding models, we tested whether fMRI activity patterns evoked when a scene was re-encountered carried information about the original encounter’s temporal context. Indeed, we found robust temporal context reinstatement within high-level visual cortex (lateral occipitotemporal cortex; LOTC), despite the fact that reinstated content was entirely incidental to task demands. However, temporal context reinstatement only occurred when stimuli were successfully recognized, indicating that reinstatement was behaviorally-relevant, even if incidental. Finally, the strength of temporal context reinstatement in LOTC was correlated with the similarity of hippocampal activity patterns across encounters, suggesting distinct, but complementary, roles for the hippocampus and neocortex in reinstating temporal context information.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81121-3",
+    "checked_at": "2026-12-15T15:49:59.170846+00:00"
+  },
+  "10.1038/s41467-026-80521-9": {
+    "text": "High pathogenicity avian influenza H5N1 clade 2.3.4.4b has caused a panzootic of devastating impact to poultry and wildlife globally. The Australian continent and broader Oceania until recently remained the last major region without confirmed detections. Here we report the first H5N1 clade 2.3.4.4b detections from two live seabirds - a Brown Skua and a Southern Giant Petrel - found on the south coast of Western Australia in June 2026. Virus genome sequencing shows that both viruses are most closely related to H5N1 viruses recently detected on sub-Antarctic islands in the Southern Indian Ocean. In time-calibrated phylogeographic analyses, both viruses sampled in Western Australia cluster with viruses from Heard Island, a sub-Antarctic external territory of Australia. Ancestral location reconstruction also identifies Heard Island as the most probable source location, although unsampled intermediate locations cannot be excluded. The two Western Australian detections are estimated to be independent incursions from Heard Island, rather than local transmission on mainland Australia. These detections reveal a Southern Ocean pathway of recurrent H5N1 incursions into Australia, demonstrating the value of rapid genomic surveillance during emerging wildlife disease events.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80521-9",
+    "checked_at": "2026-12-15T15:49:59.601475+00:00"
+  },
+  "10.1038/s41467-026-80666-7": {
+    "text": "Chimeric antigen receptor (CAR) T cell therapy has achieved substantial success in hematologic malignancies but remains less effective in solid tumors. Here, we identify the rate-limiting enzyme in catecholamine biosynthesis, tyrosine hydroxylase (TH), as a regulator of CAR T cell function. In human EGFRvIII-directed CAR T cells, TH knockdown (KD) or knockout enhances antigen-induced activation, cytokine secretion and tumor cell killing in vitro. Using bulk RNA-sequencing, we find TH KD in human CAR T cells to be associated with progenitor- and persistence-associated transcriptional features. Mechanistically, TH KD reduces extracellular concentrations of the catecholamine norepinephrine, while exogenous norepinephrine treatment partially attenuates functional and phenotypic differences. In vivo, TH KD in EGFRvIII-directed CAR T cells suppresses tumor growth and enhances recipient survival in glioma mouse models; TH KD similarly increases anti-tumor efficacy of human GD2-directed CAR T cells in an osteosarcoma mouse model. Together, our findings highlight TH as a potential target for enhancing CAR T cell function in solid tumors.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80666-7",
+    "checked_at": "2026-12-15T15:50:00.020847+00:00"
+  },
+  "10.1038/s41467-026-80572-y": {
+    "text": "The locomotion capabilities of underwater robots for marine operations rely critically on the precision of flow sensors; however, conventional sensors face leakage risks at great depths and often lack sufficient resolution. In this study, we propose a bioinspired magnetic cilium sensor, whose sensing element comprises a permanent-magnet citric acid–polyvinyl alcohol hydrogel cilium that oscillates underwater flow. The resulting magnetic field changes are captured by a built-in tunnel magnetoresistance magnetic sensors array, ensuring intrinsic waterproofing. Complex features in the signal are extracted using a convolutional neural network–long short-term memory network (CNN-LSTM) model, achieving a velocity resolution of 0.1 mm/s and an angular resolution of 0.1° relative to water flow. Three magnetic cilium sensors are mounted on the upper, lower, and front surfaces of a commercial unmanned underwater vehicle. An interactive multimodal Kalman filter is employed to enable simultaneous motion posture detection and underwater positioning, with route planning that meets active positioning standards under static water conditions. These results highlight the strong potential of the MCS to deliver accurate underwater flow sensing and enhance the control and navigation capabilities of underwater robots.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80572-y",
+    "checked_at": "2026-12-15T15:50:00.453565+00:00"
+  },
+  "10.1038/s41467-026-80968-w": {
+    "text": "Thalamic inhibition and thalamocortical disconnection are crucial for anesthetic-induced unconsciousness. The thalamic reticular nucleus (TRN) is the major source of thalamic inhibition that controls thalamocortical interactions. However, its role in anesthetic-induced unconsciousness remains controversial. Here, we identified two functionally distinct populations of somatostatin (SST)-expressing neurons in the anterior and posterior TRN (aTRN SST and pTRN SST ) that exert opposite effects on propofol anesthesia in adult male mice. Lesion and chemogenetic manipulations indicated that aTRN SST neurons exhibited resistance to propofol-induced unconsciousness, whereas pTRN SST neurons facilitated this state. Fiber photometry combined with polysomnographic and electrophysiological recordings demonstrated their different responses to propofol, and also revealed reciprocal activity patterns during spontaneous sleep-wake cycles, suggesting that this functional dichotomy in TRN is not just drug-specific. Moreover, using optogenetics, we identified higher-order thalamic targets of TRN SST neurons involved in their heterogeneous functions in propofol anesthesia: aTRN SST neurons project to the intralaminar and mediodorsal thalamic nuclei, whereas pTRN SST neurons target the posterior medial thalamic nucleus. These results demonstrate that subregion-specific TRN SST neurons modulate propofol anesthesia in divergent manners via distinct neural pathways.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80968-w",
+    "checked_at": "2026-12-15T15:50:00.935566+00:00"
+  },
+  "10.1038/s41467-026-80480-1": {
+    "text": "Pathological cardiac hypertrophy is driven by extensive epigenetic reprogramming. Epigenetic therapies targeting the histone methyltransferase EZH2 hold promise for heart diseases, but are hindered by severe on-target toxicities due to EZH2’s housekeeping functions. Here, we identify an isoform-specific, pathogenic phosphorylation event of EZH2 with a potential to break through the bottleneck. We demonstrate that the pathogenicity of EZH2 in the stressed heart is primarily linked to its EZH2A, but not EZH2B, splice variant. EZH2A can be phosphorylated by STK38 at S76 among its unique 9 amino acids, which is enhanced under hypertrophic stimulation. Using Ezh2a S76A point-mutation mice and multi-omics profiling, we reveal that S76 phosphorylation licenses EZH2A to orchestrate a deleterious dual-transcriptional program. Canonically, S76-phosphorylated EZH2A heavily deposits H3K27me3 to silence critical metabolic and structural networks. Paradoxically, this phosphorylation enables EZH2A to act as an enzyme-independent transcription co-activator, interacting with TEAD1 and TEAD4 to propel a pro-hypertrophic gene reprogramming, while simultaneously engaging with AP-1 to activate the inflammatory cascade. Abolishing this single modification significantly reverses cardiac hypertrophy, metabolic collapse and sterile inflammation, conferring profound protection against pressure overload-induced heart failure. Our study establishes EZH2A_S76 phosphorylation as an epigenetic trigger of pathological hypertrophy, offering an unprecedented therapeutic for precision cardiovascular intervention.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80480-1",
+    "checked_at": "2026-12-15T15:50:20.861644+00:00"
+  },
+  "10.1038/s41467-026-81153-9": {
+    "text": "Phase transitions are prevalent phenomena observed in both materials and biological organisms, wherein molecular interactions govern the emergence of distinct phases and influence their properties. The ability to control such interactions can enable on-demand phase transitions and materials with advanced responsive properties. While conventional intermolecular forces commonly provide such control, continuously driven chemical processes may generate nonequilibrium interactions and phase transitions. Here, we show that an ongoing photoredox process creates a molecularly driven nonequilibrium bath, leading to Avrami-like molecular accumulation and aggregation. The photoredox solution produces measurable nonequilibrium responses in immersed passive colloids and solute molecules, including enhanced stochastic fluctuations, a light-dependent apparent interaction, and subsequent aggregation and phase transition. Building on this broad compatibility, we formulate material-flexible photoredox inks that enable spatially selective material patterning by direct laser writing (DLW). We report the direct fabrication of three-dimensional (3D) biomolecular architectures comprising deoxyribonucleic acid (DNA), proteins (bovine serum albumin, BSA) and enzymes by two-photon lithography at a spatial resolution of 250 nm.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81153-9",
+    "checked_at": "2026-12-15T15:50:21.483248+00:00"
+  },
+  "10.1038/s41467-026-80462-3": {
+    "text": "Self- and non-self-nucleic acids are recognized by the innate immune system. Although RNA – DNA hybrids generated through R-loop formation during transcriptional stress have been implicated in innate immune activation, their physiological significance remains incompletely understood. Here, we demonstrate that nucleolar stress caused by dysfunction of nucleolar proteins RRN3 and ribosomal proteins triggers the cytosolic accumulation of RNA – DNA hybrids derived from ribosomal DNA loci (ribo-RNA–DNA hybrids). These hybrids are generated in an XP protein-dependent manner and partially activate the cGAS and TLR3 pathways, leading to NF-κB activation without triggering IRF3 phosphorylation. As a result, ribo-RNA–DNA hybrids establish a primed state of innate immunity—termed “silent priming”—characterized by minimal basal cytokine production but enhanced responses to secondary stimulation. Importantly, cytosolic ribo-RNA–DNA hybrids increase in cells of Diamond-Blackfan anemia patients, certain cancer cells, and myeloid cells exposed to mRNA–LNP vaccines, correlating with enhanced inflammatory responses. These findings reveal a crucial role for nucleolar stress-induced accumulation of cytosolic ribo-RNA–DNA hybrids under pathological conditions, including genetic disorders and tumorigenesis, and mRNA–LNP vaccine-induced immune activation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80462-3",
+    "checked_at": "2026-12-15T15:50:22.139674+00:00"
+  },
+  "10.1038/s41467-026-81111-5": {
+    "text": "Efficient charge separation and transfer remain major challenges in photocatalysis due to rapid charge recombination. While nature utilizes multi-step relayed electron transfer to separate charges, mimicking this cascade in photocatalysts involves precise energetic and spatial engineering. Here, we report a relayed electron transfer strategy by anchoring single-atom Pd 1 onto Ni 3 O 16 clusters within Ni-TBAPy (1,3,6,8-tetrakis(4-carboxyphenyl)pyrene) metal-organic framework. Density functional theory calculations reveal that Pd 1 sites screened out from typical metals introduce energetically favourable states, creating a directed energy cascade from photoexcited ligands to metal clusters, and finally to Pd 1 centers. This relay mechanism effectively suppresses charge recombination. Consequently, the Pd 1 -Ni-TBAPy photocatalyst delivers a hydrogen evolution half-reaction rate for water splitting of 65.3 mmol·h −1 ·g −1 , with an apparent quantum efficiency of 43.2% at 420 ± 10 nm. Furthermore, a thin-film device achieves a hydrogen yield of 140 mmol m −2 h −1 . Here, we demonstrate the potential of relayed electron transfer in overcoming efficiency bottlenecks of solar-to-fuel conversion.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81111-5",
+    "checked_at": "2026-12-15T15:50:22.683315+00:00"
+  },
+  "10.1038/s41467-026-80081-y": {
+    "text": "Sexual reproduction in plants is closely associated with important ecological outcomes and functions, but how this is affected by strong warming (i.e., a threshold of 2 °C, relevant to the Paris Agreement) remains uncertain. Our meta-analysis of 1204 global observations finds that warming ( > 0 °C) effects on plant reproductive efforts and success are negatively correlated to water availability. Compared to mild warming (0-2 °C), strong warming ( ≥ 2 °C) decreases plant reproductive success in arid regions (potential evapotranspiration minus mean annual precipitation ≥ 0 mm). We further identify species and climate-dependent effects of warming on reproductive success: strong warming significantly increases five species’ reproductive success in cold-humid regions (potential evapotranspiration minus mean annual precipitation equals about-655 mm, mean annual temperature is about -2.3 °C), but significantly depresses 11 species’ reproductive success in arid regions with substantial water deficits (potential evapotranspiration minus mean annual precipitation equals about 583 mm). Ongoing global strong warming portends a decline in plant reproductive success potential and might lead to species loss in water-limited regions; integrating in situ experiments and reproductive economics spectrum into future climate studies is critical to the conservation and sustainability of ecosystems.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80081-y",
+    "checked_at": "2026-12-15T15:50:28.537508+00:00"
+  },
+  "10.1038/s41467-026-79967-8": {
+    "text": "The pathways contagions follow through social networks are often difficult to predict. Here, we develop a causal modeling framework that (i) simulates possible network pathways as contagions spread and (ii) predicts which edges and nodes are most impactful on diffusion. We find that if people require exposure to multiple peers to adopt a contagion (‘complex contagions’), the pathways that emerge often only work in one direction. This emergent directedness problematizes canonical theories. Weak ties - widely thought to facilitate cultural integration - prove, instead, to privilege diffusion from one community to another. Relatedly, emergent directedness disproportionately channels contagions from the periphery to the core, inverting standard centralities. Lastly, as networks rewire and grow, they are biased toward forming directed paths, but cultural factors (e.g., triadic closure) can curtail this bias, with implications for organizational strategy. These findings indicate that directed flow dynamics may be fundamental to collective behavior and cultural evolution.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79967-8",
+    "checked_at": "2026-12-15T15:51:21.629114+00:00"
+  },
+  "10.1038/s41467-026-80729-9": {
+    "text": "Plants shape niche and functional differentiation between rhizosphere and bulk soil microorganisms. However, the dominant forces driving the evolutionary transition from uncompetitive root colonizers (bulk soil inhabitants) to competitive rhizosphere inhabitants are still being questioned. In the present evolutionary experiment, serial passage of Bacillus amyloliquefaciens (a weak root colonizer strain) in root exudates in vitro improves metabolic competitiveness but fails to enhance its root colonization capacity. By contrast, in vivo evolution in the plant rhizosphere significantly strengthened bacterial root association, and was accompanied by elevated biofilm formation and indole-3-acetic acid production. Genome sequencing and mutant validation helped to further identify hotspot genes associated with rhizosphere adaptation. Overall, this study helps increase our understanding of what drives the evolutionary adaptation of bacteria to the rhizosphere.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80729-9",
+    "checked_at": "2026-12-15T15:51:30.791598+00:00"
+  },
+  "10.1038/s41467-026-80359-1": {
+    "text": "Preclinical models often have limited capacity to preserve the microenvironment, support dynamic culture, and provide standardized workflows for drug testing. Here we develop an automated high-throughput drug screening platform that integrates decellularized extracellular matrix hydrogels, microfluidic self-perfusion chips, and patient-derived microtumour clusters. Using an automated workstation, the platform cultures hydrogel-embedded microtissues and patient-derived microtumour clusters through pump-free, evaporation-driven medium renewal. We show that the platform maintains three-dimensional tumour architecture and selected microenvironment-associated features, enabling assessment of cytotoxic drug responses across patient-derived samples within three days. Side-by-side comparison of free drugs and liposomal formulations in this dynamic model reveals drug- and formulation-dependent efficacy-toxicity profiles. We find that in selected settings, liposomal formulations preserve antitumour efficacy while reducing toxicity to normal microtissues, resulting in higher calculated normal-to-tumour sensitivity ratios under the tested ex vivo conditions. This platform provides a standardized in vitro framework for cytotoxic drug screening, organ-specific toxicity profiling, and preclinical evaluation of drug delivery formulations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80359-1",
+    "checked_at": "2026-12-15T15:51:31.437641+00:00"
+  },
+  "10.1038/s41467-026-80057-y": {
+    "text": "Pathogens move autonomously, sense and respond to the host microenvironment to colonize, proliferate, and evade drugs; yet conventional nanoparticles rely on passive absorption and diffusion-the difference in movement behavior limits their therapeutic efficacy in controlling plant diseases. Here, we develop a metal-phenolic network-based conical nanomotor (ZnO@Ta-Cu(F)) that exhibits improved peroxidase-mimicking activity and responds to acidification and elevated H₂O₂ levels in infected plant tissues, thereby triggering localized chemical transformation of its asymmetric conical surface to convert chemical energy into directional motion and enabling autonomous migration. The ZnO@Ta-Cu(F) nanomotor integrates bioactivity enhancement, self-propelled delivery, and immune response modulation within a streamlined, cost-effective platform. In planta validation demonstrates robust therapeutic efficacy against tomato bacterial wilt (caused by Ralstonia solanacearum ) and root-knot nematode ( Meloidogyne incognita ) infection, with no observable phytotoxicity. This study establishes a foundational paradigm for the rational design and practical deployment of nanomotors and functional nanobots in sustainable plant protection.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80057-y",
+    "checked_at": "2026-12-15T15:51:32.058073+00:00"
+  },
+  "10.1038/s41467-026-80845-6": {
+    "text": "Skin microphysiological systems reconstruct epidermal, dermal and vascular compartments but rarely position sebocytes, the lipid-producing cells of sebaceous glands, at a defined site, limiting analysis of how the sebaceous gland interacts with surrounding tissue. It therefore remains unclear whether its functional shifts under puberty- and aging-associated cues reflect cell-intrinsic changes or reciprocal interactions with neighboring compartments. Here, we show that a skin microphysiological system integrating a three-dimensional sebocyte spheroid with epidermal, dermal and vascular compartments captures reciprocal and spatially patterned phenotypes. We demonstrate that surrounding compartments are associated with spheroid enlargement and increased lipid signals, whereas the spheroid is associated with selective basal keratin expression, fibroblast responses graded by distance and molecule-dependent barrier changes. We find that insulin-like growth factor 1, testosterone and oxidative stress elicit distinct lipid, barrier and dermal responses. Comparing whole-system exposure with spheroid pretreatment distinguishes responses associated with the two exposure routes. This platform enables spatial analysis of multicompartmental skin responses under physiological and stress-related conditions.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80845-6",
+    "checked_at": "2026-12-15T15:51:32.601108+00:00"
+  },
+  "10.1038/s41467-026-80288-z": {
+    "text": "The mitochondrial translation machinery, while of bacterial origin, is characterized by numerous eukaryote-specific features. Although considerable progress has been made in the recent years, in particular with the determination of mitoribosome structures, little is known on the functioning of the different steps of the translation cycle in many eukaryotes, i.e., in plants. Translation initiation, the first step of the translation cycle, involves initiation factors (mtIF) 2 and 3 in mitochondria. mtIF3 release from the ribosomal small subunit was believed to be a prerequisite for the recruitment of the initiator tRNA. Here we use cryogenic electron microscopy to characterize plant mitochondria pre-initiation complexes and to reveal how plant mtIF3 binds the initiator tRNA and facilitates its accommodation in the decoding center. This interaction is corroborated by functional data in vivo, showing how the initiator tRNA occurs in fractions immunoprecipitated with mtIF3. Further analyses show the global impairment of mitochondrial translation in mtIF3 mutants. Altogether, results identify a pathway for the initiation of translation in mitochondria, that might be specific to plants.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80288-z",
+    "checked_at": "2026-12-15T15:51:33.073072+00:00"
+  },
+  "10.1038/s41467-026-79939-y": {
+    "text": "Chemical modifications of transfer RNAs (tRNAs) are integral to their stability and to translation. Loss of N 7 ‑methylguanosine (m 7 G) on specific tRNAs reduces their steady‑state abundance and impairs translation in mammals, but whether these decreases reflect active degradation under physiological growth conditions is unresolved. Here, using human HCT116 cells, we show that knockdown of the 5′ → 3′ exonuclease, XRN2, restores tRNA levels diminished by METTL1 depletion. Leveraging conditional protein knockdown, we performed time‑resolved measurements of mature tRNA levels and characterized their decay kinetics. We show that in the absence of heat stress, m 7 G‑hypomodified tRNAs undergo XRN2-dependent accelerated decay. Finally, partial loss of the Drosophila XRN2 ortholog, Rat1, genetically rescues male sterility of mettl1 mutants, demonstrating organismal relevance. These findings define a conserved constitutive rapid tRNA decay pathway in mammals and indicate inhibition of tRNA decay as a potential therapeutic strategy in disorders caused by tRNA hypomodification.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79939-y",
+    "checked_at": "2026-12-15T15:51:33.778587+00:00"
+  },
+  "10.1038/s41467-026-79807-9": {
+    "text": "Polymetallic nodule mining is being explored commercially in the Clarion-Clipperton Fracture Zone (CCZ), central-eastern Pacific, yet detecting its impacts requires reference conditions that capture natural ecological variability. Most CCZ surveys are spatial snapshots with limited temporal replication, so natural variability cannot be separated from anthropogenic change. Here we present an integrated three-year baseline across microbes, foraminifera, meiofauna, and macrofauna in the NORI-D area ( ~ 1700 samples, ~360,000 specimens). Temporal variability dominated community change, explaining ~30% of total variation versus ~12% for spatial differences among three management zones. Shifts were driven by organic matter quality rather than bulk carbon supply: lability declined by year three while total organic carbon remained stable. Responses differed among groups but were linked across size classes; animal density and diversity declined as food quality fell, whereas foraminiferal density and diversity and microbial diversity increased, with network analysis indicating associations linked to competition, predation, and nitrogen-cycling feedbacks. Over 3700 taxa were recorded, with rarefaction indicating 58–98% of estimated richness captured. Abyssal plain communities can therefore undergo substantial natural reorganization, providing the temporal and ecological context needed to detect mining impacts and inform regional environmental monitoring before and after mining.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79807-9",
+    "checked_at": "2026-12-15T15:51:34.460268+00:00"
+  },
+  "10.1038/s41467-026-81053-y": {
+    "text": "Protein serotonylation, the covalent attachment of serotonin to glutamine residues, is increasingly recognized as dysregulated in cancer. Targeting the enzymatic machinery is emerging as a promising translational strategy in preclinical development. However, the role of serotonylation in driving tumor associated macrophage reprogramming and dictating immunotherapy efficacy remains largely unexplored. Here we show mitochondrial inner membrane protein ANT2 as a substrate, linking serotonin metabolism and inflammatory signaling. Reactive oxygen species within the tumor microenvironment activate transglutaminase 2, promoting ANT2 serotonylation, which maintains the high sensitivity of mitochondrial channels. In breast cancers responsive to immunotherapy, infiltrating macrophages exhibit elevated serotonin metabolism. Mechanistically, ANT2 serotonylation facilitates the opening of the mitochondrial permeability transition pore under oxidative stress, triggering mitochondrial DNA leakage and innate immune activation. Our findings uncover a serotonin-driven immune axis and propose a strategy that boosts macrophage serotonin synthesis to enhance immunotherapy efficacy in solid tumors.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81053-y",
+    "checked_at": "2026-12-15T15:51:34.895751+00:00"
+  },
+  "10.1038/s41467-026-80036-3": {
+    "text": "Menstrual irregularity is common among reproductive-age women and associated with adverse health outcomes, yet its multifactorial biological basis remains unclear. We investigated clinical, genomic, lipidomic, proteomic, metabolomic, and gut microbiome profiles in 757 women from an Asian preconception cohort; 23.4% had irregular menstrual cycles ( < 21 or >35 days). Irregularity was associated with younger age, higher BMI, greater visceral and ectopic fat accumulation, elevated anti-Müllerian hormone, liver enzymes, triglycerides, insulin resistance, and branched-chain amino acids (BCAAs), alongside lower high-density lipoprotein cholesterol. Proteomics and lipidomics analyses identified 10 inflammation-related proteins and 23 altered lipid species, while no genetic variant reached genome-wide significance in this cohort. Gut microbiome analysis showed reduced alpha-diversity and compositional differences, including marked depletion of Turicibacter bilis . Multi-platform integration and mediation analysis suggested that BCAAs statistically mediated the association between T. bilis depletion and menstrual irregularity. These findings highlight a gut microbiota-BCAA association with menstrual irregularity warranting further mechanistic investigation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80036-3",
+    "checked_at": "2026-12-15T15:51:35.337604+00:00"
+  },
+  "10.1038/s41467-026-80712-4": {
+    "text": "The origin of the anomalous magnetic fields of Uranus and Neptune, with significant tilts and multi - dipole configurations, is central to understanding the internal structure and evolution of the ice giants. Recent investigations confirmed that superionic H₂O ice is thermodynamically stable and constitutes the dominant H₂O phase within their icy mantles. Here, we use deep learning and ab initio molecular dynamics to investigate the thermal and protonic transport properties of superionic H₂O ice. We demonstrate that superionic H₂O ice exhibits a pronounced protonic thermoelectric effect, with a maximum Seebeck coefficient that can reach ~620 μV·K –1 within the interior of Uranus, whereas Neptune’s is lower, within the range of 570–585 μV·K –1 . Consequently, the temperature gradients in the icy mantles can induce proton migration, thereby driving magnetic field generation. Based on this mechanism, and within a dipolar approximation that captures the mean field, the disparities in mean dipolar magnetic field strength between Uranus and Neptune can be explained exclusively by their differing internal temperature gradients, and the predicted mean field strengths are comparable to those observed by Voyager 2.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80712-4",
+    "checked_at": "2026-12-15T15:51:35.831979+00:00"
+  },
+  "10.1038/s41467-026-79711-2": {
+    "text": "Saccharomyces cerevisiae is a model organism for mitochondrial biology, yet its mitochondrial tRNA (mt-tRNA) modification landscape remains incompletely characterized. Here, we isolated all 24 yeast mt-tRNA species and constructed a complete atlas of mt-tRNA modifications by integrating high-resolution liquid chromatography–mass spectrometry (LC–MS) with biochemical pseudouridine (Ψ) mapping. We identified 213 modification events at 185 sites, including intermediates, encompassing 16 modification types. These included 5-aminomethyl-2-thiouridine (nm 5 s 2 U) at wobble position 34 of several mt-tRNAs, and alternative incorporation of N 6 -isopentenyladenosine (i 6 A) and N 6 -threonylcarbamoyladenosine (t 6 A) at position 37 of mt-tRNA Trp . We mapped 73 Ψ sites and identified the enzymes responsible for previously unassigned Ψ40 and Ψ72 formation. Furthermore, mitochondrial S -adenosylmethionine depletion and heat stress induced dynamic remodeling of mt-tRNA modifications. This atlas provides a foundation for understanding yeast mitochondrial translation and reveals stress-responsive plasticity of mt-tRNA modifications, suggesting their potential involvement in regulating mitochondrial translation and adaptation to metabolic and environmental stresses.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79711-2",
+    "checked_at": "2026-12-15T15:51:36.823203+00:00"
+  },
+  "10.1038/s41467-026-80358-2": {
+    "text": "The conversion of methane over zeolite catalysts is governed by the interplay of framework topology and aluminum siting, yet a predictive design framework remains elusive. Here, using 27 Al MQMAS/MAS NMR spectroscopy, we show that the synergy between pore architecture and specific Al siting governs the reaction pathway and product selectivity in methane valorization. In zeolites with 1D, 2D, and 3D topologies, this interplay controls the extent of methanol conversion and dictates whether methanol is preserved, further converted to dimethyl ether, or channeled into tandem conversion to olefins and aromatics. These results demonstrate that the reaction pathway can be steered by selecting the appropriate framework dimensionality and Al siting, rather than by optimizing a single parameter. We derive guiding principles: optimize the synergy between Al siting and transition-state confinement; tune channel dimensionality to control reaction depth; and avoid exposing Al sites in 10-ring channels at high temperatures to prevent over-oxidation. This work establishes a design blueprint for methane valorization catalysts in sustainable C1 chemistry.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80358-2",
+    "checked_at": "2026-12-15T15:51:37.368727+00:00"
+  },
+  "10.1038/s41467-026-80941-7": {
+    "text": "Reliance on self-reported dietary assessment has long been criticized in nutritional epidemiology. Biomarkers of food intake hold promise as complementary, biologically based indicators of dietary exposure. We aimed to discover and validate plasma biomarkers of specific dairy foods by integrating post-hoc data from fully controlled and semi-controlled feeding trials and observational cohorts with untargeted metabolomics and machine-learning methods. We identified two biomarkers of milk intake, δ-valerobetaine and homostachydrine, and validated them against recognized criteria (plausibility, specificity, robustness, reliability, dose–response). No individual biomarker of cheese met all validation criteria. However, five biomarkers reflected intakes of concentrated full-fat dairy foods, defined as cheese and butter: SM d18:1/17:0, SM 43:1, SM 43:2, Cer d18:1/25:0, PC 17:0/18:1. The validated biomarkers generally showed short- and/or long-term reproducibility comparable to those of the corresponding FFQ-based estimates. Associations between individual biomarkers, multi-biomarker scores, and cardiometabolic risk factors were largely consistent with those observed using self-reported intakes. This integration of controlled and observational data enabled the discovery and validation of biomarkers of milk and concentrated full-fat dairy intake. These findings support their potential use as independent and complementary measures alongside self-reported dietary assessment.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80941-7",
+    "checked_at": "2026-12-15T15:51:37.789550+00:00"
+  },
+  "10.1038/s41467-026-80513-9": {
+    "text": "Menopause affects not only fertility but also has widespread impact on systemic health. Yet, the molecular mechanisms underlying this coupling are still poorly understood, partly due to the absence of robust, age-relevant preclinical models with comprehensive molecular and phenotypic characterization. To address this, we systematically compared three candidate mouse models of menopause: intact aging, chemical ovarian follicle depletion using 4-vinylcyclohexene diepoxide (VCD) administered at multiple ages, and Foxl2 haploinsufficiency, a genetic model based on a gene linked to human premature ovarian failure. Through histology, serum hormone profiling, single-cell transcriptomics and machine-learning approaches, we identify both shared and model-specific features of follicle loss, histological alterations, endocrine disruption, and transcriptional remodeling. Our comparative framework enables informed selection of context-appropriate preclinical rodent models to study menopause and the broader physiological consequences of ovarian aging.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80513-9",
+    "checked_at": "2026-12-15T15:51:38.576487+00:00"
+  },
+  "10.1038/s41467-026-80093-8": {
+    "text": "Understanding RNA sequence-structure-function relationships is essential for therapeutic design. Here we introduce RNAGenesis, a generative RNA foundation model integrating sequence representation, structure prediction, and functional design. Trained on diverse non-coding RNAs, RNAGenesis combines a sequence encoder, query-based latent compression, and diffusion with inference-time alignment. It achieves state-of-the-art performance on 10 of 13 BEACON tasks and strong performance in RNA tertiary structure prediction. We introduce RNATx-Bench, comprising over 100,000 experimentally validated sequences, and demonstrate strong predictive performance across antisense oligonucleotides, siRNAs, shRNAs, circular RNAs, aptamers, and untranslated region variants. Experimental validation identifies an IGFBP3-binding aptamer with a dissociation constant of 4.02 nM and guide RNA scaffolds that improve CRISPR-Cas9, base editing, and prime editing, with up to 2.5-fold improvement in cytosine base editing. RNAGenesis provides a unified framework for RNA understanding and functional design.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80093-8",
+    "checked_at": "2026-12-15T15:51:38.986583+00:00"
+  },
+  "10.1038/s41467-026-80374-2": {
+    "text": "Physical reservoir computing (RC) offers a highly energy-efficient paradigm for processing spatiotemporal signals. However, many existing implementations rely on electronic devices with predominantly unipolar responses, limiting their ability to encode and process bipolar signals with both positive and negative values. Here we report a bipolar physical RC system enabled by metal-oxide thin-film transistors incorporating a ZnO-interlayer and exhibiting intrinsic bipolar responses within a single device. By explicitly incorporating full sign information, the information encoding efficiency is enhanced by a factor of 1.58, accompanied by a substantial reduction in signal ambiguity. Leveraging this capability, the bipolar RC improves experimental accuracy from 89.9% to 96.9% in DVS-based event recognition compared with its unipolar counterparts. Moreover, it achieves improved recognition performance with substantially reduced preprocessing energy in challenging human-action classification benchmarks. These results underscore the critical importance of polarity integration and establish a viable pathway toward fully exploiting the computational potential of physical reservoir computing.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80374-2",
+    "checked_at": "2026-12-15T15:51:44.284677+00:00"
+  },
+  "10.1038/s41467-026-79920-9": {
+    "text": "Vertebrate facial development requires specification of embryonic facial prominences, modulated by epigenetic mechanisms that regulate the expression of essential genes in cranial neural crest cells (CNCCs). Here, using Rdh10 deficient mice, in which the frontonasal process (FNP) undergoes transformation toward a maxillary process-like identity during embryonic craniofacial development, we show that retinoid signaling not only supports FNP formation by activating FNP specific genes but also represses maxillary gene programs in frontonasal CNCCs. Consistent with this, reduced retinoid signaling results in ectopic expression of the maxillary transcription factors including Meis2 . Further analysis identified Meis2 as a retinoid target, with reduced RARA and H3K27me3 occupancy at its regulatory region upon loss of Rdh10 . These results not only advance our understanding of frontonasal prominence specification during embryonic craniofacial development and the evolutionary diversification of craniofacial structures but also offers valuable insights into the etiology and pathogenesis of craniofacial malformations such as orofacial clefts.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79920-9",
+    "checked_at": "2026-12-15T15:51:44.974745+00:00"
+  },
+  "10.1038/s41467-026-80155-x": {
+    "text": "Although the impact of biological sex has been broadly recognized across various diseases, its contribution to alloimmunity and transplantation outcomes has not yet been fully delineated. Here, we investigate how estrogen receptor α (ERα) signaling modulates T cell alloimmune responses in female recipients. We show that T cell-specific ERα knockout (T-ERα KO) prolongs the survival of heart allografts in mice. This is accompanied by dampened T cell responses characterized by diminished effector function and cytokine production. Furthermore, pharmacological ERα degradation with fulvestrant also prolongs graft survival, preferentially in female recipients. Integrated RNA sequencing and chromatin accessibility analyses further revealed that ERα deficiency suppresses immune effector transcriptional programs and remodels the regulatory landscape of graft-infiltrating T cells. Taken together, our findings identify ERα-mediated signaling as a modulator of T cell–mediated alloimmune responses in female transplantation recipients. These insights may inform the development of biological sex-specific immunosuppressive therapies in organ transplantation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80155-x",
+    "checked_at": "2026-12-15T15:51:45.614763+00:00"
+  },
+  "10.1038/s41467-026-80143-1": {
+    "text": "Emergence of various quantum phases in condensed-matter is governed by intricate coupling between electronic and lattice degrees-of-freedom. Moiré superlattices provide an ideal platform to realize these interactions by offering localized intralayer excitons (IALX) and ultralow-energy collective lattice modes, such as phasons. However, the dynamic interplay of these quasiparticles and observation of their higher-order complexes remain elusive. Here, in WSe 2 /WS 2 heterostructures, we first uncover moiré IALX dynamics with long lifetimes ( τ > 1000 ps) arising from localized Wannier and in-plane charge transfer nature. Consequently, we observe time-domain signatures of coupling between moiré-IALX and ~ 10 µeV phasons, evidenced as twist-angle-dependent GHz-oscillations. We further identify moiré intralayer intervalley biexcitons having binding energy ~ 16 ± 2 meV, with long lifetimes facilitated by moiré confinement. These findings redefine moiré superlattices as dynamically interacting systems instead of static potential landscapes, and as platforms for engineering non-equilibrium quantum phenomena.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80143-1",
+    "checked_at": "2026-12-15T15:51:46.212379+00:00"
+  },
+  "10.1038/s41467-026-80101-x": {
+    "text": "Congenital eye malformations result from disruptions in the early developmental programs that specify and regionalize the eye primordium. Human genetics and developmental studies in animal models have identified critical regulatory nodes within the gene regulatory networks (GRNs) patterning the distinct eye domains. However, the fundamental cis-regulatory connectivity of these networks, and their dynamic behavior, remain poorly understood. To address these gaps, here, we perform a comprehensive analysis of transcriptome dynamics and chromatin accessibility at single-cell resolution in the developing zebrafish forebrain. Our single-cell multiomic approach enables us to characterize the regulatory landscape of the main eye derivatives: neural retina, optic stalk, pigmented epithelium and lens; alongside adjacent diencephalic and telencephalic regions. We identify and functionally validate tissue-specific cis-regulatory modules, and predict highly connected nodes within each domain. Notably, we uncover the role of foxp1b as a conserved central node within the neural retina network, highlighting the predictive power of our analysis in reconstructing the architecture of the GRNs that specify the vertebrate eye.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80101-x",
+    "checked_at": "2026-12-15T15:51:46.920721+00:00"
+  },
+  "10.1038/s41467-026-80038-1": {
+    "text": "Spinal cord injury (SCI) causes irreversible neuronal loss and circuit disruption, with cervical lesions severely impairing forelimb function. Here we present a development-inspired reprogramming strategy that enables resident adult glia to generate neurons capable of rebuilding spinal circuits and restoring motor control. An in vivo screen identifies the activator form of GLI3 (GLI3A) as a potent enhancer of SOX2-mediated reprogramming, accelerating the conversion of resident glia into neural progenitors and neurons. Single-cell and single-nucleus transcriptomic analyses reveal that these reprogrammed progenitors possess multilineage potential with a strong neurogenic bias and enhanced expression of genes associated with ventral neural patterning, neuronal differentiation, axon guidance, and synaptogenesis. Lineage tracing and circuit mapping demonstrate that induced neurons integrate into propriospinal and supraspinal motor pathways that make connections with forelimb muscles. Functionally, SOX2-GLI3A reprogramming restores forelimb coordination and improves fine paw kinematics after severe cervical SCI. These findings establish a regenerative strategy that unlocks the neurogenic potential of resident glial cells to drive meaningful repair after injury.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80038-1",
+    "checked_at": "2026-12-15T15:51:47.497879+00:00"
+  },
+  "10.1038/s43247-026-04262-9": {
+    "text": "Hourly AI weather forecasting at global, medium-range scales remains challenging because forecast errors accumulate rapidly during autoregressive rollouts, and because reanalysis training data may contain assimilation-cycle discontinuities that interrupt the apparent continuity of atmospheric evolution. In hourly ERA5 fields, these discontinuities recur at the boundaries of successive 12-hour data assimilation windows and can induce non-physical transitions in data-driven forecasts. Here we introduce FlowCast-ODE, a continuous-time forecasting framework that learns atmospheric evolution as a conditional state-to-state velocity field using dynamic flow matching. Rather than generating future states from noise, the model directly learns the flow from a given atmospheric state to its future evolution. To reduce sensitivity to assimilation-related artifacts, training is performed in two stages, with pretraining on 6-hour intervals to capture robust large-scale tendencies and fine-tuning on hourly data through ordinary differential equation (ODE)-based integration. Across 120-hour forecasts and multiple meteorological variables, FlowCast-ODE achieves competitive or improved skill relative to strong baseline models for several key fields, while producing smoother temporal evolution, better preserving spatial structure, and showing reduced degradation near assimilation-window boundaries. These results identify assimilation-induced temporal discontinuities as a practical limitation for hourly AI weather forecasting and suggest continuous-time state-to-state learning as an effective route toward more stable high-frequency prediction.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04262-9",
+    "checked_at": "2026-12-15T15:51:54.422208+00:00"
   }
 }
