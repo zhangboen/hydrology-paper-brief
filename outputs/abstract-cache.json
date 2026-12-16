@@ -12990,5 +12990,187 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s43247-026-04262-9",
     "checked_at": "2026-12-15T15:51:54.422208+00:00"
+  },
+  "10.1038/s41586-026-11525-0": {
+    "text": "The Editors have retracted this article. Concerns were raised regarding data inconsistencies, protocols and ethical approval for animal experimentation. After an investigation, concerns were not sufficiently resolved in order to support compliance with ethical policies. In addition, errors in the frequencies shown for bystander editing at the CHD3 target site (Extended Data Fig. 10d,f) and for editing at a candidate off-target site (Extended Data Fig. 10h,j) were also confirmed. The Editors have therefore lost confidence in the reliability of the study.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-16T09:39:49.820499+00:00"
+  },
+  "10.1038/d41586-026-03979-z": {
+    "text": "Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03979-z",
+    "checked_at": "2026-12-16T09:40:33.803568+00:00"
+  },
+  "10.1038/s41467-026-81071-w": {
+    "text": "Plastic contamination has created a persistent anthropogenic carbon pool in agricultural soils, yet the mechanisms governing its turnover remain poorly resolved. Abiotic oxidation initiates polymer depolymerization, whereas microbial metabolism enables complete mineralization, but their coupling in soils remains unclear. Here, we propose a mechanistic model linking abiotic oxidation and biological degradation of polyethylene (PE), leading to accelerated plastic transformation. Siderophore-related metabolism contributed to reactive Fe(II) maintenance, potentially supporting Fenton-like PE oxidation, while iron amendments promoted plastisphere colonization and depolymerization-associated enzymatic activities. In pure cultures, representative plastisphere isolates exhibited PE mineralization rates up to ~2.5 times those in the PE-only treatments, as shown by ¹³C-labeled PE tracing. Together, these findings identify microbial iron metabolism as a key geochemical process coupling plastic oxidation with mineralization and reframe plastic persistence as an emergent property of soil biogeochemistry.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81071-w",
+    "checked_at": "2026-12-16T09:44:50.288078+00:00"
+  },
+  "10.1038/s41467-026-80470-3": {
+    "text": "Conventional lattice-geometry optimization strategies for stabilizing wide-bandgap perovskites fail to suppress thermodynamic halide segregation in bromide-rich compositions. Here, we establish a geometry-entropy-interaction coupling principle to achieve thermodynamic halide homogenization. Guided by first-principles calculations, we identify \\({{{{{\\rm{Rb}}}}_{0.05}{{{\\rm{DMA}}}}_{0.1}{{\\rm{Cs}}}}_{0.05}{{{\\rm{FA}}}}_{0.8}{{\\rm{Pb}}}({{{\\rm{I}}}}_{{{\\rm{x}}}}{{{\\rm{Br}}}}_{1-{{\\rm{x}}}})}_{3}\\) as the optimal configuration at 50% bromine within the investigated compositional space, where DMA + is dimethylammonium and FA + is formamidinium. Incorporating Rb⁺ and DMA⁺ concurrently optimizes lattice geometry, increases entropy, and through moderate cation-anion interaction, enables halide homogenization from nucleation onward. This yields a 1.88 eV perovskite solar cell with an open-circuit voltage ( V OC ) of 1.42 V (~ 90% of the Shockley-Queisser limit). By integrating this WBG perovskite, we demonstrate a perovskite-organic tandem device with an efficiency of 26.7% (certified 26.2%) and a high V OC of 2.21 V. The tandem device retains ~80% of its initial efficiency after 1000 hours of continuous illumination under ISOS-L-1, establishing a thermodynamically guided pathway to high-performance tandem photovoltaics.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80470-3",
+    "checked_at": "2026-12-16T09:44:50.780134+00:00"
+  },
+  "10.1038/s41467-026-80432-9": {
+    "text": "Owing to the rising global population and aging demographic, health-promoting nutrients, such as omega-3 polyunsaturated fatty acids, are in high demand. However, conventionally sourced omega-3 polyunsaturated fatty acids from seafood and commercial supplements are vulnerable to oxidative degradation, which compromises their bioavailability and nutritional benefits. Here, we report a spontaneously immortalized adipocytic cell line derived from Pangasianodon hypophthalmus that retains a rapid doubling time of 13 to 18 hours and >98% adipogenic efficiency under an optimized adipogenic protocol over 100 passages. While serum supplementation remains necessary for proliferative expansion, we establish a serum-free adipogenic differentiation protocol, optimize microcarrier-based dynamic culture conditions, and customize the fatty acid composition of our cultivated fish fat. This media-directed customization enriches the cultivated fat with omega-3 polyunsaturated fatty acids including eicosapentaenoic acid and docosahexaenoic acid, and shifts its fatty acid composition and electronic taste profile toward those of tuna otoro . Notably, lipids from cultivated fish fat exhibit greater retention of omega-3 polyunsaturated fatty acids under accelerated oxidation conditions than lipids from commercial fish oil supplements and tuna otoro . These findings establish a long-term expandable fish adipogenic platform and provide a foundation for developing cultivated fish fat as a customizable cellular reservoir for omega-3 enriched lipids.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80432-9",
+    "checked_at": "2026-12-16T09:44:51.216250+00:00"
+  },
+  "10.1038/s41467-026-80397-9": {
+    "text": "Phage contamination is a primary cause of catastrophic batch failures in industrial fermentation, yet systematic design principles for engineering phage-resistant production strains are limited. Here, we establish a data-driven workflow linking comparative functional mapping of bacterial defense systems to rational chromosomal assembly of multilayered antiphage defenses in a production strain. We systematically benchmark 59 literature-reported Escherichia coli defense systems against a taxonomically diverse coliphage library, showing that most systems act narrowly, whereas a small subset, including SspBCDE, Kongming, and the DNA-entry-blocking system HXS, exhibits broad and strong protection. Using E. coli BL21(DE3), we deploy HXS as an entry layer and select additional chromosomal modules primarily according to complementary phage restriction spectra, with diverse functional modes as an additional design consideration, to generate a four-system engineered strain that intercepts phage infection through distinct functional modes. This multilayered architecture confers robust, broad-spectrum protection without compromising cellular fitness and recombinant protein production under the tested conditions, including during a mixed-phage challenge in a 10-liter fed-batch fermentation. Our study links a comparative defense landscape to an iterative engineering workflow and provides a practical framework for improving phage robustness in microbial production strains.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80397-9",
+    "checked_at": "2026-12-16T09:44:51.702108+00:00"
+  },
+  "10.1038/s41467-026-80489-6": {
+    "text": "Reactive oxygen species (ROS) are essential signaling molecules that regulate pollen tube growth and integrity during fertilization, yet the molecular mechanisms by which ROS control this process remain poorly understood. Here we show that the Arabidopsis class III peroxidase PRX65 is required for ROS accumulation in growing pollen tubes. Loss of PRX65 causes premature pollen tube rupture, reduced ROS levels and defective pectin demethylesterification, and these defects are partially alleviated by exogenous ROS. Mechanistically, PRX65-dependent ROS homeostasis promotes intramolecular disulfide-bond formation within the PMEI domain of the pectin methylesterase VANGUARD1 (VGD1), thereby enabling efficient VGD1 secretion to the pollen tube wall. Disruption of these cysteine-dependent disulfide bonds impairs VGD1 secretion. Conversely, PRX65 overexpression enhances pollen tube growth and reduces rupture under moderately elevated temperature by promoting pectin demethylesterification. These findings connect ROS homeostasis with cell wall remodelling and identify the PRX65–ROS–VGD1 module as a regulatory axis that supports pollen tube integrity and heat resilience.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80489-6",
+    "checked_at": "2026-12-16T09:44:52.215043+00:00"
+  },
+  "10.1038/s41467-026-80625-2": {
+    "text": "The Solomon link and molecular ravel remain highly relevant in supramolecular chemistry but most Solomon links are composed of two identical macrocycles, with none examples reported that are constructed from dimeric cages. Here, the authors design specific ligand and building blocks and demonstrate the construction of a 3-ravel, triply-interlocked cages, a Solomon cage, and an organometallic cage. All assemblies are characterized by single-crystal X-ray diffraction (SC-XRD) and nuclear magnetic resonance (NMR) spectroscopy. Electrospray ionization time-of-flight mass spectrometry (ESI-TOF-MS) data are obtained for all assemblies except compound 3 (OTf) 12 . The topological diversities are attributed to the flexible, triphenylamine core and the distinct properties of imidazole versus pyridine ligands, which guide thermodynamically favorable assembly. This work provide a rational strategy for constructing complex supramolecular topologies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80625-2",
+    "checked_at": "2026-12-16T09:44:52.654491+00:00"
+  },
+  "10.1038/s41467-026-80755-7": {
+    "text": "Spinal Muscular Atrophy (SMA) is caused by Survival motor neuron (SMN) protein deficiency. SMN has been implicated in multiple cellular functions, including assembly of the spliceosomal and U7 uridine-rich small nuclear ribonucleoproteins (UsnRNPs). Whether SMA results from deficiency of one, or several, SMN functions remains elusive. We previously reported that transgenic expression of SMA-causing missense mutations in SMN1 , like the SMN E134K mutation, results in lethality when endogenous wild-type Smn expression is ablated in mouse embryonic fibroblasts. Here, we describe a mutagenesis screen to identify suppressors of the essential function lost by the SMN E134K mutation to determine which SMN functions are critical for cell survival. We identify several single-nucleotide variants in genes encoding core proteins of the UsnRNP assembly machinery. Importantly, we identify a single variant in SmF, a member of the Sm core domain of UsnRNPs that rescues lethality in cells reliant on SMN E134K . This SmF D37N mutation increases the UsnRNP assembly capacity of SMN E134K complexes, strongly implicating enhancement of UsnRNP biogenesis as a suppressor of SMN loss-of-function.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80755-7",
+    "checked_at": "2026-12-16T09:44:53.160143+00:00"
+  },
+  "10.1038/s41467-026-80403-0": {
+    "text": "Enhancing mass transfer without increasing energy demand remains a critical challenge for sustainable process engineering. Here we present a bioinspired fish school array composed of streamlined fish-tail columns that promotes the effective utilization of vortex structures for mass-transfer enhancement. Through a Bio-Design Intelligence (BDI) paradigm that integrates biomimetic design, computational fluid dynamics, and machine-learning optimization, we identify a previously unrecognized Vortex Synergy Principle, where delayed boundary-layer separation couples with vortex capture to achieve concurrent drag reduction and mixing enhancement. Experimental measurements on disk-tube membrane modules reveal that the optimized bioinspired arrays reduce energy consumption by up to 59.5%, enhance separation factors by 10.3%, and suppress fouling relative to traditional membrane disk arrays. This work establishes a generalizable structural and methodological framework for designing energy-efficient flow systems, offering a route to sustainable intensification in reactors, mixers, and separation technologies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80403-0",
+    "checked_at": "2026-12-16T09:44:53.676054+00:00"
+  },
+  "10.1038/s41467-026-80341-x": {
+    "text": "Efficient coding enables sensory systems to extract relevant information while limiting redundant variability. Here, we investigate how stimulus-associated thermodynamic shifts and geometric reorganization accompany efficient population coding. Using wide-field calcium imaging, we simultaneously recorded activity from thousands of neurons across primary visual cortex in awake, head-fixed mice viewing structured shape and motion stimuli, and characterized neural dynamics across microscale effective neuronal couplings, mesoscale maximum-entropy thermodynamic states and macroscale manifold geometry. We found that stimulus presentation altered effective couplings, increased correlation-based modularity, lowered population-state energy within the fitted MaxEnt model at the empirical working point, and increased operational critical temperature, consistent with a shift toward a more ordered regime. These changes coincided with compression of population activity onto lower-dimensional manifolds aligned with stimulus features and with improved linear decodability. Furthermore, mean-field derivations, model-based pruning of effective couplings, and recurrent neural network input manipulations supported a multiscale link among coupling structure, thermodynamic state, and manifold geometry. Together, these findings connect statistical physics with neural geometry, suggesting how sensory input is associated with more stable, lower-dimensional, and efficiently decodable cortical population states.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80341-x",
+    "checked_at": "2026-12-16T09:44:54.164162+00:00"
+  },
+  "10.1038/s41467-026-80515-7": {
+    "text": "Climate change has caused drastic declines in corals. As sessile organisms, corals acclimate to environmental shifts through genome-wide changes in gene expression, epigenetic modifications, and alterations in microbiome composition. However, alternative splicing (AS), a conserved mechanism of stress response in many organisms, has been under-explored in corals. Here, we use short-term acute thermal stress assays to investigate patterns of AS in the scleractinian coral Acropora cervicornis during response to Low (33 °C), Medium (35 °C), and High (37 °C) heat stress and subsequent overnight recovery. Our findings demonstrate reproducible dynamic shifts in AS of at least 40 percent of all genes during response to heat treatment and the recovery phase. The relative proportion of AS increases in response to heat stress and is primarily dominated by intron retention in specific classes of transcripts, including those related to splicing regulation itself. While AS returns to baseline levels post-exposure to low heat, AS persists even after reprieve from higher levels of heat stress, which associates with irreversible loss of photosynthetic efficiency of the symbiont. These findings demonstrate that, although animals, corals are more plant-like in their likely usage of AS for regulating thermal stress response and recovery.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80515-7",
+    "checked_at": "2026-12-16T09:44:54.567577+00:00"
+  },
+  "10.1038/s41467-026-80344-8": {
+    "text": "The advancement of ultrahigh-definition displays hinges on light-emitting materials that combine exceptional color purity with high efficiency. Boron–nitrogen-embedded multiple-resonance (B,N MR) emitters are promising candidates; however, their development has been hampered by the limited diversity of molecular skeletons and by conventional borylation reactions that require reactive lithium reagents, elevated temperatures, and toxic solvents. Here, we report a molecular design strategy that integrates a strongly electron-donating, resonance-extended diindolocarbazole donor with a 1,2‑azaborine‑embedded B,N-MR core. This design electronically preactivates specific C–H bonds, enabling highly selective lithium-free room-temperature borylation (RTB) in mild solvents with yields exceeding 90%. The resulting emitter NB-ICzN-2 exhibits ultra-pure green photoluminescence peaking at 515 nm with a narrow full-width at half-maximum (FWHM) of only 17 nm. When employed in a top-emitting organic light-emitting diode, it achieves a high external quantum efficiency of 58.7% with negligible efficiency roll-off. The electroluminescence spectrum (FWHM = 17.7 nm, CIEy ≈ 0.783) closely satisfies the stringent BT.2020 green standard. This work provides a potentially scalable, low-cost, and industrially viable route to high-performance narrowband emitters.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80344-8",
+    "checked_at": "2026-12-16T09:44:54.971615+00:00"
+  },
+  "10.1038/s41467-026-80037-2": {
+    "text": "Thermal conductivity of Earth’s lower mantle controls heat transfer across the core–mantle boundary (CMB) and strongly influences mantle convection and planetary thermal evolution. We report direct measurements of the thermal conductivity of single-crystal ferropericlase (Mg (1-x) Fe x O, x = 0.09–0.13), the second most abundant lower-mantle mineral, using optical laser flash and X-ray free-electron laser heating in diamond-anvil cells up to 130 GPa and temperatures approaching 2200 K. These experiments provide direct measurements of ferropericlase thermal conductivity under pressure–temperature conditions representative of the Earth’s lower mantle. A pronounced reduction in thermal conductivity of up to 50% is observed between 60 and 110 GPa at 1600–2200 K, consistent with the pressure-induced iron spin crossover. In the crossover region, mixed-spin ferropericlase exhibits substantially lower thermal conductivity than either the high-spin or low-spin states. Combined with our previous measurements on Fe-bearing and Fe,Al-bearing bridgmanite, these data define a lower-mantle thermal conductivity profile that generally increases with pressure, reaching ~10 W m⁻¹ K⁻¹ near the CMB, while exhibiting a 10–17% reduction at depths of approximately 1500–2500 km associated with the spin-transition region. The resulting conductivity profile provides critical constraints on heat transport in Earth’s deep interior, informing estimates of core–mantle heat flux and improving models of mantle dynamics, secular cooling, and the long-term geodynamic evolution of Earth and terrestrial planets.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80037-2",
+    "checked_at": "2026-12-16T09:44:55.449911+00:00"
+  },
+  "10.1038/s41467-026-81200-5": {
+    "text": "Eukaryotic ribosomal large subunit (60 S ) assembly requires an internal transcribed spacer 2 (ITS2) to license both nucleolar and nuclear pre-60 S assembly intermediates. The underlying molecular mechanisms responsible for nucleation of pre-60 S assembly, quality control, and incorporation of ITS2 with assembly factors remain unknown. Here we report the earliest assembly intermediates of the eukaryotic 60 S subunits. Together with biochemical assays, our data reveal the architecture of pre-60 S assembly initiation and progression complexes, as well as the elements required for a key transition between these states. This study highlights an evolutionary solution by which complex RNA folding processes can be parallelized and integrated via an irreversible transition.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81200-5",
+    "checked_at": "2026-12-16T09:44:55.889249+00:00"
+  },
+  "10.1038/s41467-026-80017-6": {
+    "text": "Quantum gases of polar molecules have recently emerged as a powerful platform for exploring exotic many-body dynamics and correlated quantum behavior. To achieve the full potential of this platform, the production of deeply degenerate quantum gases of molecules in arbitrary confinement geometries is necessary. Here, we successfully evaporate fermionic KRb molecules in both 3D and quasi-2D geometries to well below their Fermi temperatures utilizing dipolar collisions. As we evaporate deeper into degeneracy in both geometries, we enter the Pauli-blocked regime with polar molecules, which we independently confirm by measuring the Pauli suppression of elastic collisions. Moreover, the Pauli suppression of collisions contributes to the limitation of our final molecular temperature to about 25% of the Fermi temperature in both geometries, particularly limiting quasi-2D evaporation where the Pauli blockade drastically reduces an otherwise large elastic to inelastic scattering ratio. This work demonstrates the production of degenerate Fermi gases of polar molecules both in a 3D harmonic trap and in mono- and bi-layer 2D configurations. Further, our work explores the fundamental limits on evaporation of molecular Fermi gases set by the Pauli-exclusion principle, which could be overcome in the future by introducing distinguishable scattering partners.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80017-6",
+    "checked_at": "2026-12-16T09:45:34.435905+00:00"
+  },
+  "10.1038/s41467-026-79709-w": {
+    "text": "Climate warming generally advances spring green-up, but increasingly frequent droughts and episodic frost events may inhibit this advance, thereby reducing the expected gains in photosynthetic productivity. However, it remains unclear how severe a drought must be to be associated with a high probability of delayed spring green-up and how this relationship changes when frost co-occurs. Using four standardized drought indices and estimates of spring green-up derived from satellite and ground observations, ecosystem phenology models, and future climate simulations, we applied a copula-based Bayesian framework to quantify probabilistic drought thresholds associated with delayed spring green-up. The identified thresholds ranged from –3.28 ± 1.12 to –1.93 ± 1.35 in dimensionless units of the standardized drought indices (mean ± standard deviation), with more negative values representing more severe drought conditions. When frost co-occurred, these thresholds shifted upward by 30.79%–61.59%, indicating that delayed spring green-up was associated with milder drought conditions than without conditioning on frost. Overall, our findings identify a probabilistic association between frost-drought co-occurrence and delayed spring green-up under milder drought conditions, suggesting that compound climate stresses may contribute to spring phenological variability in northern ecosystems.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79709-w",
+    "checked_at": "2026-12-16T09:45:34.909186+00:00"
+  },
+  "10.1038/s41467-026-81112-4": {
+    "text": "The ubiquitin-proteasome system (UPS) is essential for Plasmodium falciparum protein homeostasis, adaptation to proteotoxic stress, and regulation of parasite growth and stage transition. The proteolytic 20S proteasome core, the central component of the UPS, degrades marked proteins into oligopeptides. Mechanisms regulating parasite proteasome activity remain poorly understood yet are particularly critical in the context of artemisinin (ART) resistance, where parasite survival depends on enhanced stress responses and UPS function. We characterize stage-specific proteasome activity and abundance across the parasite intraerythrocytic developmental cycle (IDC) in both ART-sensitive (ART-S) Dd2 and ART-resistant (ART-R) Dd2K13 R539T parasites. ART-R Dd2K13 R539T parasites exhibit higher ring-stage proteasome activity than ART-S Dd2 suggesting adaptive rewiring of proteasome function. We further manipulate proteasome abundance in Dd2 and Dd2K13 R539T by conditionally knocking down Pf UMP1, a conserved proteasome maturation factor. These experiments reveal two key features of proteasome regulation in P. falciparum : (1) the absence of canonical transcriptional upregulation upon decreased proteasome activity, and (2) ART-R parasites exhibit increased ring-stage sensitivity to proteasome downregulation. Together, our findings reveal a previously unrecognized layer of proteasome regulation in malaria parasites and how, potentially as an adaptation to decreased hemoglobin uptake associated with ART resistance, parasites alter proteasome function to survive.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81112-4",
+    "checked_at": "2026-12-16T09:45:44.225857+00:00"
+  },
+  "10.1038/s41467-026-81146-8": {
+    "text": "NASA’s InSight mission has recently revealed a molten silicate layer above Martian core, but it’s influence on magnetic-field cessation and deep-mantle volcanism remains uncertain. Here we show the directly measured thermal conductivity of candidate Martian deep-mantle and core materials at high pressure-temperature conditions using picosecond transient thermoreflectance in heated diamond anvil cells. Our experiments constrain low thermal conductivity profiles for lowermost mantle silicates (~3.7 Wm −1 K −1 ) and the basal layer (~1.2 Wm −1 K −1 ) above Martian core. Thermal evolution models assuming heat transport by conduction within this layer indicate that a thickness of 150 km layer limits the heat loss from the core to ~0.09 TW and thus effectively acts as a thermal blanket to increase present-day temperature of core mantle boundary by ~200 K and disable the thermal dynamo. Enrichment in radioactive heat-producing elements within this layer further leads to a ~ 600 K thermal contrast with the overlying solid mantle, promoting a long-lived hot basal thermal boundary layer capable of sustaining deep-rooted mantle plumes and localized long-lived volcanism.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81146-8",
+    "checked_at": "2026-12-16T09:45:44.860192+00:00"
+  },
+  "10.1038/s41467-026-81176-2": {
+    "text": "Vaults are among the most abundant and evolutionarily conserved ribonucleoprotein particles in eukaryotic cells, yet their biological function remains one of the enduring puzzles of cell biology. A remarkably broad body of literature has implicated vaults in innate immunity, signal transduction, autophagy, hypoxia, intracellular transport, and intercellular communication, yet no unifying model has emerged that explains these diverse observations or the evolutionary conservation, abundance, and architecture of the particle itself. In this Comment, I propose that vaults function as metabolically responsive mesoscale organizers that tune cellular signaling networks rather than acting as dedicated components of individual pathways. Vaults are large, hollow, barrel-shaped ribonucleoprotein particles present in eukaryotic cells. Here, the author provides an overview of current literature on the topic and puts forward a hypothesis abouts vault’s cellular function.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41467-026-81176-2",
+    "checked_at": "2026-12-16T09:45:45.351498+00:00"
+  },
+  "10.1038/s41467-026-79138-9": {
+    "text": "In the original version of this manuscript, we identified a pro-tumorigenic IL1R1 + , IL-1-high-signaling subtype of cancer associated fibroblasts (CAFs), using multiple colorectal cancer (CRC) patient single cell sequencing (scRNA‑seq) datasets. In detail, we reported results derived from three datasets that were considered independent: CLZ (an integration based on our in-house dataset, n = 24 patients, 42 samples and 11,998 cells); Lee et al. 1 (comprising the KUL3 cohort, n = 6 patients, 12 samples and 15,326 cells, and the SMC cohort, n = 23 patients, 33 samples and 55,558 cells); and Qian et al. 2 ( n = 7 patients, 14 samples and 24,442 cells). These numbers correspond to the patients, samples and quality-controlled cells included in our analytical workflow after preprocessing and filtering. Following publication of our study, we became aware that the CRC cohort used by Qian et al. 2 corresponds to the Belgian KUL3 cohort included in the dataset reported by Lee et al. 1 , resulting in duplication of n = 5 patients, 10 samples and 16 406 cells included in our original study (out of 107,324 total cells analyzed in total).",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-16T09:46:27.386045+00:00"
+  },
+  "10.1038/s41467-026-81092-5": {
+    "text": "Microplastic (MP) pollution and the complexity of aquatic environments challenge current removal technologies, and viable recycling remains limited. Here, we present a capture-degradation-collection strategy using a low-cost hierarchical TC@Ch composite (TiO 2 -C 3 N 4 @Chitin), constructed by intercalating chitin nanofibers with C 3 N 4 and loading TiO 2 . TC@Ch exhibits broad adsorption capacity toward diverse MPs (0.37-3.05 g/g). Under visible-light irradiation, TC@Ch achieves 96.90% removal of MPs from complex water matrices while degrading coexisting pharmaceuticals and personal care products, endocrine-disrupting chemicals, and dyes (67.95-99.51%). Under natural sunlight in real aquatic conditions, TC@Ch remains stable and recovers MPs with residual surface pollutants of 0.02-1.62 mg/g at rates exceeding 85%. These recovered MPs can be converted into value-added products. Global-scale climate simulations, life-cycle assessment, and techno-economic analysis support environmental sustainability and economic viability (gross margin: 59.21%). TC@Ch thus provides a feedstock with reduced contaminant levels for downstream valorization, offering a promising front-end treatment platform for high-value MP conversion.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81092-5",
+    "checked_at": "2026-12-16T09:46:28.005484+00:00"
+  },
+  "10.1038/s43247-026-04266-5": {
+    "text": "Chromium (Cr) has long been regarded as immobile in subduction zone fluids. However, recent studies indicate that fluid activity may result in Cr mobilization and migration, challenging traditional notions of chromium behavior. This study investigates the mechanisms of Cr mobilization and migration in the North Qaidam ultrahigh-pressure metamorphic belt, which underwent tectonic evolution from oceanic to continental subduction. We examine chromite samples of various lithologies using major and trace element analyses, as well as the Zn isotope system. We demonstrate that distinct stages of subduction resulted in varying degrees of fluid interaction and Cr mobilization. Zircon U-Pb dating indicates that Cr mobilization is contemporaneous with peak metamorphic events. Zn isotopic signatures indicate that oceanic and continental crustal fluids have a significant influence on Cr migration. These findings contribute to our understanding of chromium cycling in subduction zones and highlight the role of fluids in Cr mobility during oceanic subduction to deep continental subduction.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04266-5",
+    "checked_at": "2026-12-16T09:48:24.501417+00:00"
+  },
+  "10.1038/s43247-026-04291-4": {
+    "text": "Ecosystem service surplus is often interpreted as ecological security, yet a positive balance can conceal deterioration before visible scarcity emerges. Here we show that this state-trend mismatch, defined as hidden ecosystem-service sustainability risk, is widespread in alpine river basins. Using six ecosystem services in the Yarlung Zangbo River Basin from 2000 to 2025, we find that, under the composite ecosystem-service balance classification, 4.46% of the basin is in deficit in 2025, whereas 54.47% is surplus but deteriorating. This surplus-but-deteriorating class accounts for 40.0–59.2% of each of three independent validation basins. Wind and sand fixation and soil conservation form the dominant functional bottlenecks. Potential social-ecological dependency networks, representing inferred support linkages rather than measured ecosystem-service flows, reveal spatial separation between supply and demand areas. Nonlinear modeling identifies risk-sensitive environmental and human-pressure ranges, and integrating these dimensions delineates an early-warning zone covering 57.15% of the focal basin. These findings support anticipatory ecosystem management before widespread deficits emerge.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04291-4",
+    "checked_at": "2026-12-16T09:48:25.084371+00:00"
+  },
+  "10.1038/s43247-026-04296-z": {
+    "text": "The quasi-biweekly oscillation (QBWO) over the Northwest Pacific (WNP) exerts a strong influence on winter–spring weather, yet the processes that sustain its sequential development remain poorly understood. Here we identify a compact three-dimensional circulation loop, the WNP cell, that dynamically links lower-tropospheric ascent near the Philippines with downstream mid-tropospheric subsidence to the east. Acting in concert with easterly moisture advection and convective feedbacks, this regional circulation promotes the alternating wet–dry evolution of the QBWO. Observational composites show that stronger and more coherent WNP-cell states preferentially support successive QBWO events, whereas weaker or less organized states are associated with isolated occurrences. The Coupled Model Intercomparison Project Phase 6 ensemble suggests that future warming may weaken the large-scale background circulation associated with the WNP cell, potentially reducing QBWO persistence. Machine-learning-based sensitivity experiments further indicate that WNP-cell-related circulation carries distinct predictive information for QBWO evolution, suggesting its potential relevance to extended-range prediction.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04296-z",
+    "checked_at": "2026-12-16T09:48:25.600601+00:00"
+  },
+  "10.1038/s44221-026-00757-z": {
+    "text": "Methane emissions from oxygenated surface waters contribute to the global methane budget, with microbial methylphosphonate degradation providing one established source. Now, an experimental study reveals that non-methylphosphonate dissolved organic phosphorus can also fuel methane formation in freshwater.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s44221-026-00757-z",
+    "checked_at": "2026-12-16T09:48:31.068429+00:00"
   }
 }
