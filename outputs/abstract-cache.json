@@ -13683,5 +13683,285 @@
     "kind": "publisher_summary",
     "url": "https://www.nature.com/articles/s41893-026-02012-5",
     "checked_at": "2026-12-17T02:02:19.661335+00:00"
+  },
+  "10.1038/d41586-026-03873-8": {
+    "text": "Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03873-8",
+    "checked_at": "2026-12-18T01:00:25.246606+00:00"
+  },
+  "10.1038/d41586-026-03975-3": {
+    "text": "AI advances, groundbreaking drugs and another solar eclipse are among the developments set to shape research in the year ahead.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03975-3",
+    "checked_at": "2026-12-18T01:00:25.720450+00:00"
+  },
+  "10.1038/d41586-026-04158-w": {
+    "text": "The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04158-w",
+    "checked_at": "2026-12-18T01:00:28.386696+00:00"
+  },
+  "10.1038/d41586-026-04134-4": {
+    "text": "The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04134-4",
+    "checked_at": "2026-12-18T01:00:28.838014+00:00"
+  },
+  "10.1038/d41586-026-04116-6": {
+    "text": "Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04116-6",
+    "checked_at": "2026-12-18T01:00:29.330734+00:00"
+  },
+  "10.1038/d41586-026-04156-y": {
+    "text": "Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04156-y",
+    "checked_at": "2026-12-18T01:00:30.562064+00:00"
+  },
+  "10.1038/s41586-026-11536-x": {
+    "text": "Tandem solar cells combine absorbers that capture different wavelengths of sunlight, allowing more of the solar energy to be converted into electricity. Flexible perovskite/Cu(In,Ga)Se 2 (CIGS) tandems offer transformative potential for high-efficiency, lightweight photovoltaics. However, a 20-fold greater surface roughness and multi-level heterogeneity on CIGS substrates lead to uncontrollable crystallization of perovskite films, which limits final device performance 1 . Here we develop an experimentally calibrated, descriptor-guided machine-learning framework identifying Lewis-base additives that regulate perovskite crystallization on heterogeneous CIGS substrates. We find that crystallization regulation efficacy is quantitatively governed by thermodynamic binding strength, charge redistribution capability, and steric accessibility, in which nitrogen donor count and chemical hardness emerge as the two dominant molecular factors. A compact analytical model captures these relationships, and independent molecular tests support its ability to rank candidates beyond the training set, reducing the need for extensive experimental screening. The selected additive, 2Py2N, enables high-quality perovskite on heterogeneous CIGS substrates. The consequent flexible monolithic tandem cells achieve a champion power conversion efficiency of 28.09% (certified 27.05%) and retain ~100% of initial efficiency after 1,000 h of continuous maximum-power-point operation under AM 1.5G illumination.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41586-026-11536-x",
+    "checked_at": "2026-12-18T01:00:31.384973+00:00"
+  },
+  "10.1038/d41586-026-04072-1": {
+    "text": "Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04072-1",
+    "checked_at": "2026-12-18T01:00:31.909446+00:00"
+  },
+  "10.1038/d41586-026-04022-x": {
+    "text": "Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04022-x",
+    "checked_at": "2026-12-18T01:00:32.362044+00:00"
+  },
+  "10.1038/d41586-026-04075-y": {
+    "text": "Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04075-y",
+    "checked_at": "2026-12-18T01:00:34.018685+00:00"
+  },
+  "10.1073/pnas.2633062123": {
+    "text": "Persuasion is a fundamental human capability that is increasingly becoming an engineered and engineerable machine capability. We argue that behavioral AI research—research on how AI exposure and interactions shape individuals’ perceptions, beliefs, and attitudes, with potential behavioral consequences—is beginning to generate dual-use knowledge: scientific knowledge with substantial potential for both beneficial and harmful applications. What changes with AI is not the dual-use nature of persuasion research itself, but the effectiveness, efficiency, and reach with which such knowledge can be operationalized and used to persuade. Such knowledge can be repurposed and misused to cause persuasive harm at individual, organizational, and societal levels. We therefore call for responsible behavioral AI research through early-stage dual-use screening and risk assessment, interdisciplinary review, misuse-scenario analysis, staged or restricted release where warranted, and pairing demonstrations of persuasion capabilities with defensive counterparts and safeguards",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-18T01:01:01.335135+00:00"
+  },
+  "10.1038/s41561-026-02150-7": {
+    "text": "Megathrusts, the faults at the plate interface in subduction zones, are widely thought to accumulate strain between earthquakes on frictionally locked patches known as asperities. The locking distribution on megathrusts is commonly inferred from methods of inversion of geodetic data that enforce smoothing and suppress negative stressing rates, limiting their ability to resolve locking distributions consistent with numerical simulations. Here we apply a physics-informed inversion approach, which allows asperities to erode and show that models with eroding asperities require substantially larger locked areas than inversions with stationary asperities, despite yielding nearly identical total moment accumulation rates. Specifically, we invert geodetic data for the Cascadia, Hikurangi and Nankai megathrusts using an approach that allows asperities to erode through creep-front encroachment, producing sharp locked-to-creeping transitions due to stress release at the edges of asperities. We find that moment accumulation within eroding asperities is 2–3 times higher in Cascadia and Hikurangi and 50% higher in Nankai than from stationary inversions, reflecting that enhanced creep surrounding locked zones with negative stressing rate at the edges must be balanced by larger asperities. These results imply that the areal extent of locked patches may have been systematically underestimated by conventional methods and that present-day locking distribution maps may capture only a transient phase of an evolving state of megathrust locking.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41561-026-02150-7",
+    "checked_at": "2026-12-18T01:01:14.688038+00:00"
+  },
+  "10.1038/s41467-026-81190-4": {
+    "text": "N 6 -threonyl-carbamoylation of adenosine 37 of ANN-type tRNAs (t 6 A) is a universal modification essential for translational accuracy and efficiency. The t 6 A pathway uses two sequentially acting enzymes, YRDC and OSGEP, the latter being a subunit of the multiprotein KEOPS complex. We present here the structure of complete human KEOPS in complex with tRNA by cryo-electron microscopy. The flexibility of the OSGEP-TP53RK interface allows hKEOPS to fit the surface of the tRNA inner corner. We recently identified mutations in all genes encoding for proteins of the t 6 A pathway in children with Galloway-Mowat syndrome (GAMOS), a clinically heterogeneous recessive disease characterized by early-onset steroid-resistant nephrotic syndrome and microcephaly. Here we expressed and successfully purified the majority of the Galloway-Mowat mutants. The t 6 A activity for most of the mutants is above 40% of the WT. A yeast construct using CRISPR-Cas9 technology for which the genes encoding the t 6 A pathway proteins were replaced by their human homologues was perfectly viable and produced WT levels of t 6 A modified tRNA. Our data indicate that healthy human cellular development depends on an optimized level of t 6 A tRNA modification and is not compatible with a total loss of function of the t 6 A machinery.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81190-4",
+    "checked_at": "2026-12-18T01:01:22.822321+00:00"
+  },
+  "10.1038/s41467-026-81151-x": {
+    "text": "Despite exhibiting high external quantum efficiency (EQE), all-solution-processed tandem quantum-dot light-emitting diodes (QLEDs) typically suffer from very limited operational stability, hindering their practical application in displays. Here, we report all-solution-processed tandem QLEDs incorporating a ZnMgO/PEDOT:PSS charge generation layer (CGL), enabled by a heat- and pressure-assisted transfer printing process that allows damage-free deposition of PEDOT:PSS onto ZnMgO. The pressure applied during the transfer process facilitates denser packing of PEDOT:PSS molecules, which enables more efficient and balanced charge generation within the CGL. The resulting tandem device exhibits a record-breaking EQE of 52.63% and an exceptional T 95 lifetime of 12,338 h (at 1000 cd/m²), representing the best performance reported so far for all-solution-processed tandem QLEDs. The transfer-printing method also enabled patterning of PEDOT:PSS layer with 45‑μm precision, yielding tandem QLEDs featuring well-defined emission patterns and excellent luminance uniformity. We believe that our all-solution-processed tandem QLEDs, offering record efficiency, long-term stability, and high-precision patterned emission, will advance their adoption in display applications.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81151-x",
+    "checked_at": "2026-12-18T01:01:23.392830+00:00"
+  },
+  "10.1038/s41467-026-80611-8": {
+    "text": "As a powerful non-invasive imaging technology, positron emission tomography enables real-time visualization of metabolic processes in vivo. However, the development of efficient synthetic methods remains critical for improving radiotracer accessibility. Current strategies for arene radiofluorination rely predominantly on nucleophilic aromatic substitution of electron-deficient substrates, with limited success on electron-rich and neutral arenes. We previously established a cation radical accelerated nucleophilic aromatic substitution enabled by organic photoredox catalysis to expand the substrate scope of arene radiofluorination. Despite its broad reactivity, the similar physicochemical properties between phenoxy precursors and their corresponding aryl fluoride products complicate purification at high precursor loading. Here, we present a charged nucleofuge strategy that improves physicochemical differentiation between precursor and product, and enables highly regioselective radiofluorination, providing a unique platform for synthesizing 18 F-labeled arenes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80611-8",
+    "checked_at": "2026-12-18T01:01:24.101676+00:00"
+  },
+  "10.1038/s41467-026-80106-6": {
+    "text": "Coupling CO 2 reduction reaction (CO 2 RR) with the anodic ethylene glycol oxidation reaction (EGOR) enables concurrent formate production at both electrodes. However, the efficiency and durability of cathodic electrocatalysts limit this coupled electrolysis system. Herein, we report a trap-regulated strategy to in-situ construct a stabilized SnO 2 /MXene heterostructure for enhancing CO 2 RR durability. MXene with Ti vacancies draws electron density from SnO 2 , preventing the Sn oxides from degrading while improving charge transfer and the adsorption of reaction intermediates. The catalyst delivers >95% formate Faradaic efficiency (FE formate ) at industrial current densities up to 1.2 A cm −2 and sustains 1 A for over 800 hours in a membrane-electrode assembly. The coupled CO 2 RR//EGOR system yields a combined FE formate exceeding 180% (cathode: 95.3%; anode: 88.5%) and a durability for over 500 h at an industrial current of 1.5 A, establishing a competitive benchmark for membrane-electrode-assembly-based CO 2 RR electrolysis coupled with EGOR. Techno-economic analysis shows profit potential, supporting industrial formate production that combines CO 2 utilization with plastic waste reclamation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80106-6",
+    "checked_at": "2026-12-18T01:01:24.586516+00:00"
+  },
+  "10.1038/s41467-026-80485-w": {
+    "text": "Male fertility relies on the precise orchestration of molecular, metabolic, and cellular programs within the testis, yet the spatiotemporal mechanisms regulating these processes across a lifetime remain poorly defined. Here, we present a high-resolution spatiotemporal multi-omic single cell atlas of the pig testis, integrating 172,844 single-cell transcriptomes with 6.64 million spatially resolved cells across 13 developmental stages from fetal day 60 to reproductive decline stage (50 months). This resource defines a hierarchical framework of testicular cell populations and introduces a quantitative, spatially informed classification of seminiferous epithelial cycle stages. We delineate dynamic cell transitions and intercellular signaling networks that coordinate spermatogenesis, and uncover testicular microenvironmental regulatory circuits linking spermatid gene expression with localized metabolic domains. Furthermore, we demonstrate the utility of this spatiotemporal cell atlas in dissecting the genetic, molecular, and developmental architecture underlying semen quality traits in pigs and human male infertility. Altogether, we provide an invaluable resource ( https://ptsa.farmgtex.org ) for understanding spermatogenic regulation and its relevance to mammalian reproductive traits.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80485-w",
+    "checked_at": "2026-12-18T01:01:28.393845+00:00"
+  },
+  "10.1038/s41467-026-79956-x": {
+    "text": "A multicenter single arm phase II trial of lenvatinib and pembrolizumab was conducted in aggressive variant or neuroendocrine prostate cancer (AVPC/NEPC) [NCT04848337] Eligibility included males with AVPC/NEPC. Normal marrow, renal and liver function were required. Primary endpoint was 6-month progression free survival (PFS), secondary endpoints included safety, overall survival (OS), objective response rate and duration of response. Treatment was a combination of lenvatinib orally daily at a starting dose of 20 mg daily and intravenous pembrolizumab 200 mg every 21 days. 45 pretreated patients were enrolled. 30 (67%) had small cell/NEPC. 18 (40%) patients had liver metastases. 39 (87%) received prior chemotherapy. 28 (62%) received prior platinum-based therapy. 5 patients had grade 3 or 4 immune related adverse events. Of 40 response evaluable patients 10 (25%) had a partial response; 16 patients (40%) were progression free at 6 months, and the prespecified primary endpoint was met. The median PFS and overall survival (OS) were 4.0 (95% confidence interval 3.1-6.7 months) and 8.0 (95% confidence interval 5.9-12.3 months) months respectively. Lenvatinib and pembrolizumab demonstrated safety and efficacy in a previously treated patient population with no approved therapeutic options.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79956-x",
+    "checked_at": "2026-12-18T01:01:29.054910+00:00"
+  },
+  "10.1038/s41467-026-80660-z": {
+    "text": "Independent control of visible reflectivity and long-wave infrared emissivity within a single stack is essential for multispectral security but remains challenging because of the difficulty of decoupling these spectral responses in conventional photonic platforms. In this study, we propose a Bi-based dual-band crosstalk-free thermal meta-emitter consisting of a subwavelength ZnS/Bi/Ge/Cu multilayer stack for static, thickness-defined, and passively readable information encoding. The wavelength-dependent optical response of Bi allows the ZnS thickness to define visible structural color and the Ge thickness to tune long-wave infrared emissivity with minimal mutual interference. Unlike dynamically reconfigurable methods, the encoded responses are fixed during fabrication and can be read passively without external optical excitation or additional heating. Experimentally, the meta-emitter achieves an emissivity contrast greater than 0.6, approximately 80% sRGB gamut-area coverage in the 1931 chromaticity diagram, polarization-insensitive operation, and angular robustness up to 70°, while enabling low-cost, large-area fabrication. Prototypes use visually indistinguishable labels and targets to reveal covert long-wave infrared signatures for product authentication and infrared identification-friend-or-foe.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80660-z",
+    "checked_at": "2026-12-18T01:01:29.595759+00:00"
+  },
+  "10.1038/s41467-026-80406-x": {
+    "text": "Drug resistant epilepsy (DRE) impacts quality of life including in glioma patients. Multiple orthogonal strategies of matched perifocal and focal tissue obtained from DRE patients ( n = 4 female; n = 7 male) reveals enrichment of a distinct microglia polarization state elaborating diazepam binding inhibitor (DBI) confirmed with ex vivo culture of human brain tissue. DBI is also highly expressed in high-grade gliomas and is a negative prognostic for outcome. In male and female 6-10 week old mice epilepsy models, DBI inhibition using a lipid-conjugate signicantly reduces mortality, spontaneous arizing seizures, and anxiety in open field testing. In pre-clinical orthotopic high-grade glioma models, DBI inhibition significantly increased median survival in male and female mice through the reduction of fatty acid oxidation that induces glioma cell death by lipid peroxidation. In summary, DBI inhibition blocks seizure activity and increases survival in high-grade glioma models.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80406-x",
+    "checked_at": "2026-12-18T01:01:30.080211+00:00"
+  },
+  "10.1038/s41467-026-80715-1": {
+    "text": "Chemotherapy can promote antitumor immunity in part through activation of the cGAS–STING pathway, yet robust tumor-intrinsic interferon responses are often not achieved. The mechanisms that limit productive STING signaling under chemotherapy remain incompletely understood. Here we identify a previously unrecognized lysosome–NLRP3 axis that constrains DNA damage-induced innate immune signaling. Chemotherapeutic agents trigger lysosomal membrane permeabilization and cathepsin B release, promoting a noncanonical function of NLRP3. NLRP3 engages TBK1 and impairs its productive interaction with STING, thereby attenuating IRF3 activation and type I interferon production. Genetic or pharmacological inhibition of NLRP3 restores STING signaling and enhances interferon responses under chemotherapeutic agents. These effects are supported in multiple in vivo models and patient-derived organoids. Together, these findings establish a tumor-intrinsic, damage-coupled immune checkpoint, with NLRP3 as a druggable target for restoring the immunogenicity of chemotherapy.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80715-1",
+    "checked_at": "2026-12-18T01:01:30.568728+00:00"
+  },
+  "10.1038/s41467-026-81242-9": {
+    "text": "Despite rapid transformation under global changes, mountains remain poorly represented in global land cover products. We highlight that addressing this “mountain blind spot” is essential for accurately assessing climate impacts, monitoring towards meeting sustainable development goals, and risk planning.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41467-026-81242-9",
+    "checked_at": "2026-12-18T01:01:31.146580+00:00"
+  },
+  "10.1038/s41467-026-79938-z": {
+    "text": "Wnt signaling orchestrates key developmental processes, yet mechanisms restricting its spatial and temporal activity remain incompletely understood. Here we identify SorCS2, a VPS10p-domain sorting receptor, as a conserved regulator of Wnt signaling homeostasis. Integrating proteomics, cell biology, embryology, and vertebrate models, we show that SorCS2 interacts with the noncanonical Wnt receptor Ror2 and controls its trafficking, Wnt5a-induced internalization, and lysosomal degradation. In mouse dopaminergic progenitors, SorCS2 deficiency enhances responsiveness to canonical and noncanonical Wnt ligands, increases Ror2 phosphorylation, and amplifies downstream signaling of both Wnt signaling cascades. Loss of SorCS2 further disrupts the ligand-receptor feedback loop, leading to elevated Ror2, Wnt5a , and Wnt1 expression, accelerated proliferation and neurogenesis, and increased expression of Tcf4 , a gene implicated in neuropsychiatric disorders. Across vertebrate systems, SorCS2-dependent control of Ror2 signaling is required for anterior-posterior axis elongation, convergent extension, somitogenesis, and brain morphogenesis. These findings define a SorCS2-dependent sorting mechanism that fine-tunes morphogen receptor signaling during vertebrate neurodevelopment.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79938-z",
+    "checked_at": "2026-12-18T01:01:31.805801+00:00"
+  },
+  "10.1038/s41467-026-80422-x": {
+    "text": "Immune reactivity and collagen production are essential for tissue homeostasis and repair; however, when dysregulated, they contribute to fibrosis. Zinc finger protein 469 (ZNF469) has been identified as a transcriptional regulator of collagen synthesis in hepatic stellate cells (HSCs). Moreover, mutations in ZNF469 gene have been associated with abnormalities in extracellular matrix (ECM) organization and collagen deposition in human brittle cornea syndrome type 1, a subtype of Ehlers-Danlos syndrome. We find that ZNF469 is expressed not only in myofibroblasts and HSCs but also in CD68 + myeloid cells in human fibrotic livers. Global deletion of ZNF469 in mice limits liver fibrosis and is associated with elevated apoptosis of leukocytes and hyperlipidemia across multiple models of liver disease. Furthermore, myeloid cell-specific deletion of ZNF469 partially suppresses fibrosis in a model of steatohepatitis, indicating that ZNF469 contributes to the regulation of myeloid cell phenotype. In line with this, macrophages isolated from Znf469 -/- mice exhibit reduced expression of transforming growth factor β. In addition, global deletion of Znf469 attenuates lipopolysaccharide- or mitochondria-induced neutrophil chemotaxis, thereby limiting the inflammatory response. Supporting a broader role of ZNF469 in fibrotic disease, its deletion also prevents renal fibrosis in a model of unilateral ureteral obstruction and suppresses collagen expression in the skin. In summary, these findings reveal a role of myeloid cell-expressed ZNF469 in the regulation of inflammation and fibrosis and expand our understanding of the mechanisms underlying fibrotic processes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80422-x",
+    "checked_at": "2026-12-18T01:01:32.287162+00:00"
+  },
+  "10.1038/s41467-026-79955-y": {
+    "text": "Aqueous zinc metal batteries are promising for next-generation energy storage but suffer from transition-metal dissolution and irreversible phase transitions in positive electrodes, plus parasitic reactions and dendrite growth at negative electrodes. Here, we introduce polyols into colloidal electrolytes to address these issues, using sorbitol and fumed silica as a model system. The nanoscale size and good hydrophilicity of silica increase electrolyte viscosity, ensuring long-term colloidal stability over years. Despite high viscosity, Zn-ion transport does not slow but instead increases via electroosmotic flow and continuous silica-based pathways. Sorbitol mitigates irreversible and uneven silica adsorption on negative electrodes, promoting uniform Zn deposition. Consequently, pouch cells retain 82.3% of their initial capacity after 30 days of storage, and 104.9 % after 130 cycles at 5 mA cm −2 and 60 o C. These results, achieved using industrial nonwoven separators, highlight the potential of colloidal electrolytes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79955-y",
+    "checked_at": "2026-12-18T01:01:32.670195+00:00"
+  },
+  "10.1038/s41467-026-80333-x": {
+    "text": "Meiotic initiation marks a critical cell-fate decision during spermatogenesis, yet the upstream transcriptional control remains obscure. Here, through single-nucleus transcriptional profiling of human and mouse spermatogenic cells, we identify SBNO1 as an essential regulator of the mitosis-to-meiosis transition. Its germline knockout disrupts the differentiated spermatogonial compartment and progression through the mitosis-to-meiosis transition, resulting in complete male sterility. We find that SBNO1 occupies the promoters of meiotic entry activators, Mettl16 and Kdm2a , and that its function depends on interaction with RBM15, which facilitates its assembly into nuclear condensates via phase separation. Structure-guided mutagenesis identifies key conserved residues whose mutation disrupts RBM15-dependent condensate formation and diminishes target gene transcription; in HEK293T cells, the E849R/R850E mutant additionally shows altered G1/S progression. Our results support a model in which SBNO1 interacts with RBM15 to form nuclear condensates, while SBNO1 promoter occupancy and this interaction contribute to promoter-associated transcription and target gene activation. This work reveals a regulatory framework in which a tissue-enriched factor forms nuclear condensates that contribute to a developmentally programmed transcriptional switch.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80333-x",
+    "checked_at": "2026-12-18T01:01:33.103108+00:00"
+  },
+  "10.1038/s41467-026-79857-z": {
+    "text": "Neural integrators convert brief inputs into persistent activity and underlie functions such as working memory, evidence accumulation, and gaze holding. Classical integrator models typically rely on finely tuned recurrent connectivity. Here we identify a biologically plausible route by which randomly connected noisy spiking networks can approximate integration. Mean-field theory (MFT) reveals surprisingly simple dynamics in such networks, governed by the mean recurrent weight and mean feedforward weight, and shows that linear integration critically depends on noise. We further show that such integrator networks can be learned through a local, reward-modulated two-trace plasticity rule. Comparing the model with experimental results from a delay-switching tactile decision-making task, we find that it reproduces key features of learning-related changes in cortical ramping activity. It also qualitatively captures oculomotor persistent activity and offers a biological mechanism for the drift–diffusion description of evidence accumulation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79857-z",
+    "checked_at": "2026-12-18T01:01:33.583501+00:00"
+  },
+  "10.1038/s41467-026-80324-y": {
+    "text": "Bestrophin-4 (Best4), a member of the bestrophin family of Ca 2+ -activated anion channels, has been implicated to play important roles in the intestines, but its biophysical properties and regulatory mechanisms remain poorly understood. Here, we solve the structure of human Best4, which exhibits a significantly higher open probability compared to that of other bestrophin paralogs, and find that the mitochondrial protein glutamate dehydrogenase 1 (GDH1) interacts with Best4 and inhibits the channel function in a neck gate-dependent manner. Importantly, Best4 permeates both glutamate and α-ketoglutarate, the substrate and product of GDH1, respectively, and the inhibitory effect of GDH1 on Best4 is specifically relieved by intracellular glutamate. Moreover, we narrow down a Best4-GDH1 interacting domain to the C-terminus of Best4. Together, our results reveal critical structure-function and regulatory components of Best4 and expand the network of membrane-associated metabolic signaling mediated by bestrophin channels and glutamate metabolic enzymes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80324-y",
+    "checked_at": "2026-12-18T01:01:34.077456+00:00"
+  },
+  "10.1038/s41467-026-80509-5": {
+    "text": "Single-cell spatial transcriptomics reveals how individual cells are arranged in healthy and diseased tissues, creating a need for tissue segmentation methods that accurately define discrete compartments and organize cells into functional multicellular units. Most existing methods rely on spatial smoothing to define broad spatial domains, often blurring boundaries between adjacent tissue regions. We describe Tessera, an algorithm that addresses tissue segmentation with a distinct approach, dividing the tissue into small multicellular tiles whose edges align with natural tissue boundaries. Tessera integrates edge-preserving smoothing, topological data analysis, and agglomerative spatial clustering informed by tissue morphology. Through systematic benchmarking, we demonstrate that Tessera more accurately defines spatial domains with sharp boundaries. We further show that Tessera identifies known anatomical structures in healthy mouse brain and human lymph nodes, as well as precise tumor-stromal boundaries in colorectal cancer and disease-associated niches in lung cancer. Tessera scales to millions of cells and hundreds of samples across a wide range of spatial transcriptomics and proteomics technologies, consistently delineating diverse tissue structures with accurate boundaries.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80509-5",
+    "checked_at": "2026-12-18T01:01:34.437657+00:00"
+  },
+  "10.1038/s41467-026-79899-3": {
+    "text": "Novel strategies are needed to improve tuberculosis (TB) treatment outcomes. In this phase 2b randomised, double-blind, placebo-controlled trial, adults with newly diagnosed pulmonary TB were randomly assigned to standard TB treatment plus acetylsalicylic acid (ASA, 300 mg), ibuprofen (IBU, 400 mg) or placebo for 8 weeks. The co-primary endpoints were time to a 67% reduction in the clinical TB score (TBS) and time to stable sputum culture conversion (SCC). Of 221 randomised participants, 210 were analysed ( n = 70 per group). NSAIDs were safe and well tolerated, the most common adverse events being dyspepsia, drug-induced hepatitis and hypertension, with no treatment-related deaths. Neither co-primary endpoint was met: versus placebo, hazard ratios were 1.175 (95% CI 0.808–1.709; ASA) and 1.138 (0.781–1.658; IBU) for TBS, and 1.220 (0.846–1.760) and 1.182 (0.814–1.716) for SCC. Secondary endpoints showed no significant differences, except for earlier radiological cavity resolution with ASA (risk difference 0.22, 95% CI 0.07–0.36) and IBU (0.14, 0.00–0.27) at week 8 and sustained at week 24 with ASA (0.25, 0.04–0.43). IBU was associated with greater TBS improvement in multidrug-resistant TB. Further studies should identify potential responders and assess the effects of adjunctive NSAIDs on lung healing. (NCT04575519).",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79899-3",
+    "checked_at": "2026-12-18T01:01:35.034605+00:00"
+  },
+  "10.1038/s41467-026-80673-8": {
+    "text": "Designing structural alloys that combine high strength with ductility at cryogenic temperatures remains a grand challenge in materials science. We overcome this by engineering chemically graded, nanolayered precipitates with a severely distorted interface in a spinodal complex concentrated alloy. This interfacial architecture enables exceptional strength-ductility synergy down to 4 kelvins by a dual mechanism: it promotes dislocation transmission to mitigate stress concentration while simultaneously generating a high density of stacking faults that act as potent barriers to dislocation motion. Consequently, our alloy achieves an excellent synergy of tensile strength and toughness at cryogenic temperatures, placing it among the highly competitive advanced alloys for low-temperature applications. This work establishes a paradigm for designing high-performance structural alloys essential for demanding cryogenic applications, from space exploration and next-generation hydrogen storage to superconducting magnets for fusion reactors and infrastructure for polar environments.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80673-8",
+    "checked_at": "2026-12-18T01:01:36.199297+00:00"
+  },
+  "10.1038/s41467-026-81180-6": {
+    "text": "Marine heatwaves are increasing in frequency, severity, and spatial extent, negatively impacting coral reefs in the short term. Yet we hypothesize that long-term exposure to repeated marine heatwaves may select for increasingly thermally resilient coral reefs. To test this hypothesis, we examined five related resilience metrics across 1,864 sites from 1995 to 2023 and differences in 51 coral genera across 402 sites from 1995 to 2019. Our global analysis revealed a fundamental distinction between the effects of individual and repeated heatwave exposure: intense individual heatwaves increased the probability and magnitude of impacts while suppressing recovery, whereas repeated exposure was associated with reduced impacts and earlier, faster recovery, but at the cost of diversity and declining upper limits of coral cover. These findings suggest that some coral reefs are reorganizing to become increasingly resilient to marine heatwaves, but reduced diversity may increase vulnerability to other disturbances.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81180-6",
+    "checked_at": "2026-12-18T01:01:36.648377+00:00"
+  },
+  "10.1038/s41467-026-80481-0": {
+    "text": "Electrochemical chlorine evolution in chloride-containing water offers a promising route for decentralized water purification, yet its practical application is limited by competition from oxygen evolution reaction and progressive catalyst deactivation. Here we show that dissolved Mn 2+ , a common constituent of natural and contaminated waters, can serve as an operational precursor for the spontaneous formation of a MnO x interphase on chlorine-evolving anodes. Operando electrochemical and spectroscopic analyses, differential electrochemical mass spectrometry, and density functional theory calculations reveal that this interphase reconstruction promotes chloride activation through the Volmer-Heyrovsky pathway while disfavouring oxygen evolution. On Pt, spectroscopic results indicate the reconstructed interface increases free-chlorine production by 68.2-fold and accelerates ciprofloxacin degradation by 11.4-fold relative to the unmodified anode. Quenching experiments, probe analyses, and structure-reactivity relationships identify HClO/ClO − as the dominant oxidants responsible for the selective removal of electron-rich pollutants. The strategy is extendable to other chlorine-evolving anodes and remains effective in complex water matrices, enabling pollutant degradation and rapid disinfection. These findings establish dissolved manganese as an in situ interfacial precursor for improving electrochemical chlorine oxidation in water treatment.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80481-0",
+    "checked_at": "2026-12-18T01:01:37.078709+00:00"
+  },
+  "10.1038/s41467-026-80214-3": {
+    "text": "Pathological cardiac remodeling under sustained pressure overload drives heart failure (HF), but its molecular mechanisms remain unclear. Here we show that serine/threonine kinase 39 (STK39) is a critical mediator of this process. STK39 is elevated in hypertrophic and failing human hearts and in mice after transverse aortic constriction. Cardiomyocyte-targeted Stk39 knockdown attenuates cardiac hypertrophy, preserves ventricular function, and curtails fibrosis in vivo, whereas Stk39 silencing blunts angiotensin II-induced hypertrophic growth, fibrosis, and mitochondrial dysfunction in isolated cardiomyocytes. Multi-omics and validation identify IFIT3 as a downstream target. Mechanistically, STK39 interacts with IFIT3 and competes with the E2/E3 ligase UBE2O, protecting IFIT3 from ubiquitination and degradation. Stabilized IFIT3 impairs mitochondrial homeostasis via VDAC2, eliciting reactive oxygen species accumulation, calcium mishandling, and Calcineurin/NFATc3 activation, driving pathological gene transcription. The STK39-IFIT3 axis links mitochondrial dysfunction to hypertrophic signaling and is a potential therapeutic target for pressure overload-induced HF.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80214-3",
+    "checked_at": "2026-12-18T01:01:37.577750+00:00"
+  },
+  "10.1038/s41467-026-80320-2": {
+    "text": "Intestinal colonization is a prerequisite for invasive Klebsiella pneumoniae infection, yet the host-derived metabolic signals that promote progression from colonization to systemic disease remain poorly understood. Here, we identify arginine as a host-derived metabolite that is consistently enriched across antibiotic-induced dysbiosis, intestinal inflammation, and dietary perturbation, and demonstrate that elevated intestinal arginine promotes K. pneumoniae pathogenicity. Arginine enhances capsular polysaccharide production and virulence-associated phenotypes in hypervirulent, convergent carbapenem-resistant hypervirulent, and classical carbapenem-resistant K. pneumoniae lineages under multiple gut-relevant nutritional conditions. Mechanistically, intracellular arginine uptake through the ArtP transporter activates the transcriptional regulator ArgR, which promotes capsule biosynthesis by directly binding promoters within the cps locus and enhancing expression of the capsule regulator rmpA . In mouse models, elevated intestinal arginine increases bacterial colonization, facilitates early dissemination from the intestine, and exacerbates systemic infection, whereas disruption of bacterial arginine sensing or depletion of intestinal arginine attenuates these effects. Together, our findings identify intestinal arginine as a host-derived metabolic cue that links dysbiosis to enhanced K. pneumoniae virulence and suggest that modulation of intestinal arginine availability may represent a potential strategy to limit colonization and invasive infection.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80320-2",
+    "checked_at": "2026-12-18T01:01:38.086659+00:00"
+  },
+  "10.1038/s41467-026-80410-1": {
+    "text": "Photons are among the most important carriers of quantum information owing to their rich degrees of freedom, including various spatiotemporal structures. The ability to characterize these degrees of freedom, as well as the hidden correlations among them, directly determines whether they can be exploited for quantum tasks. While various methods have been developed for measuring the spatiotemporal structure of classical light fields, owing to the technical challenges posed by weak photon flux, there have so far been no reports of observing such structures in their quantum counterparts, except for a few studies limited to correlations within individual degrees of freedom. Here, we propose and experimentally demonstrate a self-referenced, high-efficiency, and all-optical method, termed three-dimensional imaging of photonic wave packets, for comprehensive characterization of the spatiotemporal structure of a quantum light field, namely, the biphoton spatiotemporal wave packet. Benefiting from this developed method, we successfully observe the spatial–spatial, spectral–spectral, and spatiotemporal correlations of biphotons generated via spontaneous parametric down-conversion, revealing rich local and nonlocal spatiotemporal structure in quantum light fields.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80410-1",
+    "checked_at": "2026-12-18T01:01:38.509411+00:00"
+  },
+  "10.1038/s41467-026-81098-z": {
+    "text": "Fine particulate matter (PM 2.5 ) harms early-life health, but assessments restricted to live births overlook losses occurring before birth. Here we develop a pregnancy–delivery–survival three-stage framework and perform a static, discrete-event micro-simulation study to project how many pregnancies, live births and infants surviving to age one would be gained if PM 2.5 were reduced to the World Health Organization interim targets. Using data on 148,132 women with pregnancy potential in 48 low- and middle-income countries, we combine machine-learning-derived individual transition probabilities with PM 2.5 exposure–response functions. Reducing PM 2.5 to 10 µg/m 3 is associated with 24.6 (95% confidence interval: 20.6–28.6) additional surviving infants per 1,000 women, through more pregnancies and fewer stillbirths and infant deaths. Across the 48 countries, this corresponds to 2.97 (2.36–3.46) million additional infants in 2020, or 4.71% of all infants, with the largest projected gains in the poorest wealth quintile. Cleaner air could reduce early-life losses and narrow health inequalities.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81098-z",
+    "checked_at": "2026-12-18T01:01:39.043160+00:00"
+  },
+  "10.1038/s41467-026-80352-8": {
+    "text": "Bestrophin-3 (Best3) belongs to the bestrophin family of Ca 2+ -activated anion channels, but cannot be activated by Ca 2+ alone. Here, we solve the structure of Best3, which exhibits a significantly lower open probability compared to that of other bestrophin paralogs, and find that the mitochondrial protein glutaminase not only enables the function of Best3 as a Ca 2+ -activated Cl⁻ channel through opening the channel gates, but also promotes Best3’s permeability to glutamate, the product of glutaminase. Moreover, we identify interactions between Best3 and both isoforms of glutaminases (GLS1 and GLS2), and map out a C-terminal domain right next to an auto-inhibitory segment on Best3 and an N-terminal domain on GLS2 critical for the interaction. Additionally, Best3 can be activated by gamma-aminobutyric acid. Together, our results reveal critical regulators of Best3 and further support membrane-associated metabolic signaling through selective coupling between bestrophin channels and glutamate metabolic enzymes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80352-8",
+    "checked_at": "2026-12-18T01:01:39.535070+00:00"
+  },
+  "10.1038/s41467-026-80383-1": {
+    "text": "Cellular metabolism regulates HIV/SIV replication and reservoir establishment, yet how infection and antiretroviral therapy initiation (ARTi) shape CD4⁺ T cell metabolism in vivo remains poorly defined. Using the SIVmac239 female macaque model, we integrate MIST-based single-cell metabolic profiling, transcriptomics, lipidomics and genome-scale metabolic modeling to characterize this metabolic remodeling. At peak viremia, CD4⁺ T cells exhibit profound suppression of de novo fatty-acid (FA) synthesis, evidenced by acetyl-CoA carboxylase-1 (ACC1) downregulation, inhibition of lipid-anabolic reactions, and depletion of membrane phospholipids. This state is driven by type I interferon (IFN-I) responses, and IFN-I suppresses ACC1 in vitro. Pharmacologic inhibition of FA synthesis enhances T cell activation and exerts direct antiviral effects. Following ARTi, most metabolic pathways in CD4 + T cells are suppressed, whereas oxidative phosphorylation (OXPHOS) remains elevated and its levels in effector memory cells correlate with cell-associated SIV-DNA. These findings identify IFN-driven FA synthesis suppression as an effector mechanism during acute viral infection, and persistent OXPHOS in effector CD4⁺ T cells as a metabolic correlate of early reservoir establishment.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80383-1",
+    "checked_at": "2026-12-18T01:01:39.922958+00:00"
+  },
+  "10.1038/s43247-026-04273-6": {
+    "text": "Understanding the factors that control strain distribution on faults is important for earthquake hazard assessment. Here, we combine pre-, co-, and post-seismic satellite radar observations to characterize graben-wide triggered deformation on shallow subsidiary faults in the 2025 normal-faulting Dingri earthquake. We find two distinct behaviors: an instantaneous response captured only within the coseismic window and a time-dependent aseismic response that persists for months after the earthquake. The temporal evolution of aseismic slip, with power-law spatial decay of displacement amplitudes, resembles shallow afterslip on the Dingmuco fault, indicating rate-strengthening frictional properties. The triggered deformation exhibits postseismic localization and a weak correlation between fault-across offsets and fault length, implying incipient stages of triggered faults. Using kinematic finite-element modeling, we show that graben yield strength controls the pattern and decay of off-fault strain. Graben-wide deformation occurs when the yield strength is low in the elastoplastic regime. Our study highlights the important role of mechanical weakness in driving graben-wide deformation in rift zones.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04273-6",
+    "checked_at": "2026-12-18T01:01:51.310192+00:00"
   }
 }
