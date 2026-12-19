@@ -13963,5 +13963,376 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s43247-026-04273-6",
     "checked_at": "2026-12-18T01:01:51.310192+00:00"
+  },
+  "10.1038/d41586-026-03778-6": {
+    "text": "Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03778-6",
+    "checked_at": "2026-12-19T00:54:25.808467+00:00"
+  },
+  "10.1038/d41586-026-04144-2": {
+    "text": "Journals are quick to promise rapid publication times. What if they had to do the same for corrections?",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04144-2",
+    "checked_at": "2026-12-19T00:54:26.954274+00:00"
+  },
+  "10.1038/d41586-026-04172-y": {
+    "text": "We hear what scientists at the NeurIPS AI conference think the next year holds. Hear the biggest stories from the world of science | 18 December 2026",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04172-y",
+    "checked_at": "2026-12-19T00:54:27.513606+00:00"
+  },
+  "10.1038/d41586-026-03912-4": {
+    "text": "Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03912-4",
+    "checked_at": "2026-12-19T00:54:29.015383+00:00"
+  },
+  "10.1038/d41586-026-04106-8": {
+    "text": "The inclusion of watermarking or random characters can change the accuracy of model outputs.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04106-8",
+    "checked_at": "2026-12-19T00:54:29.655328+00:00"
+  },
+  "10.1038/d41586-026-04073-0": {
+    "text": "Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04073-0",
+    "checked_at": "2026-12-19T00:54:31.508145+00:00"
+  },
+  "10.1126/science.aeo8920": {
+    "text": "On 27 February 2004, Science published the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase” by I. E. Wertz et al. (1). In 2026, comments on PubPeer (2) identified an anomaly in Fig. 2B. The authors provided Science with original images that confirmed that this anomaly was the result of a splice between lanes B and C. The authors also acknowledged that in fig. S11 the β-tubulin loading controls for DDB1 and CUL4A were duplicated. A similar figure in Wertz’s PhD thesis (3) that was based on the same data as fig. S11 does not show a duplication, which strongly suggests that the error was introduced during figure assembly. Science is posting this Editor’s Note to alert readers to these issues. We are not taking further action because the main conclusions of the paper remain supported.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-19T00:54:52.727547+00:00"
+  },
+  "10.1038/s41558-026-02812-9": {
+    "text": "Data centres’ race for critical minerals threatens the energy transition, risking new mineral and energy lock-ins. We call for demand-oriented management of artificial intelligence infrastructure that enables policymakers to align its growth with planetary boundaries, and corporations to implement industry-specific sustainability blueprints.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41558-026-02812-9",
+    "checked_at": "2026-12-19T00:55:10.145554+00:00"
+  },
+  "10.1038/s41467-026-80698-z": {
+    "text": "Malaria incidence is resurging in Rwanda despite sustained deployment of artemisinin-based combination therapies, raising concerns about the evolution of drug-resistant Plasmodium falciparum . We analyse targeted genomic data from 1,176 clinical isolates collected between 2021 and 2025. Parasites show genetic continuity across sampling periods and regions, with no evidence, at the resolution of the seven loci examined, of complete population replacement or expansion of a single dominant lineage. The kelch13 R561H-K189T genotype markedly increases during the resurgence and occurs across multiple intermingled phylogenetic backgrounds. All isolates carry the pfmdr1 N86 consensus genotype, with no 86Y detected. Serial-propagation and co-culture experiments using freshly collected, non-cloned isolates show enrichment of K189T- and K189N-containing parasite backgrounds under the applied culture conditions. Here, we show that the recent malaria resurgence in Rwanda is accompanied by temporal restructuring of an established parasite population and identify genomic patterns requiring prospective phenotypic and isogenic functional validation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80698-z",
+    "checked_at": "2026-12-19T00:55:18.364587+00:00"
+  },
+  "10.1038/s41467-026-81253-6": {
+    "text": "Ferroelectric materials underpin emerging ultralow power, nonvolatile memory, logic, and neuromorphic technologies. However, achieving reliable polarization switching while suppressing leakage at nanometer scales remains a critical bottleneck. Here, we demonstrate that self-assembled antiphase boundaries (APBs) act as active nanoscale regulators of both ferroelectric switching and electronic transport in epitaxial Mn-modified potassium sodium niobate thin films. High-resolution piezoresponse force spectromicroscopy directly visualizes discrete, quantized domain wall motion, manifested as nanoscale “hops” and “skips” resulting from their repeated pinning-depinning interactions at APBs. APBs are demonstrated to exhibit a dual functionality, simultaneously serving as domain nucleation centers and pinning sites, thereby controlling switching pathways, kinetics, and retention. Complementary nanoscale transport measurements reveal a competing defect landscape in which APBs act as resistive barriers, whereas strain-induced [110]-oriented conductive hotspots provide preferential charge transport channels. The competition between these alternative strain relief mechanisms establishes a direct link between polarization control and electronic conduction. Our findings establish APBs as powerful design elements for defect-engineered ferroelectric nanoelectronics and ultrascaled functional devices.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81253-6",
+    "checked_at": "2026-12-19T00:55:19.163821+00:00"
+  },
+  "10.1038/s41467-026-80370-6": {
+    "text": "Soil moisture is vital to the hydrological cycle, yet its seasonal dynamics and underlying drivers remain poorly understood. Here we show a widespread intensification of soil moisture contrasts between dry and wet seasons over the past decades in both reanalysis data and model simulations. Combining model experiments with optimal fingerprinting, we attribute changes in global soil moisture seasonality to both greenhouse gases and aerosols via an asymmetric seasonal water balance. Increased wet-season water inputs and enhanced dry-season evapotranspiration produce a “wetter wet season, drier dry season” water balance, while soil moisture storage integrates these seasonal signals, leading to more widespread same-direction changes across seasons. Deep-layer soil moisture seasonality and its changes mirror surface patterns but weaken with depth, while concurrent drying in the dry and wet seasons becomes more widespread with depth. Under future warming, further seasonality increases are governed by asymmetric drying between dry and wet seasons. Our results highlight escalating hydroclimatic risks and water management challenges under climate change.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80370-6",
+    "checked_at": "2026-12-19T00:55:19.635018+00:00"
+  },
+  "10.1038/s41467-026-81117-z": {
+    "text": "Living cells mirror computer programs in how they receive signals, update internal memory, and execute corresponding functions. To make tuning these cellular behaviors as straightforward as writing code could advance basic research and therapeutic development. While advances in biosensors have enabled cells to receive signals from various stimuli, few methods exist to update cellular memory and direct behaviors to execute. Here, we develop a framework for using genome-integrated recombinase genetic programs as memory that dictates state-specific behaviors. Using orthogonal recombinases, we design and evaluate several Stepwise Gene Expression Programs (STEPs), finding that utilizing tyrosine recombinases for sequential gene excision (TRex) leads to the highest efficiency. We combine TRex with a breast cancer biosensor, αHER2-SynNotch, which enable cells to remember and respond to encountering HER2-positive cancer cells. Our framework provides biological memory and conditional expression capabilities that, combined with sensing and effector functions, enable programming of cells to perform complex behaviors.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81117-z",
+    "checked_at": "2026-12-19T00:55:20.366787+00:00"
+  },
+  "10.1038/s41467-026-80497-6": {
+    "text": "During CNS regeneration, neuroepithelial-derived oligodendrocyte progenitor cells (OPCs) can cross germ-layer boundaries to generate neural-crest-derived Schwann cells (SCs), but the underlying mechanism and disease relevance remain unclear. Here, we combine single cell genomics in rodent models of CNS injury and samples from multiple sclerosis patients to characterise OPC-derived SCs. We discover that integrin signalling and bone morphogenetic protein (BMP) activation activate a core SOX10/OLIG2 transcriptional circuit to drive OPC-to-SC differentiation. We show that OPC-derived SCs myelinate in vitro and in vivo, and when generated by direct SOX10/OLIG2 manipulation, integrate into astrocyte-rich territories that have been reported as exclusionary for transplanted peripheral SCs. Together, these findings define a molecular mechanism of adult plasticity, whose transcriptional signature is conserved in human MS lesions, enabling the control of OPC fate choices beyond their germ layer origin for CNS repair.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80497-6",
+    "checked_at": "2026-12-19T00:55:20.862168+00:00"
+  },
+  "10.1038/s41467-026-81144-w": {
+    "text": "Multiplexed protein imaging enables spatially resolved analysis of molecular organization in tissue, but existing platforms are limited in scalability, throughput, and integration with RNA measurements and interpretable computational analysis. Here, we present an integrated spatial omics framework that combines multiplexed protein and RNA imaging with explainable machine learning to map cell-type-specific molecular and structural architectures at tissue scale. Using this platform, we profile up to 46 proteins and 79 RNA species across ~370,000 cells in male mouse brain at diffraction-limited subcellular resolution ( ~ 260 nm). We develop a scalable, open-source pipeline for large-scale image analysis and demonstrate that nuclear protein and chromatin features alone enable accurate brain cell-type classification and mapping of spatial organization. Explainable deep learning identifies interpretable, cell-type-specific subnuclear structural features, which we independently validate through quantitative analysis. This framework enables tissue-scale cell-type classification and structural feature discovery, providing a broadly applicable platform for mechanistic studies, high-content screening, and translational applications.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81144-w",
+    "checked_at": "2026-12-19T00:55:21.349236+00:00"
+  },
+  "10.1038/s41467-026-81103-5": {
+    "text": "Macroscopic polymer properties are shaped not only by repeat-unit chemistry but also by how polymers are synthesized, processed and formulated. Yet most polymer machine-learning pipelines rely on structure-only encoders that reduce each material to a repeat-unit representation. We introduce Holistic History-aware Text (HHT), which represents polymer composition, synthesis routes and processing conditions as natural-language descriptions. A frozen pretrained large language model embeds these descriptions, and a lightweight regression head predicts properties. HHT distinguishes samples that share monomer chemistry but differ in synthesis or processing history and accommodates complex formulations for which a canonical repeat-unit representation is unavailable. Using this representation, we curate 8,831 records from 1,277 papers covering glass transition temperature, melting temperature, Young’s modulus, ultimate tensile strength, dielectric constant and refractive index. Evaluation on these datasets shows that HHT improves predictive performance on average across the six properties, extending structure–processing–property learning to heterogeneous literature-derived records.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81103-5",
+    "checked_at": "2026-12-19T00:55:22.171377+00:00"
+  },
+  "10.1038/s41467-026-80317-x": {
+    "text": "Separating associated ion pairs with nearly indistinguishable physicochemical structure and hydration characteristics represents a pivotal bottleneck for the sustainable supply of critical metals. Herein, we report a Dynamic Hydration Shell Gating (DHSG, dynamic dehydration-induced differential adsorption) strategy for high selective ion separation. Dual-site graphene oxide nanochannels mediate sequential ion transport: Dehydration sites dynamically strip hydration shells, and adsorption sites then selectively sequester the resulting dehydrated ions. This strategy delivers high separation factors (Sc/Al: 105–185; Ga/Zn: 133–238; Ga/Al: 50–101; Mo/Re: 17–65), outperforming all state-of-the-art lamellar membranes. We identify the hydration shell fluctuation barrier as a universal thermodynamic descriptor for ion selectivity—validated across 11 ion pairs—thus establishing a transformative design principle that transcends empirical parameters. An innovative adsorption-separation protocol enables continuous enrichment and recovery of up to 96% of individual metal ions, offering a revolutionary platform for critical metal recycling for next-generation ion separation technologies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80317-x",
+    "checked_at": "2026-12-19T00:55:22.993578+00:00"
+  },
+  "10.1038/s41467-026-80574-w": {
+    "text": "Anti-BCMA CAR-T cell therapy transforms the treatment of relapsed/refractory multiple myeloma (RRMM), yet limited persistence and progressive functional decline remain major causes of relapse. Leukapheresis products from heavily pretreated patients are depleted of early-memory T cells, highlighting the need for manufacturing strategies that restore durable T-cell fitness. Here, we develop and validate a GMP-compatible CD62L enrichment-based platform that generates early-memory BCMA CAR-T products from MM patient-derived leukapheresis material. The resulting CD62L-enriched CAR-T cells display enhanced proliferative capacity, reduced exhaustion and sustained polyfunctionality during repeated antigen exposure. In disseminated and extramedullary MM xenograft models, CD62L-enriched CAR-T cells provide superior tumor control and persistence compared with traditionally manufactured products. Single-cell transcriptomic and plasma proteomic analyses identify stemness, metabolic and cytokine programs associated with durable antitumor function. These findings establish a clinically translatable strategy for generating persistent early-memory BCMA CAR-T cells and support its clinical evaluation in patients with RRMM.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80574-w",
+    "checked_at": "2026-12-19T00:55:23.554336+00:00"
+  },
+  "10.1038/s41467-026-81139-7": {
+    "text": "Rapid advances in synthetic biology have enabled novel delivery strategies using engineered probiotics capable of targeted molecular delivery and intelligent microenvironment sensing. Here, we develop EcNRA7, an engineered probiotic featuring: (1) modular heterologous retinoic acid biosynthesis, and (2) an environmentally responsive circuit integrating synchronized lysis with optogenetic repression through an NIMPLY logic gate, ensuring darkness-specific retinoic acid release. EcNRA7 achieves transient skin colonization with oscillatory population dynamics, demonstrating both short- and long-term safety without phototoxicity. The engineered probiotic exerts multimodal anti-acne effects through Cutibacterium acnes suppression and continuous retinoic acid-mediated modulation of local inflammation and lipid metabolism. This work establishes a foundation for microbiome-based precision therapy in dermatology and provides a platform for developing living biotherapeutics with clinical translation potential.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81139-7",
+    "checked_at": "2026-12-19T00:55:24.209946+00:00"
+  },
+  "10.1038/s41467-026-80271-8": {
+    "text": "Efferocytosis, the phagocytic clearance of apoptotic cells by macrophages, is an anti-inflammatory process essential for tissue homeostasis and wound resolution. Within tumors however, the efferocytic activity of tumor-associated macrophages (TAMs), helps to establish an immunosuppressive tumor microenvironment (TME). Given the established importance of estrogens, notably 17β-estradiol (E2), as regulators of macrophage function within the TME we query the extent to which this hormone, acting through its cognate estrogen receptor (ER), modulated efferocytosis in females and how this impacted tumor pathobiology. These studies reveal that E2 induces calcium-dependent activation of the transcription factor NFATC1, increasing CX3CR1 expression and the efferocytotic capacity of macrophages resulting in the suppression of type I interferon signaling. Notable in this regard is our observation in tumor models that preconditioning with inhibitors of ER or CX3CR1 signaling enhanced the efficacy of radiation therapy by inhibiting efferocytosis, reversing TAM-mediated immune suppression and increasing intratumoral T-cell activation. Collectively, these findings identify E2-regulated efferocytosis as a mechanism of immune suppression and validate ER and CX3CR1 as therapeutic targets that can be exploited to improve response to radiation therapy.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80271-8",
+    "checked_at": "2026-12-19T00:55:24.712568+00:00"
+  },
+  "10.1038/s41467-026-81133-z": {
+    "text": "The brain is comprised of distributed functional networks that operate on diverse time scales. Evidence from precision functional magnetic resonance imaging (fMRI) shows that canonical networks, including default (DN), frontoparietal control (FPCN), and dorsal attention (dATN), each fractionate into multiple finely interdigitated networks. However, as fMRI is insensitive to fast processes underlying neural communication, there remains a need to neurophysiologically characterize individual-level network fractionation. We conducted a simultaneous EEG-fMRI study, including multiple sessions per individual, resting-state and task conditions, and carbon wire loop sensors for optimized artifact correction. Using precision network mapping, we discovered dissociable electrophysiological correlates of blood-oxygen-level-dependent activity for two networks within the boundaries of the canonical DN. One (DNa) related more positively with alpha and high-beta power, while another (DNb) related more negatively with theta and low-beta power. Univariate and machine learning analyses further revealed electrophysiological dissociations between networks within the canonical FPCN (FPCNa versus FPCNb) but not dATN. The network-specific electrophysiological activity patterns were reliable across sessions, only modestly variable between resting-state and demanding task conditions, and observable for neighboring nodes of different networks across multiple cortical zones. Our findings provide insight into rhythmic neural processes that fine-grained networks may engage to support divergent cognitive operations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81133-z",
+    "checked_at": "2026-12-19T00:55:25.347394+00:00"
+  },
+  "10.1038/s41467-026-80072-z": {
+    "text": "Epidemiological investigations have associated the clinical application of digoxin with an elevated risk of malignancy. To understand why, we discover that in immunocompetent models, digoxin at low, safe doses facilitates tumor metastasis by acting as an inducer of multiple inhibitory immune checkpoints. Among them, the PD-1/PD-L1 axis plays a pivotal role. Digoxin coordinates PD-L1 production from mRNA to protein in cancer cells through various mechanisms. Notably, in the pursuit of digoxin’s mechanisms, we unexpectedly observe that endogenous digoxin (ED) levels are significantly upregulated in breast cancer models, correlating with increased metastasis. When specific nanobodies (Nbs) are developed to functionally inhibit ED, pulmonary tumor metastasis is reduced. Notably, the effectiveness of Nbs can be significantly improved by dual targeting ED and endogenous ouabain (EO), another steroid chemically similar to ED. Finally, Nbs simultaneously targeting ED, EO, and PD-1 exhibits significant synergy in suppressing tumor progression with a favorable safety profile.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80072-z",
+    "checked_at": "2026-12-19T00:55:26.058691+00:00"
+  },
+  "10.1038/s41467-026-80605-6": {
+    "text": "Olefin cross-coupling has emerged as a powerful strategy for constructing C(sp 3 )–C(sp 3 ) bonds from simple and abundant feedstocks such as alkenes; however, achieving tail-to-tail regioselectivity remains a longstanding challenge. Herein, we report a modular approach that reliably enables this regiochemical outcome. This strategy leverages in situ Brown hydroboration of unactivated alkenes to generate linear organoboranes, which are directly engaged in a photocatalytic Giese-type addition without intermediate isolation. Detailed mechanistic investigation shows that alkylboranes can be used as radical progenitors via photoredox catalysis in the presence of coordinating solvents. The operational simplicity and broad applicability make this protocol a practical platform for the rapid synthesis of sp 3 -rich molecules from olefins via unconventional disconnection.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80605-6",
+    "checked_at": "2026-12-19T00:55:26.489367+00:00"
+  },
+  "10.1038/s41467-026-79833-7": {
+    "text": "Most models in materials and chemical discovery target energies, forces, or selected molecular properties rather than the underlying many-body electronic structure. Learning electronic-structure proxies offers a path to surrogates that can predict a broad range of observables from a single machine learning model. Short of learning the full wavefunction, the two-electron reduced density matrix (2-RDM) is an information-rich target that provides direct access to expectation values of one- and two-electron operators, regardless of the strength of the underlying electron correlation. We show that models of the 2-RDM can be exceptionally accurate and provide training-free access to energies and forces for driving molecular dynamics. To tackle realistic condensed phases, we leverage a many-body expansion of the 2-RDM, using our machine learning models to supply the expansion terms. As a demonstration, we consider glucose solvated by 500 water molecules, with the coupled-cluster-quality electronic structure of the water molecules supplied entirely by machine learning models. This work establishes a general framework for learning correlated electronic structure with high fidelity and deploying it to systems beyond the reach of conventional ab initio methods.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79833-7",
+    "checked_at": "2026-12-19T00:55:27.054515+00:00"
+  },
+  "10.1038/s41467-026-81304-y": {
+    "text": "Defects in the faithful expression of the human mitochondrial genome underlie disease states, from rare inherited disorders to common pathologies and the ageing process itself. At the molecular level, this impairs the synthesis of essential proteins needed for aerobic energy metabolism. However, the ensuing bioenergetic deficiency alone cannot explain the outcome as these diseases are defined by exceptional phenotypic heterogeneity. Here, we addressed how mitochondrial protein synthesis per se acts as a driver in the decline of cell fitness associated with ageing and disease. Using cell lines established from the Polg D257A mitochondrial mutator mouse model, we identify how intrinsic errors during mitochondrial nascent chain synthesis, which lead to ribosome stalling and co-translational nascent chain misfolding, activate intracellular stress responses that trigger cytokine secretion and rewire the TCA cycle and cellular metabolism. Inhibiting mitochondrial translation elongation with chloramphenicol reversed these cellular phenotypes back to wild-type levels despite the inhibition in aerobic energy metabolism through oxidative phosphorylation. Furthermore, we extend the mechanistic relevance to inherited human pathogenic variants that impair mitochondrial protein synthesis. Together, our findings establish how aberrations arising during mitochondrial protein synthesis sensitise a cell to metabolic challenges associated with disease, ageing and innate immunity.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81304-y",
+    "checked_at": "2026-12-19T00:55:28.282661+00:00"
+  },
+  "10.1038/s41467-026-81257-2": {
+    "text": "Polymer dielectrics capable of high energy density and ultra-low loss at elevated temperatures are critically needed for next-generation power electronics and energy storage systems. Polyimides offer excellent thermal stability but suffer from high conduction loss and limited dipolar polarization. Herein, we report a conformation-induced dipole polarization engineering strategy to regulate the twisted conformation of polymer chains. Introducing bulky substituents into the polymer chain disrupts the coplanarity of the polyimide backbone and π ‑electron delocalization, thereby suppressing intrachain conjugation and interchain π – π stacking. This structural distortion, combined with electronic localization, blocks long-range charge transport pathways while enhancing dipolar orientational polarization without sacrificing glass transition temperature. The resulting HBPDA-6FODA dielectric polymer delivers exceptional high-temperature energy storage performance, achieving discharged energy densities of 7.30 J cm −3 at 200 °C and 4.68 J cm −3 at 250 °C with energy efficiency exceeding 90%. Furthermore, the material exhibits outstanding cycling stability over 200,000 cycles, rapid self-cleaning capability, and superior thermal management properties. This work demonstrates conformation-induced dipolar polarization engineering as a viable molecular design strategy for high-performance polyimide dielectrics in extreme-environment applications.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81257-2",
+    "checked_at": "2026-12-19T00:55:28.892301+00:00"
+  },
+  "10.1038/s41467-026-81231-y": {
+    "text": "Superior impact-resistant elastomers that integrate impact stiffening with energy dissipation can effectively mitigate impact forces through a time-ordered sequence of transient stiffening followed by energy dissipation. However, achieving the effective integration of these mechanisms requires precise temporal control over the mechanical response under impact. Here, we report a reversibly cross-linked elastomer that integrates these two mechanisms through the complexation of poly(acrylic acid) (PAA), poly(ethylene oxide) (PEO), and sodium lignosulfonate (SLS). Upon impact, the elastomer, with a tensile strength of 29.4 MPa, initially transforms into a stiff, plastic-like state, enabling efficient load bearing and redistribution of stress over a broader area. Subsequently, impact energy is dissipated through dynamic hydrogen-bond exchange and deformation of the soft SLS nanoparticles. As a result, the elastomer exhibits impact-mitigation performance that is 3.1 times greater than that of silicone rubber under high-impact conditions, providing robust protection in simulated fall and head-impact scenarios relevant to human injury.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81231-y",
+    "checked_at": "2026-12-19T00:55:29.757319+00:00"
+  },
+  "10.1038/s41467-026-79490-w": {
+    "text": "Certain pathogens are able to hijack plant autophagy pathways to counteract immune responses and facilitate infection. Phytophthora sojae , a devastating soybean ( Glycine max ) pathogen, deploys a plethora of effectors to disrupt host immunity. However, the specific strategies and underlying mechanisms by which P. sojae modulates plant autophagy remain elusive. In this study, we report an unconventional RxLR P. sojae effector, PsRGN1, which activates plant autophagy to induce cell death and promote Phytophthora pathogenicity. PsRGN1 promotes the interaction between ATG6 and CPGK1 by binding to Ca 2+ and enhancing ATG6 phosphorylation at Thr305, consequently promoting the assembly of the phosphatidylinositol 3-kinase (PI3K) complex and activating plant autophagy. Additionally, autophagosome-localized RGN proteins from different Phytophthora spp. exhibit conserved functionality targeting plant autophagy pathways. Altogether, we provide evidence of Phytophthora RGN proteins exploiting host autophagic pathways to facilitate infection, providing insights into the pathogenesis of Phytophthora and suggesting the potential application of autophagic proteins in plant resistance breeding.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79490-w",
+    "checked_at": "2026-12-19T00:55:30.246786+00:00"
+  },
+  "10.1038/s41467-026-81241-w": {
+    "text": "Obesity disrupts hypothalamic circuits that influence energy and glucose homeostasis. However, how it reshapes the chromatin landscape of defined neuronal populations remains poorly understood. Here, we combined genetic-targeted isolation of POMC neuron nuclei with ATAC- and nuclear RNA-sequencing to define obesity-associated epigenomic and transcriptional remodeling in mouse POMC neurons. High-fat diet induced widespread changes in chromatin accessibility, with higher accessibility at loci linked to chromatin organization and histone remodeling. Integration with complementary transcriptomic analyses identified Hdac11 as a metabolically regulated histone deacetylase in POMC neurons. Conditional deletion of Hdac11 in POMC neurons impaired glucose-induced neuronal activation and caused systemic insulin resistance, hyperinsulinemia, enhanced glucose-stimulated insulin secretion and pancreatic islet remodeling, while body weight largely unchanged under standard diet. Re-expression of Hdac11 in adult POMC neurons normalized hyperinsulinemia and insulin sensitivity. Under obesogenic conditions, Hdac11 deficiency exacerbated insulin resistance and pancreatic β-cell expansion, whereas adult knockdown produced a more severe phenotype, including weight gain and glucose intolerance. In contrast, Hdac11 knockdown in AgRP neurons had no metabolic impact. Together, these findings position Hdac11 as a nutrient-sensitive epigenetic switch in POMC neurons that coordinates insulin sensitivity and pancreatic insulin output.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81241-w",
+    "checked_at": "2026-12-19T00:55:30.800285+00:00"
+  },
+  "10.1038/s41467-026-81197-x": {
+    "text": "Selective electrochemical hydrogenation offers a promising route to high-value chemicals by directing water-derived hydrogen toward desired transformations instead of competing hydrogen evolution. Here we show that single-phase orthorhombic CuPdO 2 with periodic zigzag Cu-O-Pd connectivity enables electrocatalytic acetonitrile hydrogenation (EAH) to ethylamine. The ordered framework position chemically distinct Cu and Pd sites at defined atomic-scale proximity, enabling coordinated water activation, hydrogenation, and product release. Spectroscopy and theoretical calculations suggest that water activation is thermodynamically favored at palladium-associated sites, while CuPdO 2 facilitates hydrogenation relative to CuO and lowers the energy required for ethylamine release relative to PdO. The CuPdO 2 achieves an ethylamine (EA) Faradaic efficiency (FE) of 95.6% and a yield rate of 443 mmol g cat −1 h −1 . When paired with anodic ethylene glycol oxidation, an anion-exchange-membrane electrolyzer sustains 400 mA cm −2 for 200 h with an average FE of 90.7% and a production rate of 3387 mmol g cat −1 h −1 . This work demonstrates that periodic heterometal-oxygen connectivity can effectively balance substrate binding, hydrogen generation, and product desorption in selective organic electrocatalysis.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81197-x",
+    "checked_at": "2026-12-19T00:55:31.291275+00:00"
+  },
+  "10.1038/s41467-026-80920-y": {
+    "text": "Visible-light-driven polymerization is an important technology for precision photomanufacturing. Many conventional oxime ester-based photoinitiators, however, exhibit limited visible-light absorption, can release CO 2 upon photolysis, and often provide limited control over polymerization. Here, we report a modular two-component photoinitiating system based on triplet-triplet energy transfer (TTEnT) catalysis. This system, comprising a readily accessible benzophenone oxime carbonate and a thioxanthone photosensitizer, decouples light absorption from radical generation, enabling efficient N–O bond cleavage under visible-light irradiation with no detectable CO 2 evolution under our conditions. This process generates in situ a functionally complementary transient (O-centered alkoxycarbonyloxyl) and persistent (N-centered iminyl) radical pair (TPRP). The transient radical initiates rapid chain growth of acrylate/acrylamide monomers, while the persistent radical mediates controlled chain termination through the persistent radical effect (PRE), providing improved control over the polymerization. As a result, well-defined polymers with high monomer conversion, moderately narrow dispersities, and predominantly dual end-group fidelity are obtained. The system exhibits rapid kinetics under the investigated conditions and effective light-gated spatiotemporal control, and has been applied in high-precision DLP 3D printing, demonstrating potential for precision photomanufacturing.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80920-y",
+    "checked_at": "2026-12-19T00:55:33.423001+00:00"
+  },
+  "10.1038/s41467-026-81215-y": {
+    "text": "The Colorado Plateau is a physiographic and tectonic anomaly in the western North American cordillera, characterized by high elevation and a relatively stable interior structure compared to surrounding Cenozoic tectonic and magmatic provinces. Here, we analyze an unexpected deep crustal earthquake swarm beneath the San Rafael Swell, within the nominally stable interior of the Colorado Plateau. The spatiotemporal pattern of the swarm is consistent with fluid migration through the mid-crust, near the leading edge of volcanic activity that has propagated into the plateau since the mid-Miocene. Seismic imaging further identifies a large low-seismic-velocity volume near the earthquake swarm, indicative of partial melt. The melt volume intrudes the crust farther into the Colorado Plateau interior than indicated by surface volcanism. The earthquake swarm and melt volume provide a rare present-day snapshot of magmatism propagating into the Colorado Plateau interior.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81215-y",
+    "checked_at": "2026-12-19T00:55:34.048787+00:00"
+  },
+  "10.1038/s41467-026-81097-0": {
+    "text": "NO 2 is a key precursor to tropospheric ozone and secondary aerosols, but whether it can directly initiate the oxidation of atmospheric organics has remained unclear. Here, we show that NO 2 directly drives the oxidative nitration of phenol in aqueous droplets to form p -nitrophenol through an interfacial pathway that bypasses its limited solubility in bulk water. Isotope-tracing and quenching experiments identify NO 2 as both the dominant oxidant and nitrating agent. Theoretical calculations reveal that NO 2 adsorbed at the aqueous interface preferentially oxidises interface-enriched phenolate (PhO⁻), rather than neutral phenol (PhOH), to form a phenoxy radical (PhO•), followed by regioselective addition of NO 2 at the para position and water-assisted proton transfer. This interfacial pathway provides a molecular basis for the unexpectedly high p -/ o -nitrophenol ratios observed in cloud and fog waters, which are difficult to explain by bulk-water chemistry alone. Such isomeric signatures may therefore help elucidate nitrophenol sources and formation pathways and indicate the contribution of interfacial processing in atmospheric waters. Our results uncover an overlooked role of NO 2 as an interfacial oxidant and nitrating agent and identify a previously unrecognised route to atmospheric nitrogen-containing organics.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81097-0",
+    "checked_at": "2026-12-19T00:55:34.620447+00:00"
+  },
+  "10.1038/s41467-026-79912-9": {
+    "text": "Replication stress is a key contributor to genomic instability and cancers. BRCA1 has well established roles in protecting stalled forks against degradation. Here we show that BRCA1 has a fork protection-independent role via regulation of RAD51 in a manner that confers dependency on SCAI and REV3. SCAI loss leads to elevated DNA breaks, genomic instability and cell death upon DNA damage. We show that the increased DNA breaks occur in S phase, consistent with fork breakage. BRCA1 promotes recruitment of SLX4 to stalled forks and increased SLX4-SLX1-ERCC1 mediated DNA break formation in the absence of SCAI and REV3, which are required to maintain integrity of stalled forks for efficient restart. Domain analysis revealed that the increased break signaling seen in the absence of SCAI does not require binding to resection factors like CtIP. Surprisingly, loss of fork reversal factors leads to additive increases in damage signaling and elevated fork shortening in the absence of SCAI/REV3 in a manner that depends on RAD51 activity. In addition, SLX4 depletion rescues increased HU-mediated cell death upon SCAI loss. We propose that Protexin may be required to replicate through and maintain stalled replication forks at fragile genomic regions. Failure to do so leads to increased DNA breakage and genomic instability.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79912-9",
+    "checked_at": "2026-12-19T00:55:35.056005+00:00"
+  },
+  "10.1038/s41467-026-81234-9": {
+    "text": "Nanopore sequencing relies on k-mer current tables, yet calibrating k-mer tables for chemical modifications is often cost-prohibitive. Here we introduce BEAST, a deep learning framework for predicting nanopore current signatures by representing k-mers as temporally ordered sequences of per-nucleotide atomic graphs. By mapping intra-nucleotide chemistry and inter-nucleotide translocation dynamics, BEAST reduces prediction error by 47-75% relative to state-of-the-art models, and generalizes across R9.4.1 DNA, R10.4.1 DNA and RNA004 chemistries. At low training coverage, BEAST approaches the accuracy of full-data models. Atom-level attribution highlights modification-associated functional groups in 5mC, 5hmC and m6A. We identify 40% training coverage as a practical operating point, at which BEAST outperforms all baselines across basecalling accuracy (92.9% to 94.7%), single nucleotide polymorphism detection (F1-score 0.930 to 0.956), methylation calling (AUC 0.678 to 0.698), and DNA digital storage (17.4% to >99.9% decoding). These results establish BEAST as a data-efficient and interpretable framework for nanopore signal prediction.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81234-9",
+    "checked_at": "2026-12-19T00:55:35.653679+00:00"
+  },
+  "10.1038/s41467-026-80088-5": {
+    "text": "Three-dimensional genomic architecture provides regulatory scaffolding for cell fate transitions. How chromatin structure underlies hematopoietic development remains poorly understood. Using human induced pluripotent stem cell modeling, we analyzed paired multimodal single nucleus sequencing and chromatin looping to chart chromatin reorganization during in vitro hematopoiesis. Hierarchical reorganization of (sub-)topologically associating domains accompanies endothelial conversion into hematopoietic stem and progenitor cells, revealing structural logic wherein genome topology anticipates formation of cis-regulatory elements that control hematopoietic transcriptional programs. Molecular motor genes are dynamically regulated during hematopoiesis and targeted dynein inhibition promotes hematopoietic progenitor formation, likely through unopposed kinesin activity. Multimodal data integration with genome-wide association study loci reveals enrichment for blood and immune trait variants, connecting in vitro genome remodeling to in vivo human disease genetics. These findings define regulatory architecture of blood cell emergence and establish in vitro hematopoiesis as a tractable platform for interrogating genomic principles underlying human development and disease.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80088-5",
+    "checked_at": "2026-12-19T00:55:36.095957+00:00"
+  },
+  "10.1038/s41467-026-80163-x": {
+    "text": "Genomic instability can be driven by transcription, but nascent transcripts are also important for DNA repair. Therefore, cells must distinguish repair-promoting from damage-inducing R-loops. Here, using single-molecule fluorescence to monitor Escherichia coli transcription across 15 defined DNA lesions, this study finds that translocating RNA polymerase, while bypassing specific template defects to sustain elongation, autonomously generates R-loops whose transcripts are polarized by DNA end geometry. High-efficiency cotranscriptional R-loop formation requires both single-stranded DNA accessibility and template-strand topological freedom. Whereas sterically constrained lesions (e.g., mismatches and nicks) are signaling inert, flexible strand discontinuities (e.g., single-stranded overhangs and gaps) robustly promote R-loops via intramolecular template switching, a process we term the transcriptional bridge. Critically, DNA break-end polarity governs R-loop transcript polarity, suggesting that these polarized R-loops function as structural signals for repair route triage. Specifically, 5′ overhangs produce sense R-loops that could support end resection to initiate transcription-coupled homology-directed repair. Conversely, 3′ overhangs favor antisense R-loops, which may protect the resection-obviated overhang to fast-track synapsis. These findings suggest that the minimal transcription complex can guide the presorting of repair routes for downstream factor recruitment. This capability, likely inherent to the universally conserved transcription bubble architecture, potentially enables RNA polymerases to directly coordinate genome integrity maintenance.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80163-x",
+    "checked_at": "2026-12-19T00:55:36.529295+00:00"
+  },
+  "10.1038/s41467-026-80529-1": {
+    "text": "Oropouche virus (OROV) is an orthobunyavirus that causes increasingly frequent and severe outbreaks in Central and South America. We report that 4′-fluorouridine (4′-FlU) inhibits the in vitro replication of epidemic and pre-epidemic OROV strains in multiple cell lines. In vitro polymerase assays demonstrate that 4’-FlU (as its triphosphate) targets the Peribunyaviridae L protein, is incorporated during RNA synthesis and causes premature chain termination. Following 69 consecutive days of in vitro passages of OROV in the presence of suboptimal concentrations of 4’-FlU, no drug-resistant variants were identified in the viral polymerase. In stringent mouse (AG129) or Syrian hamster OROV-infection models, oral administration of 4′-FlU completely blocked viral replication and virus-induced disease, even when administration was delayed until 72 hours after infection. Our findings support exploring the potential of 4’-FlU for the management of OROV infections in humans.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80529-1",
+    "checked_at": "2026-12-19T00:55:37.056164+00:00"
+  },
+  "10.1038/s41467-026-80639-w": {
+    "text": "N-type polycrystalline SnSe is more favorable for practical applications due to its facile processing, machinability, and scalability. However, the strong electron–phonon coupling limits further enhancement of carrier mobility and performance in N‑type polycrystalline SnSe. Here, we found that a synergistic strategy of cation-anion vacancy filling and nanocrystallization facilitate electrical and thermal transport decoupling and contributes to an attractive high performance in N-Type SnSe. Upon introducing TeI 4 and excess Pb, Se and Sn vacancies are effectively filled, which results in significantly enhanced carrier mobility and power factor. Concurrently, nanocrystallization enables strong phonon scattering, substantially reducing lattice thermal conductivity. This work offers a viable pathway for decoupling electrical and thermal transport in layered semiconductors.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80639-w",
+    "checked_at": "2026-12-19T00:55:37.480849+00:00"
+  },
+  "10.1038/s41467-026-80472-1": {
+    "text": "Comprehensive and high-fidelity multidimensional physiological monitoring is essential for complex cardiovascular disease management. However, existing monitoring technologies aiming to capture high-dimensional physiological signals are limited by physical monitoring capabilities. Here, we report an artificial intelligence-enhanced skin-conformal integrated patch for multimodal monitoring and autonomous diagnosis of cardiac diseases in intensive care units. A functional sensing adhesive layer maintains low-impedance skin coupling for up to 10 days, preserving high signal-to-noise ratios during vigorous activity or perspiration. To reduce incremental hardware complexity and wearer burden, our cross-modal generation framework reconstructs multidimensional respiratory waveforms from the physically acquired single-lead electrocardiogram, thereby avoiding the integration of an additional dedicated respiratory-sensing channel. These signals are fused via a Multimodal Residual Attention Network to capture complex, nonlinear cardiopulmonary coupling relationships. In cross-subject validation across 52 individuals, including patients in intensive care units, the system achieves an overall accuracy of 97.55% and a macro-averaged F1-score of 95.63% in identifying six cardiac pathological states. This full-chain architecture, integrating functional materials, bioelectronics, and cross-modal artificial intelligence, provides a non-invasive paradigm for precise cardiovascular management.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80472-1",
+    "checked_at": "2026-12-19T00:55:38.114596+00:00"
+  },
+  "10.1038/s41467-026-80656-9": {
+    "text": "Water molecules in ambient air readily adsorb on semiconductor dangling bonds and polar sites, perturbing charge transport and degrading electrical performance and stability. Achieving moisture resistance without compromising electronic function and surface activity remains a fundamental challenge. Inspired by polytetrafluoroethylene, we introduce a symmetry-driven dipole-cancellation strategy to design an intrinsically moisture-resistant semiconductor, Cd-NTP (NTP = p -nitrothiophenol). In Cd-NTP structure, centrosymmetric alignment of nitrobenzene (sensing functional group) along the Cd-S backbone suppresses the net dipole to 0.07 Debye, affording a water contact angle of 136°. As a proof of concept, Cd-NTP chemiresistive sensor exhibits an 852% response to 100 ppm NH 3 at room temperature with only 4% variation across the relative humidity range of 10 to 90%. This moisture-resistant performance surpasses that of current state-of-the-art single-component materials and commercial devices. This work establishes a molecular design strategy that decouples hydrophobicity from electronic performance, providing a viable pathway toward moisture-resistant semiconductor applications.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80656-9",
+    "checked_at": "2026-12-19T00:55:38.579900+00:00"
+  },
+  "10.1038/s41467-026-81150-y": {
+    "text": "DNA methylation is a fundamental epigenetic modification in plants. Current models remain limited in capturing plant-specific sequence patterns and contextual dependencies. We assemble a phylogenetically curated DNA methylation atlas across 94 plant species and develop EvoPlantMeth, an interpretable deep learning framework trained on over 1.82 billion cytosine sites. Here we show that EvoPlantMeth reliably predicts continuous methylation levels across species and sequence contexts by integrating DNA sequences with the methylation status and physical distance of adjacent cytosines. The model recapitulates previously reported local sequence preferences and reveals a mean half-maximal decay distance of approximately 80 bp for neighboring methylation influence. We integrate predictive variance, a model-derived proxy associated with empirical methylation variability, with regulatory impact, which measures influence on neighboring methylation predictions, to prioritize candidate methylation-regulated loci and associated genes linked to regeneration capacity in alfalfa. EvoPlantMeth provides a computational framework for characterizing DNA methylation across diverse species.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81150-y",
+    "checked_at": "2026-12-19T00:55:39.192566+00:00"
+  },
+  "10.1038/s41467-026-79638-8": {
+    "text": "Ultralight dark matter is expected to induce oscillations of nuclear parameters. These oscillations are characterized by extremely weak couplings or high suppression scales, with the Planck scale – the characteristic scale of quantum gravity – serving as a natural benchmark. Probing this phenomenon requires systems with exceptional sensitivity to shifts in nuclear energies. The uniquely low-energy nuclear isomeric transition in 229 Th provides such sensitivity: it directly probes the nuclear interaction and, owing to a near cancellation between electromagnetic and nuclear contributions, its response to changes in nuclear structure is greatly amplified. We devise and perform a new type of ultrasensitive search for dark matter which uses the precision nuclear spectroscopy at JILA to set the strongest bounds in the mass range 10 −21 eV ≲ m DM ≲ 10 −19 eV. Our results probe effective interaction scales exceeding 10 6 times the Planck scale (the Mega-Planck scale) and establish the 229 Th system as the leading probe of dark matter couplings to the nuclear sector.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79638-8",
+    "checked_at": "2026-12-19T00:55:39.997444+00:00"
+  },
+  "10.1038/s41467-026-80821-0": {
+    "text": "Regulating interfacial proton-electron coupling is essential for controlling electrocatalytic selectivity. This study demonstrates that the pH-dependent interfacial microenvironment at oxygen-functionalized carbon interfaces governs oxygen reduction pathways by modulating the coupling modes. In alkaline media, a highly interconnected hydrogen bond network stabilizes the key reaction intermediates and promotes a concerted proton-electron transfer (CPET) pathway, resulting in H 2 O 2 production with a selectivity of up to 89%. Conversely, in acidic media, hydrogen bond reorganization weakens electron-proton coupling and switches the reaction to a stepwise electron transfer followed by proton transfer pathway (ET 1 -PT 2 ). This decoupling fundamentally alters the energy of intermediates and catalytic behavior, enabling an efficient singlet oxygen-mediated oxidation process with a catalytic rate constant of 18 min −1 g cat −1 . These results reveal how the dynamic reconstruction of interfacial hydrogen-bond networks directs proton-coupled electron transfer (PCET) behavior and reaction outcomes, establishing a mechanistic framework for designing proton-electron coupled interfacial redox chemistry at carbon-based catalysts.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80821-0",
+    "checked_at": "2026-12-19T00:55:40.636347+00:00"
+  },
+  "10.1038/s41467-026-80069-8": {
+    "text": "Understanding Earth’s past warm climates is crucial for improving climate models and future projections. We revisit the early Eocene equable climate problem, the longstanding mismatch between proxy-inferred and model-simulated reductions in meridional and seasonal temperature contrasts at 50 Ma. We present the first fully coupled, high-resolution Eocene simulation, with tenfold finer atmospheric and oceanic resolution than conventional 1–2° models. High resolution produces a more equable climate, warming continental interiors in winter and oceanic western boundary current regions by over 5°C and reducing model-proxy discrepancies by 20–30% relative to low-resolution simulations. The improvements arise from a poleward-shifted storm track; intensified high-latitude winter storminess and associated increases in heat transport and downward cloud longwave radiation; and altered ocean eddy heat transport. Parallel future-climate simulations similarly show greater regional and seasonal warming in high resolution. These findings suggest that traditional low-resolution models may underestimate extreme warming in past and future warm climates, underscoring the need for high-resolution simulations in research and projections.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80069-8",
+    "checked_at": "2026-12-19T00:55:41.073308+00:00"
+  },
+  "10.1038/s41467-026-79226-w": {
+    "text": "Linking terrain geometry to vehicle vibration severity has lacked a physics-based framework. Here we derive and test a two-parameter spectral model in which terrain power spectral density amplitude and slope jointly govern vibration energy and relative fatigue-risk scaling, with fractal dimension providing the geometric basis for spectral slope. This enables vibration-severity screening from digital elevation models, without vehicle-mounted sensors. Monte Carlo simulations across three vehicles show that, within a coupled synthetic terrain ensemble, terrain explains 93.5 percent of vibration energy variance while vehicle type explains 1.9 percent. A broader 100-vehicle ensemble reveals systematic natural-frequency modulation of the scaling exponent and a consistent 2:1 fatigue-to-energy exponent ratio. A constant-amplitude experiment demonstrates that spectral structure independently explains 83 percent of energy variance when amplitude is controlled. We test adjacent links in the prediction chain on real data spanning natural terrain elevation models, paved-road vehicle sensors, and off-road vehicle measurements, with effect sizes that grow as the measurement domain approaches natural terrain. Terrain fractal dimension and vehicle vibration energy are never measured on the same off-road traverse, so a single end-to-end validation remains outstanding. The framework enables relative fatigue-risk scaling for natural terrain where terrain geometry dominates excitation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79226-w",
+    "checked_at": "2026-12-19T00:55:41.565029+00:00"
+  },
+  "10.1038/s41467-026-80220-5": {
+    "text": "WNT signaling is pivotal to the renewal of many organs including the intestine. WNT gradients are thought to provide a spatial differentiation cue, and hence control the required spatial patterning of cell types. Testing this mechanism is difficult, however, as current methods are static while the underlying processes are highly dynamic. Here, we show that a ‘timer’ mechanism rather than spatial cues controls the WNT signaling decreases that drive intestinal cell differentiation. Using live-cell imaging and single-cell tracking of intestinal organoids, we find that WNT signaling in stem cells decreases immediately after loss of contact with WNT-producing Paneth cells. This WNT signaling decrease does not depend on cell growth and division, and precedes differentiation. Cells frequently regain Paneth cell contact, which in turn increases WNT signaling again, showing that differentiation is repeatedly reset. Our WNT timer mechanism overturns existing spatial gradient models, explains differentiation within the intestinal crypt, and may be more broadly relevant to WNT-mediated tissue renewal.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80220-5",
+    "checked_at": "2026-12-19T00:55:42.012647+00:00"
+  },
+  "10.1038/s41467-026-80418-7": {
+    "text": "Shiga toxin (Stx) prophages lysogenize various bacterial species, converting them into dangerous pathogens and driving the ongoing emergence of outbreaks. These pathogens are often polylysogens, harboring multiple prophages within their genomes. Yet, the impact of Stx prophage acquisition on resident prophages remains largely unknown. Here we show that upon infection the Stx prophage lysogenizes commensal Escherichia coli within the intestine. Markedly, this lysogenization altered the induction of resident prophages within each new host strain. Moreover, Stx prophage lysogenization abolished the induction of φNP, the most active prophage of Citrobacter rodentium . We further show that φNP inhibition is mediated by the Stx Cro repressor, which exhibits dual functionality, promoting its own lytic cycle while repressing the expression of φNP lytic genes. Our findings reveal a competition strategy among prophages, and suggest that interfering with the induction of co-hosted prophages may play a role in the emergence and evolution of new Stx-producing pathogens.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80418-7",
+    "checked_at": "2026-12-19T00:55:42.471495+00:00"
+  },
+  "10.1038/s41467-026-80013-w": {
+    "text": "Cultivated meat commercialization requires stable, scalable cell lines, yet the molecular consequences of immortalization in livestock species remain poorly characterized. Here, we establish CDK4/hTERT immortalized ovine satellite cells using flow cytometry-based purification and dual lentiviral transduction, and characterize them through transcriptomics, proteomics, immunofluorescence, scaffold compatibility testing, and computational allergenicity screening. We show that immortalized cells maintain stable doubling times of 15 to 22 hours through more than sixty passages, without morphological signs of transformation. Multi-omics profiling across immortalization and subsequent passaging reveals progressive molecular reprogramming, including extracellular matrix remodeling, inflammatory activation, and declining expression of key muscle regulatory genes. Despite this transcriptional decline, we demonstrate that muscle identity proteins remain detectable and differentiated cells form muscle fibers, showing that gene expression alone cannot predict cell function. Pathway analysis reveals no evidence of activation of the cancer-associated pathways, with cell cycle and cell death regulators remaining balanced. Immortalized cells show enhanced growth on edible pea protein scaffolds, and computational screening finds no significant sequence similarity between the screened altered proteins and known allergens. These findings establish a molecular characterization framework and preliminary safety assessment supporting the use of immortalized ovine satellite cells in cultivated meat production.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80013-w",
+    "checked_at": "2026-12-19T00:55:42.917688+00:00"
+  },
+  "10.1038/s41467-026-79914-7": {
+    "text": "Colloidal all-inorganic tin-based perovskite nanocrystals (NCs) are promising lead-free candidates, yet conventional high-temperature syntheses suffer from rapid, uncontrolled crystallization due to high Sn 2+ reactivity. Precise Sn 2+ control during crystallization remains challenging. This work presents a room-temperature, reaction-limited CsX-to-CsSnX 3 (X = I, Br, Cl) in-situ phase transformation strategy addressing this bottleneck. A two-dimensional (OAm) 2 SnX 4 intermediate (OAm = oleylamine) functions as a Sn 2+ -delivering ion pump, and coupled with a tuned trioctylphosphine-solvent polarity system, enables coordinated control over ion release and reaction kinetics while suppressing ion detachment-induced defects. This approach enables the synthesis of the high-temperature cubic phase CsSnX 3 NCs through a room-temperature phase transformation. The resulting NCs exhibit excellent stability, narrow size distribution, distinct excitonic absorption, a carrier lifetime of 503.06 ns and a photoluminescence quantum yield (PLQY) of 22.47%, demonstrating significantly enhanced photophysical properties compared to previously reported CsSnX 3 perovskite NCs. This work establishes a controllable room-temperature paradigm for accessing defect-tolerant Sn-based NCs for next-generation optoelectronics.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79914-7",
+    "checked_at": "2026-12-19T00:55:43.435569+00:00"
+  },
+  "10.1038/s41467-026-79930-7": {
+    "text": "Ocean overturning circulation plays a critical role in the Earth’s climate system. However, changes in ocean circulation during transient global warming events (hyperthermals) in the early Paleogene, the warmest interval of the Cenozoic era, remain poorly understood. As the marine silica cycle is closely related to ocean circulation, the spatial heterogeneity of enhanced silica accumulation in deep-sea sediments provides a useful constraint on ocean circulation changes. Here, we present new evidence for transient increases in non-detrital silica deposition during multiple early Paleogene hyperthermals, including the Paleocene–Eocene Thermal Maximum (PETM), in the South Pacific and Indian Oceans. In contrast, no contemporaneous sedimentary silica enrichment happened in the central North Pacific. Numerical experiments revealed that transient deep-water outflows from the North Pacific to other ocean basins, likely accompanied by intensification of the global meridional overturning circulation, could reproduce the observed distribution of sedimentary silica enrichment. Changes in oceanic heat transport resulting from this reorganization may have amplified global warming during hyperthermals. Our findings provide new geological evidence for testing the generality and reproducibility of ocean circulation changes under the early Paleogene Hothouse climate.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79930-7",
+    "checked_at": "2026-12-19T00:55:44.096435+00:00"
+  },
+  "10.1038/s43247-026-04317-x": {
+    "text": "Forestation is widely recognized as an effective strategy for mitigating climate change. However, the effects of commercial forestation on soil water content (SWC) in humid areas remain poorly understood. Here, we use 235 control–forested plot pairs in southwestern China to address this knowledge gap. Forestation with all tree species significantly decreases gravimetric SWC, with an average reduction of 1.76%. Pines and cypresses primarily reduce SWC in shallow soil layers, rubber trees cause the greatest depletion at mid-depths, and eucalyptus exhibits the deepest depletion. Older eucalyptus stands show greater decreases in SWC, particularly under multi-generational succession. Reductions vary with original vegetation type, with the largest following cropland-to-forest conversion and the smallest on barren land. Compared with northern China, forestation causes larger absolute SWC reductions in the humid southwest, while relative changes are comparable. These findings highlight the importance of context-specific forest management for balancing forestation objectives with soil water conservation.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04317-x",
+    "checked_at": "2026-12-19T00:55:52.875621+00:00"
+  },
+  "10.1038/s43247-026-04279-0": {
+    "text": "Many previous studies have investigated the deep structure of the North China Craton, but the underlying magmatic system and activity of the dormant Datong volcano remain unclear due to the limited resolution of existing tomographic models. Using data recorded at permanent and newly deployed temporary broadband seismic stations, we derive a high-resolution crustal magmatic plumbing model using a full-wave ambient noise tomographic method. Our new model reveals dual magmatic plumbing systems beneath Datong volcano, characterized by two low-velocity anomalies with maximum shear-wave velocity reductions of 8% and 6%, which correspond to estimated melt fractions of approximately 4.6% and 3.5%, respectively. Integrating with previous tomographic results, we suggest that these low-velocity anomalies could be related to asthenospheric material upwelling. Two vertically aligned clusters of microearthquakes may be induced by the shallow magmatic activity beneath Datong volcano. These new findings offer key perspectives on the magmatic activity and potential volcanic hazards beneath the dormant volcano.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04279-0",
+    "checked_at": "2026-12-19T00:55:53.459480+00:00"
+  },
+  "10.1038/s43247-026-04292-3": {
+    "text": "The rapid conversion of undeveloped land into built environments within U.S. floodplains represents one of the most consequential and underexamined drivers of escalating flood losses. Here we show where growing social vulnerability and land development between 2000 and 2023 overlap with officially designated flood zones across contiguous United States. These combined risk hotspots are home to 22 million people, mainly in fast-growing, mid-sized metropolitan areas, led by Florida (5.9 million) and Texas (3.7 million), then California, Virginia and Louisiana. Hotspots account for over $4 billion in flood losses and a larger share of national flood insurance claims (82.0% versus 76.8%) and are more underinsured than other areas. Federal disaster aid records independently support these results: hotspots cover about 5% of neighborhoods but account for 27% of aid applications and 37% of aid paid. These findings suggest accounting for changes in social vulnerability and development, alongside hazard maps, could help flood insurance and land use policy reduce losses and unequal burdens.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04292-3",
+    "checked_at": "2026-12-19T00:55:53.911156+00:00"
   }
 }
