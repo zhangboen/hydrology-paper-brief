@@ -14334,5 +14334,145 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s43247-026-04292-3",
     "checked_at": "2026-12-19T00:55:53.911156+00:00"
+  },
+  "10.1038/d41586-026-04164-y": {
+    "text": "To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-04164-y",
+    "checked_at": "2026-12-19T23:59:31.764346+00:00"
+  },
+  "10.1038/s41467-026-80814-z": {
+    "text": "Mechanochromic mechanophores provide a powerful means to visualize and interrogate the mechanical history of polymers, yet their broader application is limited by synthetic complexity, poor scalability, and sensitivity to non-mechanical perturbations. Here we show that crystal violet lactam ( CVL ) represents a new mechanophore platform that addresses these challenges through a facile two-step synthesis, low production cost, scalable preparation, and readily tunable mechanochromic behavior with exclusive mechanical responsiveness. CVLs can be produced on the kilogram scale at a cost as low as ~$0.36 g⁻¹, while modulation of the lever-arm substituents from electron-donating alkyl to electron-withdrawing acyl groups enables mechanochromism spanning from persistent to rapidly reversible color changes, accompanied by optical shifts from blue to green in both bulk and solution. These distinct behaviors are further elucidated through computational analyses, while the combination of CVL mechanophores with systems exhibiting complementary fading kinetics enables time-dependent multicolor mechanochromism. This work establishes a scalable bottom-up strategy for developing cost-effective mechanochromic mechanophores beyond conventional bond-scission-based designs, opening opportunities for smart sensing, structural diagnostics, time-resolved multicolor encoding, soft lithography, and soft robotics.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80814-z",
+    "checked_at": "2026-12-20T00:00:34.366180+00:00"
+  },
+  "10.1038/s41467-026-80223-2": {
+    "text": "Generative artificial intelligence can produce untrustworthy content at scale, raising concerns about its role in elections. Here we show how far such content reached during the 2024 United States presidential election. We pair preregistered analyses of web-browsing logs and surveys from a national sample of 1,069 American adults, covering 6 million web visits, with expert databases of website domains. Fewer Americans are exposed to non-AI untrustworthy websites than in past elections: 16.5% visit at least one untrustworthy website, down from 26.1% in 2020 and 44.3% in 2016. However, those who are exposed visit more often, averaging 46.0 visits against 22.8 in 2020. Because reach falls while intensity rises, untrustworthy websites stay a small and stable share of news browsing overall, 1.5% of news visits in 2024 and 1.7% in 2020. AI-generated sites reach 6.5% of Americans, up from 2.6% in 2020, but remain a small fraction of untrustworthy browsing.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80223-2",
+    "checked_at": "2026-12-20T00:00:34.866410+00:00"
+  },
+  "10.1038/s41467-026-81005-6": {
+    "text": "In bilaterian animals, HOX genes encode homeodomain-containing transcription factors that typically pattern the anterior–posterior axis. Cnidaria is the only non-bilaterian phylum possessing bona fide HOX genes, which are known to pattern two orthogonal body axes in some species. Sequence-based comparisons indicate that cnidarian genomes lack much of the HOX DNA binding diversity present in bilaterians, leaving unresolved how they achieve complex patterning. Here we use quantitative SELEX-seq to systematically define HOX-DNA binding specificities in the anthozoan cnidarian Nematostella vectensis . This analysis reveals extensive overlap between cnidarian and bilaterian HOX-DNA binding repertoires, including specificities previously thought to be absent in Cnidaria. Results from complementary chromatin-binding and in vivo functional assays are consistent with these preferences. Together, these findings indicate that the core biochemical framework underlying HOX-mediated axial patterning was present in the eumetazoan common ancestor.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81005-6",
+    "checked_at": "2026-12-20T00:00:35.380053+00:00"
+  },
+  "10.1038/s41467-026-81238-5": {
+    "text": "Sulfide-based all-solid-state lithium metal batteries offer high energy density and intrinsic safety, yet their practical deployment remains hindered by lithium dendrite growth associated with the negative electrode and grain boundaries. Here we present a synergistic electrolyte–negative-electrode co-design strategy to mitigate dendrite growth. In this strategy, the surfaces of Li 5.5 PS 4.5 Cl 1.5 sulfide electrolyte particles are coated with a thin iodine layer. As a sacrificial agent, iodine reacts with nascent lithium dendrites within the electrolyte separator, limiting their propagation along grain boundaries. In parallel, a lithium metal negative electrode containing small amounts of iodine and indium provides pathways for lithium transport, mitigating vacancy-driven interfacial instability and supporting uniform lithium deposition. The co-design also forms a lithium-iodide-rich solid-electrolyte interphase that stabilizes the electrolyte–electrode interface. The resulting all-solid-state batteries deliver 2500 cycles at 2 C with 70.1% capacity retention under a low stack pressure of 2.5 MPa. These results show that electrolyte–negative-electrode co-design can mitigate lithium dendrite growth associated with both grain boundaries and the negative electrode, supporting stable cycling under low stack pressure.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81238-5",
+    "checked_at": "2026-12-20T00:00:36.078984+00:00"
+  },
+  "10.1038/s41467-026-80566-w": {
+    "text": "Soft pressure sensors are central to emerging body-interactive tactile systems, yet conventional architectures remain materially inconsistent, poorly recoverable, and incompatible with circular electronics. Here, we report an ecodesigned recyclable soft pressure sensor platform composed exclusively of styrene-isoprene-styrene (SIS) and silver flakes, using material consistency to facilitate recovery and remanufacturing. A hollow SIS dome dielectric self-forms from ink droplets through nonsolvent-induced phase separation, enabling strain-tolerant sensing with high sensitivity, a low detection limit, and a fast response. Near-loss-free pneumatic printing and green solvents support sustainable fabrication and recycling. Dissolution in anisole enables recovery and reuse of both constituents without property degradation. Integration into a soft electronic skin linked to a digital product passport provides material traceability and lifecycle documentation. This work reports designing strategy for circular soft electronics, demonstrating that material consistency, self-forming dielectric fabrication, sensing functionality, material recovery, remanufacturing, and digital traceability can be considered together across the complete device lifecycle.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80566-w",
+    "checked_at": "2026-12-20T00:00:36.533506+00:00"
+  },
+  "10.1038/s41467-026-80998-4": {
+    "text": "Excitonic effects govern charge-carrier dynamics in photocatalytic covalent organic frameworks (COFs), but controlling them at single-atom catalytic sites remains challenging. Here we construct β-ketoenamine-linked cobalt single-atom COFs by jointly tuning sulfonic acid functionalities and π-conjugated backbones to promote exciton dissociation. Incorporating a disulfonated stilbene skeleton strengthens the internal electric field, yielding a ght-induced surface potential of 57 mV and lowering the exciton binding energy to 14.60 meV. Enhanced exciton dissociation and charge separation facilitate peroxymonosulfate activation and the formation of high-valent cobalt-oxo species. Consequently, the optimized Co SA /DASD-COF completely degrades 4-chlorophenol (10 mg L −1 ) within 7 min, with a turnover frequency of 0.75 min −1 . It also exhibits higher apparent quantum efficiency and lower energy consumption than its monosulfonated and benzenedisulfonic counterparts. These findings connect framework-level electronic regulation with exciton dynamics and cobalt-mediated oxidation, providing a molecular design strategy for energy-efficient photo-Fenton-like water treatment.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80998-4",
+    "checked_at": "2026-12-20T00:00:36.963628+00:00"
+  },
+  "10.1038/s41467-026-80068-9": {
+    "text": "Achieving DNA/peptide assemblies with precisely customized structures and functions is essential for developing next-generation programmable biomaterials and precision nanomedical tools. Although covalent peptide assembly has emerged as a promising strategy, the reliance on single-variable regulation within narrow contexts and the elusive mechanistic link between covalent bonding and precise assembly have limited its implementation and generalization. Here, we achieve programmable and customized DNA/peptide assemblies under multidimensional regulation using a DNAzyme (G4/hemin)-catalyzed in situ interpeptide dityrosine bonding strategy. Coupled with systematic investigation of the covalent crosslinking, we find that assembly kinetics are cooperatively governed by neighboring amino acid type, tyrosine number, electrostatic interactions, and spatial dimensions. Leveraging this four-tier optimization and integrating functional oligonucleotides (Bcl-2-targeting antisense oligonucleotide) into the DNAzyme chimera, we create a unified platform for the one-pot synthesis of customized DNA/peptide nanoassemblies. This platform exhibits high programmability, supports multifunction, and ensures robust stability. Our work provides a generalizable framework for encoding complex functions into peptide-based materials, establishes broadly applicable design principles with multidimensional regulation, paving the way toward customizable DNA/peptide assembly routes.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80068-9",
+    "checked_at": "2026-12-20T00:00:37.426993+00:00"
+  },
+  "10.1038/s41467-026-80599-1": {
+    "text": "Ferroptosis has emerged as a battlefield in plant‒pathogen interactions. However, whether plant viruses employ ferroptosis to regulate viral infection remains unclear. Here, we show that cucumber green mottle mosaic virus (CGMMV) induces ferroptosis during the early stage of infection. Treatment with the ferroptosis inhibitor Fer-1 effectively suppresses CGMMV-induced ferroptosis and inhibits viral infection, whereas ferroptosis inducer erastin has the opposite effect. The CGMMV encoded methyltransferase domain (MET) induces ferroptosis. MET targets NbnifU2, a host iron–sulfur cluster (ISC) transporter protein, blocking its iron-binding motif, and leading to NbnifU2 degradation via a ferritinophagy-like pathway. MET also inhibits the interaction between NbnifU2 and the broad-spectrum resistance-related ferredoxin NbFD1, disrupting ISC homeostasis. NbnifU2 silencing promotes CGMMV-induced ferroptosis and increases host susceptibility, whereas its overexpression suppresses CGMMV-induced ferroptosis and confers host resistance. We also demonstrate this ferroptosis induction strategy in another tobamovirus. Tomato brown rugose fruit virus infection also triggers ferroptosis, and this can be suppressed by NbnifU2 overexpression which confers host resistance. Our study identifies NbnifU2 as a regulator of virus-induced ferroptosis in plants and indicates the involvement of ISC homeostasis in viral regulation of ferroptosis.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80599-1",
+    "checked_at": "2026-12-20T00:00:37.920056+00:00"
+  },
+  "10.1038/s41467-026-81235-8": {
+    "text": "Polychlorinated biphenyls (PCBs) are persistent environmental pollutants that modulate ryanodine receptors (RyRs), although their binding site and mechanism remain elusive. Here, we present a high-resolution cryo-EM structure of the skeletal muscle RyR1 in complex with PCB95. PCB95 binds to a lipid-exposed inter-subunit pocket formed by the S5 helix and the neighbouring S6’ helix, stabilising RyR1 in a fully open conformation. Through structure-guided mutagenesis, Ca 2+ imaging assays and single-channel experiments, we identify key residues mediating PCB95 activation and show that binding of the RyR1 activator 4-chloro- m -cresol (4-CMC) to an overlapping binding site is also required for activation. Furthermore, we demonstrate that PCB95 can activate a RyR1 loss-of-function mutant linked to central core disease. Finally, this pocket is conserved among mammalian RyR isoforms but differs in PCB95-insensitive insect RyRs. These findings advance our understanding of PCB toxicity and reveal a druggable site with implications for both therapeutic and insecticidal applications.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81235-8",
+    "checked_at": "2026-12-20T00:00:38.465713+00:00"
+  },
+  "10.1038/s41467-026-80466-z": {
+    "text": "The voltage-gated potassium ion channel Kv1.3 is an attractive therapeutic target. Achieving subtype-selective inhibition remains challenging due to the high sequence conservation across the Kv1 family. Here, using a ligand-based virtual screening approach seeded from an existing dichlorophenol scaffold, we identify an indole-based chemotype as a selective inhibitor of Kv1.3. Through a combination of electrophysiology studies on chimeric channels and cryo-EM, we map the binding site and elucidate the structural basis of inhibitory mechanism. We find that inhibitors bind to a cryptic pocket and induces an expansion of the selectivity filter, disrupts key hydrogen bonds, and stabilizes a channel conformation resembling the C-type inactive state. Structural analysis suggests that Kv1.3 specific features at the turret domain governs the observed channel subtype selectivity. Together, our findings provide a structural framework for understanding selective voltage-gated ion channel inhibition and enable future studies linking mechanisms of channel inhibition to downstream effector functions.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80466-z",
+    "checked_at": "2026-12-20T00:00:38.936255+00:00"
+  },
+  "10.1038/s41467-026-81269-y": {
+    "text": "Polygenic risk scores combine the effects of many genetic variants to estimate an individual’s susceptibility to disease. Because most genetic association studies have involved people of European ancestry, these scores are often less accurate in other populations. Here we show that HERCULES, a three-stage Bayesian framework, provides accurate cross-ancestry prediction by estimating ancestry-specific genetic effects guided by functional genomic annotations, calibrating them against a well-studied reference population and combining the resulting predictors through ensemble learning. In simulations of African, East Asian and South Asian populations, HERCULES achieves the highest or joint-highest accuracy in nearly all settings examined. In UK Biobank analyses of seven complex traits, it performs best for most continuous traits, although no method is uniformly superior. Incorporating functional annotations increases prediction accuracy, and the framework runs substantially faster than sampling-based alternatives. HERCULES therefore offers a practical, complementary tool for risk prediction in underrepresented populations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81269-y",
+    "checked_at": "2026-12-20T00:00:39.535740+00:00"
+  },
+  "10.1038/s41467-026-80989-5": {
+    "text": "Monomethylamine, a versatile building block for agricultural and pharmaceutical industries, is manufactured by methanol amination, mainly over amorphous silica-alumina catalysts, typically together with dimethylamine and trimethylamine, leading to a product mixture that requires energy-intensive downstream separation. Here we show that a continuous increase in Si/Al ratio of the small-pore zeolite H-LTA gives 99% monomethylamine selectivity at steady-state time on stream with little catalyst deactivation. Experimental and theoretical characterizations suggest a shift in the mechanism of monomethylamine formation from the direct ammonia methylation pathway to the 1,2,3,3,4,5-hexamethyl-6-methylene-1,4-cyclohexadiene-mediated side-chain hydrocarbon pool pathway. However, no comparable selectivity evolution is observed in H-CHA, another cage-based small-pore zeolite, possibly because of the considerably smaller free volume of its cha cages (ca. 210 vs 710 Å 3 ) compared to the lta cages in H-LTA. This work provides a basis for advancing our understanding of hydrocarbon pool chemistry in zeolite catalysis, especially involving inorganic reactants such as ammonia.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80989-5",
+    "checked_at": "2026-12-20T00:00:39.990474+00:00"
+  },
+  "10.1038/s41467-026-81105-3": {
+    "text": "Transcription of ribosomal RNAs (rRNAs) from rDNA repeats is a critical first step of ribosome biogenesis. Often deemed a housekeeping process, its cell-type-specific regulation is largely unexplored. Here, we profile nascent rRNA and mature rRNAs (ribosome subunits) across mouse hematopoiesis, and observe 10-fold, cell-type-specific variation in rRNA abundance that is largely uncoupled from proliferation and translation rates. We also test and confirm the longstanding assumption that acute myeloid leukemia progenitors show notably higher rRNA levels than matched normal counterparts. These trends in nascent rRNA across hematopoietic contexts parallel changes in the proportion of active rDNA repeats. Absolute quantification of rRNAs unexpectedly reveals an excess of large versus small ribosomal subunits in all cells, particularly in the myeloid lineage. Finally, using an RNA Polymerase I degron system, we show that reduced rRNA transcription promotes myeloid progenitor differentiation. Collectively, our work uncovers the complex dynamics and functional significance of rRNA regulation in hematopoiesis.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81105-3",
+    "checked_at": "2026-12-20T00:00:40.940372+00:00"
+  },
+  "10.1038/s41467-026-80536-2": {
+    "text": "Dirhodium(II) carboxylates are widely used catalysts, yet achieving high enantioselectivity through externally added chiral ligands has remained challenging. Recent studies have shown that chiral bisphosphine ligands can promote highly selective transformations, although the identity of the catalytically active species has remained unclear. Here, we show that the active catalyst in the dirhodium(II) tetracarboxylate/chiral Josiphos-catalysed carbonyl arylation reaction is not the intact dirhodium complex. Instead, under catalytic conditions, the Rh–Rh bond is cleaved to generate a chiral rhodium(III) complex, which we isolate and identify as the catalytically competent species. Combined experimental and computational investigations demonstrate that this monomeric complex exhibits higher reactivity and stereoselectivity than the corresponding dirhodium(II), rhodium(I), and alternative rhodium(III) complexes. These findings reveal an unexpected mode of catalyst activation, challenge long-standing assumptions about the stability and reactivity of dirhodium catalysts and provide new opportunities for the development of asymmetric catalytic transformations.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80536-2",
+    "checked_at": "2026-12-20T00:00:41.414984+00:00"
+  },
+  "10.1038/s41467-026-81131-1": {
+    "text": "While the difference between biological and chronological age is increasingly relevant in the study of healthy aging and dementia, the biological basis of this brain age gap (BAG) remains underexplored, particularly in underrepresented populations who are more likely to face geographical disparities. We developed a brain age predictor based on healthy adults ( N = 1185), combining data from two imaging modalities to train a support vector machine regressor which compared favorably to previous models. This predictor captured the impact of regional disparities on healthy brain aging by contrasting five Latin American countries vs. the USA, mapped the progression of cognitive decline, and synergized with biophysical modeling to suggest patterns consistent with decreased inter-areal neural coupling and increased neural inhibition specific to Latin American patients and controls. These insights underscore the potential of brain age models as markers for cognitive decline, highlighting the influence of geographical disparities on the neurobiological basis of healthy and pathological aging.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81131-1",
+    "checked_at": "2026-12-20T00:00:41.914183+00:00"
+  },
+  "10.1038/s41467-026-81245-6": {
+    "text": "The landscape of catalytic RNAs in complex eukaryotes remains poorly charted. Here, we present a genome-wide platform integrating 3P-seq and 5OH-seq to capture RNA cleavage signatures (2′,3′-cyclic phosphate/3′-phosphate and 5′-hydroxyl termini), enabling systematic discovery of self-cleaving ribozymes in the human genome. Using a dedicated computational algorithm, we identified four previously unknown ribozymes residing in diverse genomic contexts—exonic, intronic, retrotransposon, and antisense. Truncation and mutational analyses defined minimal functional cores of 21–55 nucleotides with simple secondary structures, yet these elements exhibit robust cleavage activity in vitro and in cells. Three ribozymes show significant self-cleavage in the cellular environment. Our work expands the catalogue of human self-cleaving ribozymes from 5 to 9, establishes a generalizable strategy for genome-wide mining of catalytic RNAs, and reveals new functional complexity in the human RNA world.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81245-6",
+    "checked_at": "2026-12-20T00:00:42.562743+00:00"
+  },
+  "10.1038/s43247-026-04338-6": {
+    "text": "Aquatic foods support food security, yet climate risks to inland pond aquaculture remain poorly quantified. Here we show how physical climate exposure translates into production burden across China’s freshwater ponds. To answer this, we treat ponds as fixed production assets and link daily CMIP6 projections of extreme heat, cold, heavy rainfall and low humidity extremes with a 2023 national pond area map and a historical production response coefficient. By late century, conditional production losses rise with forcing, from 0.65% under SSP1-2.6 to 2.22% under SSP3-7.0, while lower emission pathways avoid up to 1.57 percentage points of loss relative to SSP3-7.0. Extreme hot days dominate the negative response, partly offset by declining cold exposure. Conditional production loss intensity hotspots and national burden centres only partly overlap. Guangdong has low provincial loss intensity but the largest burden share; Gansu has high intensity but a small burden share. This distinction may inform the allocation of adaptation resources. These findings show that adaptation priorities should jointly target climate stress and pond exposure.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04338-6",
+    "checked_at": "2026-12-20T00:00:52.373684+00:00"
+  },
+  "10.1038/s43247-026-04323-z": {
+    "text": "Climate change is expected to increase the demand for water storage infrastructure to buffer heightened hydrological variability. Yet large uncertainties in future projections of runoff variability ( Rv ) risk leading to costly overinvestment in unnecessary dams and reservoirs. Here we combine Budyko theory with bivariate emergent constraints based on observed temperature and precipitation trends to refine future changes in Rv (Δ Rv ) by CMIP6 models. Our constrained estimates reduce global Δ Rv from 43.1% to 16.1% and lower uncertainty by 28.6% by 2070–2099 (SSP5-8.5). As a result, the required expansion of water storage capacity is revised downward from 30.6–37.2% to 23.9–30.7%. Low-income basins in northern Africa and southern Asia benefit most (storage-need reductions of 11.8–12.9% versus 4.5–4.7% in high-income regions). These findings indicate that future water infrastructure needs may be substantially lower than previously projected and that adaptation burdens could be more equitably distributed than current estimates suggest.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04323-z",
+    "checked_at": "2026-12-20T00:00:52.868096+00:00"
+  },
+  "10.1038/s43247-026-04276-3": {
+    "text": "Climate change increases extreme rainfall, threatening highway freight, but national-scale impact assessments remain limited. Using 261 million minute-level global positioning system records from trucks in China, we develop a rainfall–transport–economy–environment framework, reporting monetary estimates in renminbi (RMB). During a single extreme rainfall event (26–29 August 2023), 79.97% of intercity freight connections experienced reduced flows. Within rainfall-exposed grids, trajectory-segment length increased by 13.4% and travel speed declined by 27.2%. The estimated road-freight gross output disturbance for this event was RMB 0.832 million, with disproportionately high relative impacts in small and lower-income cities. At the scale of an entire summer, projections under Shared Socioeconomic Pathway 3–7.0 indicate output disturbances and environmental externality losses reaching RMB 54.4 million and RMB 64.7 million in 2100, respectively, 2.35 and 2.52 times their corresponding 2023 summer baselines. These findings support weather-responsive freight management and targeted investment in transport resilience.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04276-3",
+    "checked_at": "2026-12-20T00:00:53.315406+00:00"
   }
 }
