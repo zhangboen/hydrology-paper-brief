@@ -14999,5 +14999,285 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s43247-026-04343-9",
     "checked_at": "2026-12-22T02:54:16.728513+00:00"
+  },
+  "10.1038/d41586-026-03980-6": {
+    "text": "Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03980-6",
+    "checked_at": "2026-12-23T01:46:16.357682+00:00"
+  },
+  "10.1038/d41586-026-03729-1": {
+    "text": "Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive. Snippets from Nature’s past.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/d41586-026-03729-1",
+    "checked_at": "2026-12-23T01:46:19.324439+00:00"
+  },
+  "10.1073/pnas.2631477123": {
+    "text": "Biologically inspired alternatives to backpropagation, such as feedback alignment, relax the requirement for exact synaptic weight symmetry but still presuppose a fixed, pre-wired correspondence between forward and feedback pathways, an impasse Liao et al. (PNAS, 2026) term \"architectural circularity.\" This commentary examines their Self-Assembling Motif (SAM), which reframes credit assignment as a self-organizing process driven by local synaptic rules. By linking ascending inference and descending feedback streams through initially random cross-stream connections, SAM supports local bridge alignment and emergent pathway alignment during stable training without fixed neuron-to-neuron pairing. Its resulting learning dynamics also exhibit adaptive preconditioning. The commentary highlights the algorithmic, biophysical, and temporal challenges that define the next research frontier: loss of neuron-specific nonlinear gating under straight-through approximation, compounding routing errors in deeper hierarchies, low-dimensional routing bottlenecks, the cortical implementation of non-driving modulatory connections, and the shift from alternating inference-update phases to continuous sensory processing.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-23T01:46:49.837285+00:00"
+  },
+  "10.1038/s41558-026-02824-5": {
+    "text": "Forests play a critical role in regulating climate change impacts by buffering climate extremes below the canopy. Yet, whether subcanopy microclimate temperatures warm at a different rate than macroclimate temperatures remains unresolved. Here we reconstructed four decades (1984–2023) of forest microclimate warming across Europe at a spatial resolution of 30 m using a spatially explicit machine learning framework integrating 4,373 in situ summer temperature time series with historical canopy cover dynamics. We show that subcanopy summer temperatures (0.30 °C per decade) are warming approximately 41% slower than macroclimate temperature (0.51 °C per decade). However, forest disturbances can abruptly cancel out thermal decoupling, exposing understories to conditions equivalent to three decades of additional macroclimate warming. Our findings highlight that thermal decoupling is a key process through which intact forests moderate climate warming, while disturbances can erase this effect, underscoring the need to explicitly consider thermal decoupling in climate change impact assessments on forest biodiversity and functioning.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41558-026-02824-5",
+    "checked_at": "2026-12-23T01:47:00.849038+00:00"
+  },
+  "10.1038/s41467-026-80542-4": {
+    "text": "Interpretation of spatial data returned by robotic exploration has been the backbone of planetary science since the 1950s. However, human data review cannot keep pace with the exponential rise in mission data volume. Modern computer vision promises to alleviate the ‘data utilization bottleneck’, enabling the extraction of information at unprecedented levels of detail and scale, while supporting concepts for spacecraft with substantial autonomous capabilities. Yet, human oversight and interpretation have proven to remain essential at present. Here, we examine the status quo of computer vision in planetary science, identify current roadblocks, and sketch out recommendations for the road ahead.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80542-4",
+    "checked_at": "2026-12-23T01:47:17.901279+00:00"
+  },
+  "10.1038/s41467-026-79343-6": {
+    "text": "The emergence of centralized nervous systems reflects a major inflection point in evolution, enabling animals to integrate diverse inputs and coordinate complex behaviors. While neural centralization is typically associated with Bilateria, the sister taxon Cnidaria (jellyfish, sea anemones, and corals) possesses nerve nets that can nevertheless harbor localized neural specializations. Despite growing recognition of these specializations, an integrated understanding of their anatomical organization, molecular identity, and behavioral roles remains limited. Here, we show that the sea anemone Nematostella vectensis possesses an oral nerve ring (ONR) marked by soma-level neuronal condensations near tentacle junctions and circumferential neurites. This organization emerges during the larval-to-polyp transition and becomes more pronounced during subsequent development. Single-cell analysis reveals that ONR-associated neurons express diverse neurotransmitter receptors yet few sensory or ciliary signatures, defining a receptor-rich molecular profile with potential for input integration. Genetic disruption of an ONR-enriched GABA receptor-like subunit selectively delays swallowing initiation in a standardized feeding paradigm, supporting a role for GABA signaling in modulating swallowing onset after prey capture. Together, these findings provide anatomical, molecular, and behavioral evidence for a localized neural specialization in an anthozoan nerve net and position Nematostella as a tractable system for investigating the evolutionary origins of neural centralization.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79343-6",
+    "checked_at": "2026-12-23T01:47:18.675873+00:00"
+  },
+  "10.1038/s41467-026-80306-0": {
+    "text": "The human female reproductive tract (FRT) develops from the Müllerian ducts, which emerge around 5 post-conception weeks (PCW), and completes initial morphogenesis within months. Here, we establish a single-cell and spatial transcriptomic atlas of the human fetal FRT spanning 8–21 PCW. Mesenchymal stromal cells (MSCs) serve as structural scaffolds and signaling hubs during organogenesis. We resolve MSCs into distinct subpopulations, including proliferative populations with progenitor-like features. Trajectory inference reveals a transcriptional continuum consistent with progressive differentiation toward mesenchymal and smooth muscle states. Integrated analyses identify signaling niches and tissue zone-specific candidate interactions involving NRG1/3, WNT4, BMP4 and NCAM1 across epithelial–mesenchymal and smooth muscle–mesenchymal neighborhoods. These signaling patterns may contribute to ductal morphogenesis, luminal patterning and muscularization. Together, our atlas maps spatiotemporal gene expression and putative cell–cell interactions during fetal FRT development, providing a resource for understanding reproductive tract organogenesis and the developmental context of reproductive disorders.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80306-0",
+    "checked_at": "2026-12-23T01:47:19.211732+00:00"
+  },
+  "10.1038/s41467-026-81274-1": {
+    "text": "Loneliness is a global challenge, yet cross-national patterns across sociodemographic and early-life factors remain understudied. Using nationally representative data from the Global Flourishing Study ( N = 202,898) across 22 countries, we examine nine sociodemographic correlates and 13 childhood correlates of frequency of loneliness among adults. Mean frequency of loneliness ranges from 2.30 (out of 10) in Israel to 4.56 in Turkey. Meta-analyses show higher frequency of loneliness among younger, separated or divorced, unemployed, and less-educated adults and those without religious service attendance. Higher childhood self-rated health, higher family financial status, more frequent religious service attendance, good parental relationships, and having married parents are each associated with lower frequency of loneliness in adulthood, whereas experiencing abuse and feeling like an outsider in one’s family are associated with higher frequency of loneliness. These patterns vary across countries, suggesting that efforts to address loneliness may benefit from attention to national contexts.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81274-1",
+    "checked_at": "2026-12-23T01:47:19.799364+00:00"
+  },
+  "10.1038/s41467-026-80334-w": {
+    "text": "Promoter-proximal pausing of RNA Polymerase II (Pol II) represents a key transcriptional checkpoint, yet its role in complex morphogenetic processes remains poorly defined. Here, we find that the Super Elongation Complex (SEC), a key regulator of transcriptional pause release, is critical for border cell collective migration in Drosophila melanogaster . We demonstrate that SEC components dEll and Lilliputian (Lilli) are indispensable for activating the JAK/STAT pathway to drive collective migration. Mechanistically, we uncover a self-reinforcing circuit wherein the JAK/STAT transcription factor Stat92E is required for SEC occupancy at a subset of genes such as Hsp70Bbb and Hsp68 , driving their expression. Hsp70Bbb in turn contributes to maintaining JAK/STAT signaling. This circuit is required for the proper expression of a set of cytoskeletal regulators. Our findings reveal that signal-responsive transcription factors can directly harness the transcriptional elongation machinery to sustain and reinforce gene expression programs essential for complex morphogenesis.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80334-w",
+    "checked_at": "2026-12-23T01:47:20.350819+00:00"
+  },
+  "10.1038/s41467-026-79883-x": {
+    "text": "On-chip hyperspectral processing is poised to transform sensing and computation across scientific and industrial domains, yet current systems remain constrained by bulky optics and off-chip data handling. Here, we demonstrate a mid-infrared hyperspectral computational vision sensor that seamlessly integrates spectral reconstruction and in-sensor convolutional computing within a single thickness-engineered black phosphorus (BP) homojunction occupying only ~400 μm 2 . By harnessing gate-tunable spectral responsivity through the Stark effect and a bipolar photothermoelectric response arising from Seebeck coefficient contrast, the device enables high-fidelity reconstruction of broadband blackbody spectra spanning 2–9 μm and narrowband quasi-monochromatic signals, achieving a spectral resolution of ~12 nm and accurate pseudo-colour imaging over 3600–3800 nm. Crucially, the same device performs on-chip classification of hyperspectral patterns with accuracies up to 99.7% maintaining strong resilience to noise. This multifunctional BP platform unifies spectral detection and edge computation at the device level, providing a hardware-efficient route toward integrated, low-power hyperspectral vision systems for next-generation portable and intelligent electronics and intelligent sensing technologies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79883-x",
+    "checked_at": "2026-12-23T01:47:20.964921+00:00"
+  },
+  "10.1038/s41467-026-80835-8": {
+    "text": "Northern peatlands store nearly one-third of global soil carbon (C). Predicting peatland C fate under climate change requires understanding how warming and drought alter microbial control of decomposition and the production of CO 2 and CH 4 . It remains unclear which taxa drive warming-stimulated decomposition, whether the enzyme latch operates selectively across taxa and compound classes, and why methanogenesis increases with warming despite stable methanogen communities. We address these questions at the SPRUCE whole-ecosystem warming experiment during a drought that lowered water tables by 30 cm. Warming causes moisture loss that pre-conditions aerobic taxa whose abundance tracks porewater CO 2 . Warming increases their phenolic degradation gene expression, water table drawdown redistributes it among genomes, and phenylpropanoid and polyketide compounds diverge from the bulk metabolome under both drivers. Under water-saturated conditions, warming-stimulated facultatively anaerobic heterotrophs, including putative acetate fermenters, covary with methanogens through carbohydrates, amino acids, and phenolic compounds. Drought suppresses methanogen activity, and methanogens downregulate anaerobic phenolic degradation genes. These results identify taxa and metabolic pathways associated with greenhouse gas production in situ and provide a basis for predicting peatland C feedbacks under combined warming and drought.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80835-8",
+    "checked_at": "2026-12-23T01:47:22.992958+00:00"
+  },
+  "10.1038/s41467-026-79952-1": {
+    "text": "Although market integration is vital for rural development, conventional wisdom holds that improved market access is at odds with tropical forest conservation. This study posits that agricultural productivity can potentially enhance conservation through improved market access. To assess this possibility, we examine the case of floodplain farming among Indigenous peoples and local communities in the Amazon. Our landscape-scale causal analysis reveals that more productive floodplain farming can conserve forests without compromising wild species, human welfare, or equity (i.e., win-no-lose). Local farmers substitute larger areas of non-floodable uplands used for shifting cultivation with seasonally flooded lowlands for higher yields from floodplain farming if they have good market access. This market-driven conservation effect was heightened after the COVID-19 pandemic. Our findings point to the promise in reconsidering the relationship between market access and tropical conservation for other instances of mutual benefit that complements conventional conservation policies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79952-1",
+    "checked_at": "2026-12-23T01:47:23.487253+00:00"
+  },
+  "10.1038/s41467-026-81319-5": {
+    "text": "Dams profoundly alter material transport and biogeochemical processes by slowing flow and lengthening in-stream water transit time ( T ). Yet state-of-the-art approaches poorly capture how the cumulative effects of dams propagate through river networks and modulate basin-scale suspended sediment concentration (SSC). Here we develop a framework to estimate T , revealing that cascading dams shape a generalized scaling relationship between T and SSC. Applying this framework to the Yangtze River, we show that dam construction has increased T from ~44 to 193 days over six decades, coinciding with a ~ 70% decline in SSC. Analyses of the Mekong and Columbia Rivers consistently show an inverse T -SSC relation, further validating the robustness and transferability of the scaling relationship across large river systems with distinct climatic and geomorphic settings. This established scaling relationship holds at both annual and monthly time scales, highlighting T is unique towards a sustainable sediment management in dammed rivers.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81319-5",
+    "checked_at": "2026-12-23T01:47:24.214456+00:00"
+  },
+  "10.1038/s41467-026-81201-4": {
+    "text": "Gallium-based liquid metal (LM) fibrous yarns serve as the cornerstone for next-generation smart textiles. However, achieving robust adhesion of LM on demanded-long pristine textile fibrous yarns remains a formidable challenge. Here, we report a universal, surface-treatment-free force-induced adhesion strategy that enables LM to firmly pin on diverse commercial textile yarns. By applying sufficient external mechanical force, the aged oxide layer on LM ruptures, allowing pristine LM to infiltrate the micro-asperities of the yarns and establish a stable Wenzel-like pinning via mechanical interlocking and regenerated oxide conformal contact. Leveraging this mechanism, we develop a continuous friction-spinning process for industrial-scale production of triple-layer-structured (core@LM@sheath) flexible liquid metal textile fibrous yarns (FLMTFs) with single-run lengths exceeding 100 m. The strategy accommodates organic, inorganic, and synthetic yarns without chemical modification. Freely combinable core and sheath materials enable diverse functionalities, including flame resistance (~500 °C) and thermal insulation. We further demonstrate FLMTFs as universal conductive building blocks for multimodal smart textiles, realizing resistive, capacitive, triboelectric, and electromagnetic sensing. This physical-force-directed approach bridges the gap between laboratory-scale LM fibers and industrial textile manufacturing.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81201-4",
+    "checked_at": "2026-12-23T01:47:24.788613+00:00"
+  },
+  "10.1038/s41467-026-81100-8": {
+    "text": "RNA-binding proteins (RBPs) regulate RNA metabolism and are implicated in diseases across all domains of life. Their therapeutic potential remains underexploited due to the difficulty of inhibiting their extended RNA-binding domains (RBDs) with small molecules. FtsY, a conserved bacterial RBP essential for the signal recognition particle (SRP) pathway, is a promising antibiotic target, though previous inhibitors showed only weak affinity. Here, we report the discovery of a macrocyclic peptide, P3K, identified via a mRNA display screen of cyclic peptides. P3K binds a cryptic site on FtsY with a sub-micromolar affinity that is over 50-fold stronger than previous inhibitors, effectively disrupting RNA binding and SRP-FtsY complex formation. Structural, biophysical and mechanistic analyses reveal P3K induces conformational changes of the FtsY insertion box domain that dismantle the RNA-binding and GTPase activation sites. P3K exhibits intracellular antimicrobial activity against both laboratory and multidrug-resistant E. coli strains. Our findings demonstrate that macrocyclic peptides can effectively target bacterial RBPs and expand the range of strategies available for targeting RNA-binding interfaces with therapeutic potential.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81100-8",
+    "checked_at": "2026-12-23T01:47:25.583782+00:00"
+  },
+  "10.1038/s41467-026-79944-1": {
+    "text": "The photocurrent of an organic solar cell is routinely plotted against an effective voltage and used to extract an exciton dissociation probability, and through it a free-charge generation efficiency. The photocurrent measures neither. Using a drift-diffusion model in which free-charge generation is field independent and losses occur only by non-geminate recombination, we show that the apparent dissociation probability returned by this procedure lies well below unity even for complete dissociation. Across wide variations of carrier mobility and recombination strength it follows the fill factor and coincides with the short-circuit charge collection efficiency, reporting neither the generation yield nor anything about collection beyond what the fill factor already shows. Even for ideal transport the normalised photocurrent saturates below unity at an intensity-independent first-order limit set by recombination of photogenerated carriers at the contacts. Applied to ten organic solar cells across four material classes whose generation efficiencies are known independently, the apparent dissociation probabilities track the short-circuit collection efficiency rather than the generation yield. We therefore suggest this construction not be used, particularly in the high-efficiency non-fullerene acceptor systems that are now state of the art.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79944-1",
+    "checked_at": "2026-12-23T01:47:26.268618+00:00"
+  },
+  "10.1038/s41467-026-80856-3": {
+    "text": "Artificial neuromorphic systems interfacing with the nervous system require devices that can operate reliably in biological fluids while sensing and processing complex ionic and chemical signals. However, most conventional neuromorphic devices are incompatible with aqueous environments and cannot directly respond to biologically relevant ionic and chemical signals. Here, we demonstrate an ion-trapping and blocking (ITB) design that manipulates ion transport within nanoscale phase-separated polymer networks, enabling low-voltage, biocompatible, and aqueous-operable neuromorphic devices for biointerfaced sensing and computing. The ITB strategy works for both p-type and n-type materials, enabling ion-selective sensing and memory, chemically modulated plasticity, and neuromorphic computing in aqueous environments. By integrating ITB devices with biosensing and on-site biosignal amplification, we demonstrated that the ITB device can interface with the nervous system. This work provides a general approach for integrating sensing, memory, and computing in biofluids, contributing to the development of more efficient human-machine interfaces.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80856-3",
+    "checked_at": "2026-12-23T01:47:26.837798+00:00"
+  },
+  "10.1038/s41467-026-80597-3": {
+    "text": "Lytic DNA replication of herpes simplex virus begins at specific origins of replication that are recognised and opened by the viral origin-binding protein UL9 together with the single-stranded DNA-binding protein ICP8. While ICP8 is known to stimulate UL9 activity through direct interaction, the molecular basis of origin activation has remained unclear. Using single-particle cryo-electron microscopy, we visualise UL9 before, during, and after origin binding and unwinding. We show that the two protomers of dimeric UL9 mutually repress each other until sequence-specific origin binding occurs. Temperature-dependent fluctuations within an adjacent AT-rich region expose single-stranded DNA, triggering a structural transition that ejects one protomer and loads the other onto the DNA. We further define how the resulting active UL9 monomer cooperates with ICP8 to promote origin unwinding. These findings reveal an unusual mechanism of SF2 helicase regulation that initiates herpesvirus DNA replication and provide a framework for antiviral drug discovery.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80597-3",
+    "checked_at": "2026-12-23T01:47:27.393165+00:00"
+  },
+  "10.1038/s41467-026-81279-w": {
+    "text": "Alkene 1,2-difunctionalization allows rapid construction of molecular complexity. As distinctive boron-containing cage scaffolds, carboranes show great potential in medicinal chemistry and boron neutron capture therapy, yet their B-functionalization is largely restricted to nucleophilic manifolds, constraining derivative structural diversity. Herein, we report a boron-centered carboranyl radical-mediated oxidative radical-polar crossover platform for three-component alkene oxycarboranylation under mild photocatalysis, modularly affording a wide range of β -alkoxyl carboranes. Illustrating a very broad substrate scope and functional group tolerance, the protocol enables direct late-stage functionalization of pharmaceuticals, natural products, and amino acid derivatives. Gram-scale synthesis and further derivatization have also been realized. Mechanistic studies elucidate the stepwise oxidative radical-polar crossover catalytic cycle. This work broadens the reactivity paradigm of boron‑centered carboranyl radicals via oxidative radical‑polar crossover: nucleophilic carboranyl radicals add to alkenes, and subsequent oxidation yields carbocation intermediates for electrophilic coupling, offering new access toward complex boron‑rich molecules across organic synthesis, medicinal chemistry and materials science.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81279-w",
+    "checked_at": "2026-12-23T01:47:28.222892+00:00"
+  },
+  "10.1038/s41467-026-80848-3": {
+    "text": "Higher abundance of gut Lactobacillus correlates with milder ulcerative colitis (UC) symptoms, yet the mediating metabolites and mechanisms remain poorly defined. Here we show that administration of Lactobacillus xujianguonis strains HT111-2 or 06-2 alleviates disease severity and restores inflammatory cytokine balance in dextran sulfate sodium (DSS)-induced colitis and humanized fecal microbiota transplantation (FMT) mice, with improved intestinal barrier integrity in the DSS model, accompanied by modulation of inflammation-related transcriptional pathways and partial restoration of gut microbiota composition. Cecal metabolomics shows that L. xujianguonis restores vitamin B6 (VB6) metabolism. Integrated colonic transcriptomics and serum metabolomics further reveals that the intervention also restores colonic FADS2-driven n-6 PUFA metabolism and is accompanied by higher circulating γ-linolenic acid (GLA). Supplementation with VB6 or GLA, or pharmacological ERK inhibition, independently recapitulates key protective effects, associated with increased pyridoxal kinase (PDXK) expression, reduced ERK phosphorylation and IL-33. Serum profiling of UC patients shows significantly reduced 4-pyridoxic acid (4-PA) and PDXK levels, along with elevated IL-33, whereas GLA levels show a stepwise decline across healthy controls, non-severe UC and severe UC. Together, these findings support metabolite-associated modulation of PDXK-ERK-IL-33 signaling and identify L. xujianguonis as a candidate microbiota-targeted probiotic for UC.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80848-3",
+    "checked_at": "2026-12-23T01:47:28.999971+00:00"
+  },
+  "10.1038/s41467-026-81345-3": {
+    "text": "Replacing Ir at proton-exchange membrane water-electrolysis anodes requires Ru catalysts that remain active under acidic and strongly oxidizing conditions without rapid overoxidation or dissolution. Here, we show that a coupled hexagonal and monoclinic WO 3 heterophase support stabilizes Ru during acidic oxygen evolution and is associated with a phase-dependent organization of oxygen chemistry. The heterophase support redistributes oxygen reactivity across neighboring sites, moderating lattice perturbation and limiting the buildup of dissolution-prone Ru–O configurations. This spatial organization promotes phase-selective evolution of oxygenated intermediates, reversible interfacial oxygen exchange and recoverable Ru–O coordination under anodic bias. As a result, the optimized Ru/h-m-WO 3 delivers an overpotential of 201 mV at 10 mA cm −2 and a mass activity of 1479.7 A g Ru −1 . In a proton exchange membrane water electrolyzer, the catalyst sustains operation for 1000 h at 1 A cm −2 with a Ru loading of 0.084 mg cm −2 . This work establishes heterophase support engineering as a route to regulate interfacial oxygen reactivity and stabilize low-loading Ru anodes under acidic electrolysis conditions.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81345-3",
+    "checked_at": "2026-12-23T01:47:29.732844+00:00"
+  },
+  "10.1038/s41467-026-80539-z": {
+    "text": "The default mode network has been implicated in integrating ongoing experience into coherent meaning, yet it remains unclear whether it continuously tracks shared affective meaning and how such alignment is expressed in distributed connectivity. Across two independent studies, we examined whether convergence in affective appraisal covaried with inter-subject synchrony within the default mode network and with similarity in posterior cingulate cortex-centered functional connectivity. Time-varying convergence in valence appraisal was associated with stronger default mode network synchrony, including in dorsal and ventral posterior cingulate subregions. Individual differences in alignment with the group-typical affective trajectory were also related to posterior cingulate connectivity profiles, with greater alignment associated with more heterogeneous dorsal–ventral posterior cingulate configurations. Here, we show that shared affective appraisal during narrative viewing is dynamically tracked by default mode network synchrony, whereas distributed connectivity patterns reveal heterogeneity in posterior cingulate cortex-centered configurations associated with greater alignment in affective appraisal.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80539-z",
+    "checked_at": "2026-12-23T01:47:30.292581+00:00"
+  },
+  "10.1038/s41467-026-80716-0": {
+    "text": "Electron beam melting enables near-net-shape fabrication of titanium alloys, but the rapidly solidified build state is martensitic and brittle, and post-processing that restores ductility generally sacrifices strength. Such treatments also erase the high dislocation density inherited from printing, which is usually regarded as a defect to be removed rather than a resource to be exploited. Here, we show that this inherited defect architecture acts as a structural catalyst for nanoscale precipitation: a tailored homogenization and aging sequence transforms the martensite into a lamellar two-phase structure reinforced by semi-coherent, vanadium-rich nanoprecipitates, giving a yield strength of ~1,150 MPa with ~13% elongation, of which ~328 MPa arises from precipitate bypassing; erasing the printed defect structure, or shortening the thermal sequence, suppresses this precipitation; and the resulting nanostructure delays dynamic recrystallization at 873 K, giving an apparent activation energy of ~615 kJ mol⁻¹.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80716-0",
+    "checked_at": "2026-12-23T01:47:30.848340+00:00"
+  },
+  "10.1038/s41467-026-80742-y": {
+    "text": "Near-infrared (NIR) photodetectors are critical for numerous applications including optical communications, biomedical imaging, and night vision. However, conventional photodetectors suffer from an inherent trade-off between high photoresponsivity and fast response speed, alongside limitations in flexibility, long-term stability, and operational temperature range. To overcome these challenges, a photodetector based on atomically-thin platinum diselenide (PtSe 2 ) film is proposed in this work, which combines the photoconductive gain of PtSe 2 with rapid carrier separation and extraction at the metal-semiconductor junction. Through the synergy of these two mechanisms, it achieves high photoresponsivity (132 A/W) and fast response speed (37.5 ps), effectively resolving the traditional performance trade-off. We further realize the integration of large-area, uniform device arrays (over 1100 units) on flexible mica substrates and demonstrate high-quality imaging capability. The photodetector arrays also display good flexibility, long-term stability and a wide operating temperature range from −150 °C to 400 °C. This work highlights the potential of atomically-thin PtSe 2 for developing next-generation sensitive, high-speed, robust, and flexible optoelectronic devices.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80742-y",
+    "checked_at": "2026-12-23T01:47:31.450329+00:00"
+  },
+  "10.1038/s41467-026-80910-0": {
+    "text": "The sodium taurocholate co-transporting polypeptide (NTCP) is a key hepatic bile acid transporter. It also serves as the functional receptor for hepatitis B and D virus (HBV/HDV) entry, making it an important target for antiviral and metabolic disease therapy. However, the structural basis for small-molecule inhibition of NTCP remains unclear. Here, we report the cryo‑EM structure of human NTCP in complex with a high‑affinity benzothiadiazepine‑based inhibitor, NTCPi‑1, at 2.90 Å overall resolution. NTCPi‑1 binds at the interface between the core and panel domains of NTCP, stabilizing the transporter in an inward‑facing conformation. This binding sterically occludes the bile acid‑translocation pathway and disrupts the viral preS1-binding site, thereby inhibiting both bile acid transport and HBV/HDV preS1-NTCP engagement. Structural and mutagenesis analyses reveal key residues that contribute to the high selectivity of NTCPi-1 over the closely related apical sodium‑dependent bile acid transporter (ASBT). Furthermore, structure‑guided modifications of NTCPi‑1 led to optimized inhibitors with improved potency. Here, our findings elucidate a selective, conformation‑trapping mechanism of NTCP inhibition and provide a structural framework for the rational development of oral therapeutics targeting NTCP in liver diseases and viral hepatitis.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80910-0",
+    "checked_at": "2026-12-23T01:47:31.976841+00:00"
+  },
+  "10.1038/s41467-026-80066-x": {
+    "text": "With antibiotic resistance on the rise, treatments exploiting collateral sensitivity offer a promising strategy to prolong the life-time of existing antibiotics. However, clinical application requires collateral sensitivity to evolve robustly across genetic backgrounds and environments. As the size of a bacterial population influences the supply of mutations and the balance between drift and selection, we investigated the influence of population size on the evolution of growth and collateral sensitivity trade-offs in Staphylococcus aureus Newman. We showed that a 100-fold difference in population size produces distinct resistance trajectories, with large populations selecting for mutations with lower cost and higher resistance. In silico simulations showed that these divergent trajectories are consistent with differences in mutational supply and stochastic loss of resistance mutations across population sizes. Extending this analysis across a range of population sizes revealed systematic effects on resistance levels and associated growth costs. Susceptibility testing further revealed that large populations exhibit weaker collateral sensitivity in specific antibiotic pairs, which was associated with distinct mutational profiles in each population size, rather than enrichment of low-frequency variants with weak collateral sensitivity in large populations. These results underscore that large populations can diminish growth and collateral sensitivity trade-offs, albeit in an antibiotic-specific manner.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80066-x",
+    "checked_at": "2026-12-23T01:47:33.255617+00:00"
+  },
+  "10.1038/s41467-026-80148-w": {
+    "text": "Pollen and anthers are essential for plant reproduction, yet the genetic mechanisms governing their formation and function remain incompletely understood. In this study, we performed a comprehensive cross-species comparative analysis leveraging 16,904 RNA-seq samples from 90 plant species, encompassing diverse lineages from bryophytes to angiosperms. By calculating tissue specificity metrics and applying clustering and functional enrichment analyses, we identified both conserved and lineage-specific gene families associated with pollen and anther development. Our computational pipeline allowed for the discovery of previously unstudied genes and predictions of their critical biological roles, which were experimentally validated through mutant characterization, genotyping, and detailed morphological analysis. Notably, we observed evolutionary patterns in pollen morphology, cell wall structure, cytoplasmic content, and aperture characteristics, highlighting differences and gradual transitions among major plant clades. These findings provide significant insights into the evolutionary processes shaping pollen and anther traits, and establish a valuable resource for future studies in plant reproductive biology and biotechnology.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80148-w",
+    "checked_at": "2026-12-23T01:47:34.014235+00:00"
+  },
+  "10.1038/s41467-026-81206-z": {
+    "text": "Porous tungsten (W) alloys, valued for their high mechanical performance and excellent resistance to extreme environments, face limited application due to significant manufacturing challenges. Here, we report an in-situ core-shell carbide reinforcement strategy to obtain superior strength and plasticity W alloy lattices using Direct Ink Writing technology based on an optimized slurry formula that relies on the physical cross-linking of polymer gel, ensuring exceptional stability from preparation to industrial application. The ultimate compressive strength and peak strain of (W-1Ni) 95 W 5 lattice reaches 880.5 MPa and 11.2%. The in-situ core-shell-like structures at the carbide/W interface, combined with the radial heterostructure of grain sizes within the printed filaments, synergistically enhance the compressive performance. Importantly, the (W-1Ni) 95 W 5 lattice shows superior resistance to extreme environments, with no significant changes in its microstructure and mechanical properties following exposure to 2 MeV electron beam irradiation and 500 hours of high-temperature molten salt corrosion. This study provides a cutting-edge strategy for the low-cost and environmentally friendly fabrication of W alloy lattices.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81206-z",
+    "checked_at": "2026-12-23T01:47:34.792941+00:00"
+  },
+  "10.1038/s41467-026-81224-x": {
+    "text": "Friedreich’s ataxia (FRDA) is a neurodegenerative disease caused by an expansion of GAA-trinucleotide repeats within the frataxin ( FXN ) gene. These GAA repeat expansions are enriched in repressive chromatin marks that accompany near complete down-regulation of the gene. Restoring FXN expression is thus a curative therapeutic goal. Here, we report the development of bifunctional synthetic gene regulators (SynGR-KATs) that recruit lysine acetyltransferases CBP/KAT3A and EP300/KAT3B to GAA repeat expansions. The GAA-targeted enzymes install transcriptionally conducive acetyl marks on proximal proteins and restore FXN expression. Proximity-induced pharmacology of CBP/EP300 focuses solely on the enzymatic activity of these multi-domain proteins; however, we find that the non-enzymatic protein scaffolding functions contribute substantially to FXN expression. Consistent with a distinct functional role for co-factor scaffolding, combined treatment of patient-derived FRDA cells with SynGR-KATs and SynGR-BETs (BRD4/BET-binding SynGRs) enhanced FXN expression beyond what can be achieved by either class of molecules on their own. As such, SynGR-KATs serve as valuable mechanistic probes of transcriptional regulation while also paving the path to therapeutic restoration of FXN .",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81224-x",
+    "checked_at": "2026-12-23T01:47:35.361003+00:00"
+  },
+  "10.1038/s41467-026-79087-3": {
+    "text": "The transition to electric vehicles (EVs) is central to transport decarbonization but introduces an overlooked trade-off in the infrastructure-vehicle system. EVs, especially battery-electric trucks, impose higher axle loads, accelerating pavement damage, yet deliver superior energy efficiency and lower well-to-wheel emissions. Using large-scale pavement performance data, survival analysis, and machine learning within a life-cycle framework, we show that full-fleet electrification increases deterioration risks across all pavement types, with probabilities exceeding 90% for concrete faulting under high battery-weight scenarios. However, life-cycle analyses under the modeled system boundary reveal that EV adoption reduces greenhouse gas emissions and system costs with 79-89% and >96% probability, respectively, depending on pavement type and electricity grid mix. On average, emissions and costs attributable to pavement-vehicle interactions decrease by up to 26.3% and 50.3%. These findings highlight the duality of EV adoption, straining infrastructure while enhancing climate and economic outcomes, and point to battery weight reduction as a key strategy for sustainable transport electrification.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79087-3",
+    "checked_at": "2026-12-23T01:47:36.317893+00:00"
+  },
+  "10.1038/s41467-026-80681-8": {
+    "text": "China experienced a large chikungunya fever (CHIKF) outbreak in 2025, and evaluating the effectiveness of different intervention strategies is critical for epidemic control. We develop two cross-species human-mosquito transmission models, a City-level Chikungunya Transmission Model (CCTM) and a Multi-district Chikungunya Transmission Model (MCTM), to estimate CHIKF transmissibility and evaluate intervention strategies during this unprecedented outbreak. We estimate the basic reproduction number ( R 0 ) at 6.68 (95% credible interval [CI]: 6.57–6.77), projecting a total attack rate of 84.50% in a baseline scenario. Among individual interventions, adult mosquito control demonstrates the highest effectiveness, followed by larval control, bite rate reduction, and infectious period shortening. Combined interventions, particularly integrated vector control (targeting both larvae and adult mosquitoes) coupled with bite rate reduction, achieve substantial epidemic mitigation. Of 27 intervention intensity scenarios across triple-intervention combination strategies, 24 (88.9%) maintain cumulative incidence below 0.1%, while all limit peak incidence to below 0.01%. Early implementation of interventions proves essential for effective epidemic control. This study provides an assessment of the interventions implemented during a large CHIKF outbreak in China, offering evidence for developing control strategies against CHIKF and other mosquito-borne diseases, particularly emphasizing early and integrated interventions.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80681-8",
+    "checked_at": "2026-12-23T01:47:36.864278+00:00"
+  },
+  "10.1038/s41467-026-80526-4": {
+    "text": "Ultralow-frequency (ULF, 300 Hz–3 kHz) electromagnetic waves are well suited to cross-medium communication in extreme environments, whereas conventional ULF antennas are constrained by bulky size, low radiation efficiency and high power consumption. Acoustically actuated magnetoelectric (ME) antennas offer a compact and energy-efficient alternative, but the reported ME antennas are limited in practical applications due to weak radiation and poor interference robustness. Here, we propose a parallel-fed 5×5 ME antenna array (MEAA) based on sandwich composite, achieving ULF radiation at 2.28 kHz and generating a magnetic flux density of 3.28 fT at 1000 m in air. We further developed a ULF communication prototype based on the proposed MEAA, demonstrating signal transmission over 660 m and communication at 60 bps over 420 m in a mine environment. Our work opens a route towards mobile communication systems, enabling rapidly deployable cross-medium links for emergency rescue and resource exploration.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80526-4",
+    "checked_at": "2026-12-23T01:47:37.466986+00:00"
+  },
+  "10.1038/s41467-026-80637-y": {
+    "text": "Autosomal random monoallelic expression (aRME) increases cell diversity by randomly expressing only one allele of a gene. However, studying aRME genes in vivo is challenging due to data sparsity and transcriptional noise. Using allele-resolved single-cell multi-omic sequencing in mouse olfactory sensory neurons (OSNs), we identified ~2.8% of genes as aRME genes. Differential analysis revealed that even a single amino acid variation between alleles of allele-exclusive odorant receptor (OR) genes can drive molecular divergence in OR-defined OSNs. Moreover, stochastic aRME genes lead to gene dosage variation, exemplified by Epha7 , and are enriched in dosage-sensitive genes associated with neurological disorders. Our study provided an in vivo profile of aRME in mouse OSNs. This in vivo atlas of aRME in primary tissue underscores its roles in gene dosage regulation and genotype-specific diversity, with implications for disease and gene-editing strategies.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80637-y",
+    "checked_at": "2026-12-23T01:47:37.998391+00:00"
+  },
+  "10.1038/s41467-026-80768-2": {
+    "text": "Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80768-2",
+    "checked_at": "2026-12-23T01:47:38.655908+00:00"
+  },
+  "10.1038/s41467-026-81227-8": {
+    "text": "Plants produce specialized metabolites that contribute to their survival and can serve as pharmacological templates. Echinacea purpurea , a widely used medicinal plant, accumulates pharmacologically active alkylamides composed of a branched-chain amine moiety acylated with an unusual polyunsaturated fatty acid. The molecular origins of these compounds have remained unclear. Here, we combine chromosome-scale genome assembly, transcriptomics, metabolite profiling, enzyme biochemistry, structural analysis, and molecular dynamics simulations to investigate candidate genes associated with alkylamide biosynthesis in E. purpurea . Building on prior experimental evidence for a branched-chain amino acid (BCAA)-derived amine precursor, we identify candidate genes associated with acyl precursor supply and alkylamide assembly. We show that two BAHD-type acyltransferases, EpAASI and EpAASII, catalyze alkylamide formation in vitro and are functionally implicated in alkylamide accumulation in planta . Apo crystal structures and molecular dynamics simulations provide a model for substrate recognition by these enzymes and suggest a possible explanation for their preference toward saturated acyl-CoA substrates. Together, these findings identify key enzymatic components of alkylamide assembly and provide a genomic framework for investigating alkylamide biosynthesis and specialized metabolism in medicinal plants.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-81227-8",
+    "checked_at": "2026-12-23T01:47:39.670104+00:00"
+  },
+  "10.1038/s41467-026-80379-x": {
+    "text": "Beyond methodological gaps, societal, financial, and infrastructural barriers continue to limit eDNA adoption in aquatic ecosystem conservation. Here, we examine the key obstacles and advocate for more horizontal eDNA frameworks that adhere to common methodological principles and encourage collaboration, mutual understanding, and knowledge exchange among scientists, local experts, and conservation stakeholders.",
+    "source": "Publisher",
+    "kind": "publisher_summary",
+    "url": "https://www.nature.com/articles/s41467-026-80379-x",
+    "checked_at": "2026-12-23T01:47:40.587367+00:00"
+  },
+  "10.1038/s41467-026-80259-4": {
+    "text": "Germline variation is a major determinant of prostate cancer (PCa) risk and is hypothesized to contribute to Black-white differences in PCa incidence. In a prospective analysis in the Multiethnic Cohort ( n = 9556), Black men had a higher median genetic risk score (GRS) comprised of 451 variants (398 vs 385). Adjusting for the GRS decreased Black-white RR estimates from 1.83 to 0.92 for incidence, and from 2.37 to 1.16 for mortality. In a multivariable model, the GRS explained a greater proportion of the variation in incidence (17.3% vs <0.1%) and mortality (15.6% vs 0.2%) than race. Genetic variation therefore explains Black-white differences in PCa incidence and the majority of Black-white differences in mortality, although remaining mortality differences unexplained by genetics suggest disparities in care. These findings support using genetic information rather than race in cancer early detection guidelines. Disparities research should focus on factors affecting survival following PCa diagnosis.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80259-4",
+    "checked_at": "2026-12-23T01:47:41.204199+00:00"
+  },
+  "10.1038/s43247-026-04351-9": {
+    "text": "Rapidly expanding offshore wind farms (OWFs) have become critical infrastructure for China’s decarbonization, yet the lightning risk to offshore wind turbines remains insufficiently characterized. Here, we combine ground-based lightning observations (2005–2024) with three satellite datasets to quantify lightning characteristics across the China Seas and the associated risk. Results show that existing OWFs experience 85.48 ± 33.07 lightning-risk hours per year (h yr⁻¹), including 4.04 ± 1.79 h yr⁻¹ under extreme-risk conditions, with a higher probability of moderate to extreme lightning risk in deeper offshore regions. Lightning activity is, on average, enhanced within OWFs relative to surrounding marine areas, with return-stroke density increasing by 12.6–22.4%. A boundary effect is also revealed, with higher lightning density and peak current in the outer layer of OWFs. While lightning exposure per turbine increases with capacity, the total exposure per gigawatt (GW) is minimized for OWFs composed of large-capacity (22–26 megawatts, MW) turbines. During 2016–2024, descriptive regional averages show lightning risk hours increasing across most of the China Seas, suggesting a rising lightning risk over the past decade. These findings provide a quantitative basis for lightning risk assessment and protection design for offshore wind development.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04351-9",
+    "checked_at": "2026-12-23T01:47:57.846703+00:00"
+  },
+  "10.1038/s43247-026-04174-8": {
+    "text": "Onac et al. 1 recently proposed that a submerged stone alignment in Cova Genovesa (Mallorca) represents a human-built “bridge” dating to ~5600 yr BP (c. 3650 BC), which would move the first human presence on the island back by more than a millennium. That conclusion rests on two elements: the U–Th age of nearby cave mineral deposits and a coloured band on the structure interpreted as a former water line. Re-examining both, we find that the corrected individual-age estimates become substantially less precise when detrital uncertainty is propagated under a closed-system sensitivity analysis, and that the coloured band follows the shape and placement of individual blocks rather than a single horizontal water level. The available evidence therefore does not require a mid-Holocene construction and does not, on its own, warrant revising the established chronology of human arrival in Mallorca.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-23T01:47:59.673499+00:00"
+  },
+  "10.1038/s43247-026-04173-9": {
+    "text": "Valenzuela et al. 1 contend that our interpretation of the timing of human arrival in Mallorca 2 is flawed, citing two principal shortcomings: (i) an allegedly unreliable U–Th age model and (ii) an interpretation of the coloration feature (referred to by the authors as a “bathtub ring”) that they claim is unsupported by the available evidence. We strongly disagree with both assertions.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-23T01:48:00.958677+00:00"
   }
 }
