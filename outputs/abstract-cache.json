@@ -15279,5 +15279,26 @@
     "kind": "abstract",
     "url": "",
     "checked_at": "2026-12-23T01:48:00.958677+00:00"
+  },
+  "10.1038/s41467-026-79661-9": {
+    "text": "Exciton–polaritons in atomic semiconductors offer a promising route toward nonlinear and reconfigurable photonic platforms operating at room temperature. While monolayer polariton lasing has been achieved in conventional microcavities, exploiting bound states in the continuum (BICs) to engineer long-lived, strongly coupled, and dynamically tunable polariton states has remained largely unexplored. Here we demonstrate BIC-enabled strong-coupling lasing of Dirac exciton–polaritons in a monolayer of tungsten disulfide (WS₂) at ambient conditions. Strong coupling is evidenced by a ~ 60 meV Rabi splitting persisting across the lasing threshold. The BIC supports long-lived negative-mass polaritons that undergo reservoir-induced self-trapping, giving rise to discrete gap-confined lasing states. Above threshold, these states exhibit pump-driven energy renormalization exceeding 28 meV and can be dynamically reconfigured through spatial control of the trapping landscape. The lasing emission inherits the BIC polarization topology (| q | = 2), linking structured light to coherent and optically reconfigurable polariton states in an open cavity.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-79661-9",
+    "checked_at": "2026-12-24T01:54:50.777522+00:00"
+  },
+  "10.1038/s41467-026-80488-7": {
+    "text": "Brown adipose tissue (BAT) represents a therapeutic target for metabolic diseases due to its energy-dissipating capacity. Unlike the well-characterized cold response, far less is known about how BAT thermogenic capacity is maintained under thermoneutral conditions, which prevail in human daily life and are critical for metabolic health. Here, we identify SETDB1 as a critical epigenetic guardian of BAT mitochondrial function at thermoneutrality. Adipose-specific Setdb1 deletion causes cold intolerance in mice of both sexes and exacerbates high-fat diet-induced glucose intolerance in male mice. Mechanistically, SETDB1 transcriptionally represses the very-long-chain fatty acid elongase Elovl3 . Loss of SETDB1 led to aberrant Elovl3 upregulation and accumulation of saturated very-long-chain fatty acids (VLCFAs, e.g., C20:0). These VLCFAs integrated into mitochondrial membranes, reduced fluidity, disorganized cristae, and impaired respiratory complex assembly. Our findings define the SETDB1- Elovl3 axis as a crucial pathway that maintains BAT metabolic readiness, thereby ensuring systemic metabolic health.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s41467-026-80488-7",
+    "checked_at": "2026-12-24T01:54:51.269416+00:00"
+  },
+  "10.1038/s43247-026-04308-y": {
+    "text": "Spreading crushed rock on farmland can remove carbon dioxide from the air, and projects intending to generate carbon credits are underway. But the geochemical tests used to confirm removal often show little or no signal, which can be misread as either success or failure. In this Perspective, we describe a signal-loss cascade: a weak signal may mean that reaction products were displaced beyond the sampled pool with their alkalinity intact, deferred in exchange storage and other transient pools, consumed by soil acidity, or simply below detection limits. Transport and storage can preserve alkalinity; acidity consumes it, whereas inadequate detection leaves its fate unresolved. We link system openness, the balance between export, retention and sampling, with exchange chemistry and measurement sensitivity to determine which observations can test a carbon-removal claim before deployment.",
+    "source": "Publisher",
+    "kind": "abstract",
+    "url": "https://www.nature.com/articles/s43247-026-04308-y",
+    "checked_at": "2026-12-24T01:54:58.607030+00:00"
   }
 }
