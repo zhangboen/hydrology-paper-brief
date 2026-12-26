@@ -15300,5 +15300,12 @@
     "kind": "abstract",
     "url": "https://www.nature.com/articles/s43247-026-04308-y",
     "checked_at": "2026-12-24T01:54:58.607030+00:00"
+  },
+  "10.1126/science.aen2439": {
+    "text": "Global climate change profoundly alters global biomes through rising temperatures, shifting phenological rhythms, and frequent extreme weather events, posing pervasive threats to all taxonomic groups (1). However, existing global conservation practices, academic research, public funding, and media exposure overwhelmingly favor charismatic species, including large mammals, ornamental birds, and iconic aquatic vertebrates (2). Diverse noncharismatic organisms such as soil invertebrates, microbes, fungi, and small cryptic species are chronically neglected. Under intensified climate stress, the population decline and habitat degradation of noncharismatic species warrant increased conservation attention.",
+    "source": "OpenAlex",
+    "kind": "abstract",
+    "url": "",
+    "checked_at": "2026-12-26T01:45:29.537858+00:00"
   }
 }
